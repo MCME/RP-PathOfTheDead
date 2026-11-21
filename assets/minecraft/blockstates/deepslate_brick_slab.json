@@ -1,0 +1,24 @@
+{
+    "variants": {
+        "type=bottom": {
+            "model": "block/deepslate_brick_slab"
+        },
+        "type=top": {
+            "model": "block/deepslate_brick_slab_top"
+        },
+        "type=double": [
+            {
+                "model": "block/double_slab_deepslate_brick"
+            },
+            {
+                "model": "block/double_slab_deepslate_brick_2"
+            },
+            {
+                "model": "block/double_slab_deepslate_brick_3"
+            },
+            {
+                "model": "block/double_slab_deepslate_brick_4"
+            }
+        ]
+    }
+}

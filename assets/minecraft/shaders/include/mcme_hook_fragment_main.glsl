@@ -1,3 +1,10 @@
+// MCME_PASS_HAS comes from the shader base's mcme_pass.glsl (ResourcePackScripts
+// d5dec3b, development). A build with an older base - production builds with
+// ResourcePackScripts master - has no mcme_pass.glsl import, so fall back to
+// drawing these in every pass, as that base does.
+#ifndef MCME_PASS_HAS
+#define MCME_PASS_HAS(kind) true
+#endif
 // The base has told which fluid the face is (fluid) and where on it
 // (fluidHere), and drawn its water.
 // the fog blocks and clouds: the fog the view passes through behind the face,

@@ -1,0 +1,15 @@
+{
+    "variants": {
+        "": [
+            {
+                "model": "block/red_nether_bricks"
+            },
+            {
+                "model": "block/red_nether_bricks_2"
+            },
+            {
+                "model": "block/red_nether_bricks_3"
+            }
+        ]
+    }
+}

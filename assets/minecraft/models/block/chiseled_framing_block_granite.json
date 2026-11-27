@@ -1,9 +1,0 @@
-{
-    "parent": "block/chiseled_block_parent",
-    "textures": {
-        "0": "block/mud_bricks",
-        "2": "block/ancient_debris",
-        "middle": "block/granite",
-        "particle": "block/mud_bricks"
-    }
-}

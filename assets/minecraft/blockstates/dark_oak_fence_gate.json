@@ -1,0 +1,163 @@
+{
+  "variants": {
+    "facing=south,in_wall=false,open=false,powered=false": [
+      {
+        "model": "block/vertical_slab_red_nether_bricks"
+      },
+      {
+        "model": "block/vertical_slab_red_nether_bricks_2"
+      },
+      {
+        "model": "block/vertical_slab_red_nether_bricks_3"
+      }
+    ],
+    "facing=west,in_wall=false,open=false,powered=false": [
+      {
+        "model": "block/vertical_slab_red_nether_bricks",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_red_nether_bricks_2",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_red_nether_bricks_3",
+        "y": 90
+      }
+    ],
+    "facing=north,in_wall=false,open=false,powered=false": [
+      {
+        "model": "block/vertical_slab_red_nether_bricks",
+        "y": 180
+      },
+      {
+        "model": "block/vertical_slab_red_nether_bricks_2",
+        "y": 180
+      },
+      {
+        "model": "block/vertical_slab_red_nether_bricks_3",
+        "y": 180
+      }
+    ],
+    "facing=east,in_wall=false,open=false,powered=false": [
+      {
+        "model": "block/vertical_slab_red_nether_bricks",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_red_nether_bricks_2",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_red_nether_bricks_3",
+        "y": 270
+      }
+    ],
+    "facing=south,in_wall=false,open=true,powered=true": [
+      {
+        "model": "block/vertical_slab_resin_bricks"
+      },
+      {
+        "model": "block/vertical_slab_resin_bricks_2"
+      },
+      {
+        "model": "block/vertical_slab_resin_bricks_3"
+      }
+    ],
+    "facing=west,in_wall=false,open=true,powered=true": [
+      {
+        "model": "block/vertical_slab_resin_bricks",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_resin_bricks_2",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_resin_bricks_3",
+        "y": 90
+      }
+    ],
+    "facing=north,in_wall=false,open=true,powered=true": [
+      {
+        "model": "block/vertical_slab_resin_bricks",
+        "y": 180
+      },
+      {
+        "model": "block/vertical_slab_resin_bricks_2",
+        "y": 180
+      },
+      {
+        "model": "block/vertical_slab_resin_bricks_3",
+        "y": 180
+      }
+    ],
+    "facing=east,in_wall=false,open=true,powered=true": [
+      {
+        "model": "block/vertical_slab_resin_bricks",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_resin_bricks_2",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_resin_bricks_3",
+        "y": 270
+      }
+    ],
+    "facing=south,in_wall=false,open=true,powered=false": [
+      {
+        "model": "block/vertical_slab_sulfur_bricks"
+      },
+      {
+        "model": "block/vertical_slab_sulfur_bricks_2"
+      },
+      {
+        "model": "block/vertical_slab_sulfur_bricks_3"
+      }
+    ],
+    "facing=west,in_wall=false,open=true,powered=false": [
+      {
+        "model": "block/vertical_slab_sulfur_bricks",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_sulfur_bricks_2",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_sulfur_bricks_3",
+        "y": 90
+      }
+    ],
+    "facing=north,in_wall=false,open=true,powered=false": [
+      {
+        "model": "block/vertical_slab_sulfur_bricks",
+        "y": 180
+      },
+      {
+        "model": "block/vertical_slab_sulfur_bricks_2",
+        "y": 180
+      },
+      {
+        "model": "block/vertical_slab_sulfur_bricks_3",
+        "y": 180
+      }
+    ],
+    "facing=east,in_wall=false,open=true,powered=false": [
+      {
+        "model": "block/vertical_slab_sulfur_bricks",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_sulfur_bricks_2",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_sulfur_bricks_3",
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north,half=bottom,open=true,powered=true,waterlogged=false": [
+      {"model": "minecraft:block/architrave_half_skull"}
+    ],
+    "facing=east,half=bottom,open=true,powered=true,waterlogged=false": [
+      {"model": "minecraft:block/architrave_half_skull", "y": 90}
+    ],
+    "facing=south,half=bottom,open=true,powered=true,waterlogged=false": [
+      {"model": "minecraft:block/architrave_half_skull", "y": 180}
+    ],
+    "facing=west,half=bottom,open=true,powered=true,waterlogged=false": [
+      {"model": "minecraft:block/architrave_half_skull", "y": 270}
+    ]
+  }
+}

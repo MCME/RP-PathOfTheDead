@@ -1,0 +1,15 @@
+{
+    "variants": {
+        "": [
+            {
+                "model": "block/cobbled_deepslate_mud"
+            },
+            {
+                "model": "block/cobbled_deepslate_mud_2"
+            },
+            {
+                "model": "block/cobbled_deepslate_mud_3"
+            }
+        ]
+    }
+}

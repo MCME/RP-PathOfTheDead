@@ -1,0 +1,15 @@
+{
+    "variants": {
+        "": [
+            {
+                "model": "block/resin_bricks"
+            },
+            {
+                "model": "block/resin_bricks_2"
+            },
+            {
+                "model": "block/resin_bricks_3"
+            }
+        ]
+    }
+}

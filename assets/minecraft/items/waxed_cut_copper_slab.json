@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "minecraft:block/waxed_cut_copper_slab"
+    "model": "minecraft:item/held_glow/block/waxed_cut_copper_slab"
   }
-}
+}

@@ -1,0 +1,12 @@
+{
+    "variants": {
+        "":[
+		{ "model": "block/blackstone" },
+		{ "model": "block/blackstone_2" },
+		{ "model": "block/blackstone_3" },
+		{ "model": "block/blackstone_4" },
+		{ "model": "block/blackstone_5" },
+		{ "model": "block/blackstone_6" }
+		]
+	}
+}

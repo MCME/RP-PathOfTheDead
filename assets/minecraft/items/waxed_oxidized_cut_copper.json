@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "minecraft:item/magenta_stained_glass_inv"
+    "model": "minecraft:item/held_glow/item/magenta_stained_glass_inv"
   }
-}
+}

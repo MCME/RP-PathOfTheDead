@@ -3784,7 +3784,7 @@
                 "threshold": 1240,
                 "model": {
                     "type": "model",
-                    "model": "block/yellow_stained_glass_thic"
+                    "model": "minecraft:item/held_glow/block/yellow_stained_glass_thic"
                 }
             },
             {
@@ -3896,7 +3896,7 @@
                 "threshold": 1256,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_architrave"
+                    "model": "minecraft:item/held_glow/block/ghost_architrave"
                 }
             },
             {
@@ -3910,35 +3910,35 @@
                 "threshold": 1258,
                 "model": {
                     "type": "model",
-                    "model": "block/vertical_slab_ghost_brick"
+                    "model": "minecraft:item/held_glow/block/vertical_slab_ghost_brick"
                 }
             },
             {
                 "threshold": 1259,
                 "model": {
                     "type": "model",
-                    "model": "block/vertical_slab_ghost_pillar_1"
+                    "model": "minecraft:item/held_glow/block/vertical_slab_ghost_pillar_1"
                 }
             },
             {
                 "threshold": 1260,
                 "model": {
                     "type": "model",
-                    "model": "block/vertical_slab_small_ghost_brick"
+                    "model": "minecraft:item/held_glow/block/vertical_slab_small_ghost_brick"
                 }
             },
             {
                 "threshold": 1261,
                 "model": {
                     "type": "model",
-                    "model": "block/vertical_slab_ghost_stone"
+                    "model": "minecraft:item/held_glow/block/vertical_slab_ghost_stone"
                 }
             },
             {
                 "threshold": 1262,
                 "model": {
                     "type": "model",
-                    "model": "block/vertical_slab_ghost_pillar_2"
+                    "model": "minecraft:item/held_glow/block/vertical_slab_ghost_pillar_2"
                 }
             },
             {
@@ -3952,77 +3952,77 @@
                 "threshold": 1264,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_brick_pile"
+                    "model": "minecraft:item/held_glow/block/ghost_brick_pile"
                 }
             },
             {
                 "threshold": 1265,
                 "model": {
                     "type": "model",
-                    "model": "block/small_ghost_brick_pile"
+                    "model": "minecraft:item/held_glow/block/small_ghost_brick_pile"
                 }
             },
             {
                 "threshold": 1266,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_rim"
+                    "model": "minecraft:item/held_glow/block/ghost_rim"
                 }
             },
             {
                 "threshold": 1267,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_architrave_offset"
+                    "model": "minecraft:item/held_glow/block/ghost_architrave_offset"
                 }
             },
             {
                 "threshold": 1268,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_architrave_half"
+                    "model": "minecraft:item/held_glow/block/ghost_architrave_half"
                 }
             },
             {
                 "threshold": 1269,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_rim_corner"
+                    "model": "minecraft:item/held_glow/block/ghost_rim_corner"
                 }
             },
             {
                 "threshold": 1270,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_pillar_1_corner"
+                    "model": "minecraft:item/held_glow/block/ghost_pillar_1_corner"
                 }
             },
             {
                 "threshold": 1271,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_pillar_2_offset"
+                    "model": "minecraft:item/held_glow/block/ghost_pillar_2_offset"
                 }
             },
             {
                 "threshold": 1272,
                 "model": {
                     "type": "model",
-                    "model": "block/vertical_slab_ghost_cobblestone"
+                    "model": "minecraft:item/held_glow/block/vertical_slab_ghost_cobblestone"
                 }
             },
             {
                 "threshold": 1273,
                 "model": {
                     "type": "model",
-                    "model": "block/vertical_slab_ghost_bricks_weathered"
+                    "model": "minecraft:item/held_glow/block/vertical_slab_ghost_bricks_weathered"
                 }
             },
             {
                 "threshold": 1274,
                 "model": {
                     "type": "model",
-                    "model": "block/vertical_slab_ghost_bricks_mixed"
+                    "model": "minecraft:item/held_glow/block/vertical_slab_ghost_bricks_mixed"
                 }
             },
             {
@@ -4099,21 +4099,21 @@
                 "threshold": 1285,
                 "model": {
                     "type": "model",
-                    "model": "block/red_stained_glass_pane_nesw"
+                    "model": "minecraft:item/held_glow/block/red_stained_glass_pane_nesw"
                 }
             },
             {
                 "threshold": 1286,
                 "model": {
                     "type": "model",
-                    "model": "block/orange_stained_glass_pane_nesw"
+                    "model": "minecraft:item/held_glow/block/orange_stained_glass_pane_nesw"
                 }
             },
             {
                 "threshold": 1287,
                 "model": {
                     "type": "model",
-                    "model": "block/yellow_stained_glass_pane_nesw"
+                    "model": "minecraft:item/held_glow/block/yellow_stained_glass_pane_nesw"
                 }
             },
             {
@@ -4232,21 +4232,21 @@
                 "threshold": 1304,
                 "model": {
                     "type": "model",
-                    "model": "block/scaffolding_ghost_window_down"
+                    "model": "minecraft:item/held_glow/block/scaffolding_ghost_window_down"
                 }
             },
             {
                 "threshold": 1305,
                 "model": {
                     "type": "model",
-                    "model": "block/scaffolding_ghost_window"
+                    "model": "minecraft:item/held_glow/block/scaffolding_ghost_window"
                 }
             },
             {
                 "threshold": 1306,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_pillar_thin_corner"
+                    "model": "minecraft:item/held_glow/block/ghost_pillar_thin_corner"
                 }
             },
             {
@@ -4295,7 +4295,7 @@
                 "threshold": 1313,
                 "model": {
                     "type": "model",
-                    "model": "block/trapdoor_ghost_cobblestone_bottom"
+                    "model": "minecraft:item/held_glow/block/trapdoor_ghost_cobblestone_bottom"
                 }
             },
             {
@@ -4309,21 +4309,21 @@
                 "threshold": 1315,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_architrave_bottom_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_architrave_bottom_inv"
                 }
             },
             {
                 "threshold": 1316,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_architrave_bottom_half_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_architrave_bottom_half_inv"
                 }
             },
             {
                 "threshold": 1317,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_architrave_bottom_offset_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_architrave_bottom_offset_inv"
                 }
             },
             {
@@ -4351,28 +4351,28 @@
                 "threshold": 1321,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_side_railing"
+                    "model": "minecraft:item/held_glow/block/ghost_side_railing"
                 }
             },
             {
                 "threshold": 1322,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_balustrade"
+                    "model": "minecraft:item/held_glow/block/ghost_balustrade"
                 }
             },
             {
                 "threshold": 1323,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_anvil"
+                    "model": "minecraft:item/held_glow/block/ghost_anvil"
                 }
             },
             {
                 "threshold": 1324,
                 "model": {
                     "type": "model",
-                    "model": "block/smooth_ghost_stone_quarter"
+                    "model": "minecraft:item/held_glow/block/smooth_ghost_stone_quarter"
                 }
             },
             {
@@ -4463,14 +4463,14 @@
                 "threshold": 1337,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_hook"
+                    "model": "minecraft:item/held_glow/block/ghost_hook"
                 }
             },
             {
                 "threshold": 1338,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_chain"
+                    "model": "minecraft:item/held_glow/block/ghost_chain"
                 }
             },
             {
@@ -4603,63 +4603,63 @@
                 "threshold": 1357,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_architrave_thin"
+                    "model": "minecraft:item/held_glow/block/ghost_architrave_thin"
                 }
             },
             {
                 "threshold": 1358,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_architrave_thin_bottom_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_architrave_thin_bottom_inv"
                 }
             },
             {
                 "threshold": 1359,
                 "model": {
                     "type": "model",
-                    "model": "item/vertical_slab_ghost_brick_fade_inv"
+                    "model": "minecraft:item/held_glow/item/vertical_slab_ghost_brick_fade_inv"
                 }
             },
             {
                 "threshold": 1360,
                 "model": {
                     "type": "model",
-                    "model": "item/vertical_slab_ghost_stone_fade_inv"
+                    "model": "minecraft:item/held_glow/item/vertical_slab_ghost_stone_fade_inv"
                 }
             },
             {
                 "threshold": 1361,
                 "model": {
                     "type": "model",
-                    "model": "item/blue_stained_glass_pane_nesw_inv"
+                    "model": "minecraft:item/held_glow/item/blue_stained_glass_pane_nesw_inv"
                 }
             },
             {
                 "threshold": 1362,
                 "model": {
                     "type": "model",
-                    "model": "item/purple_stained_glass_pane_nesw_inv"
+                    "model": "minecraft:item/held_glow/item/purple_stained_glass_pane_nesw_inv"
                 }
             },
             {
                 "threshold": 1363,
                 "model": {
                     "type": "model",
-                    "model": "item/magenta_stained_glass_pane_nesw_inv"
+                    "model": "minecraft:item/held_glow/item/magenta_stained_glass_pane_nesw_inv"
                 }
             },
             {
                 "threshold": 1364,
                 "model": {
                     "type": "model",
-                    "model": "block/trapdoor_ghost_bricks_bottom"
+                    "model": "minecraft:item/held_glow/block/trapdoor_ghost_bricks_bottom"
                 }
             },
             {
                 "threshold": 1365,
                 "model": {
                     "type": "model",
-                    "model": "block/trapdoor_ghost_stone_bottom"
+                    "model": "minecraft:item/held_glow/block/trapdoor_ghost_stone_bottom"
                 }
             },
             {
@@ -4708,70 +4708,70 @@
                 "threshold": 1372,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_architrave_fade_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_architrave_fade_inv"
                 }
             },
             {
                 "threshold": 1373,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_architrave_fade_thin_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_architrave_fade_thin_inv"
                 }
             },
             {
                 "threshold": 1374,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_architrave_fade_thin_bottom_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_architrave_fade_thin_bottom_inv"
                 }
             },
             {
                 "threshold": 1375,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_pillar_fade_thin_corner_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_pillar_fade_thin_corner_inv"
                 }
             },
             {
                 "threshold": 1376,
                 "model": {
                     "type": "model",
-                    "model": "item/scaffolding_ghost_window_fade_down_inv"
+                    "model": "minecraft:item/held_glow/item/scaffolding_ghost_window_fade_down_inv"
                 }
             },
             {
                 "threshold": 1377,
                 "model": {
                     "type": "model",
-                    "model": "item/scaffolding_ghost_window_fade_inv"
+                    "model": "minecraft:item/held_glow/item/scaffolding_ghost_window_fade_inv"
                 }
             },
             {
                 "threshold": 1378,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_side_railing_fade_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_side_railing_fade_inv"
                 }
             },
             {
                 "threshold": 1379,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_balustrade_fade_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_balustrade_fade_inv"
                 }
             },
             {
                 "threshold": 1380,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_anvil_fade_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_anvil_fade_inv"
                 }
             },
             {
                 "threshold": 1381,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_pillar_thic_fade_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_pillar_thic_fade_inv"
                 }
             },
             {
@@ -4792,7 +4792,7 @@
                 "threshold": 1384,
                 "model": {
                     "type": "model",
-                    "model": "item/vertical_slab_ghost_pillar_1_fade_inv"
+                    "model": "minecraft:item/held_glow/item/vertical_slab_ghost_pillar_1_fade_inv"
                 }
             },
             {
@@ -4806,63 +4806,63 @@
                 "threshold": 1386,
                 "model": {
                     "type": "model",
-                    "model": "item/vertical_slab_ghost_pillar_2_fade_inv"
+                    "model": "minecraft:item/held_glow/item/vertical_slab_ghost_pillar_2_fade_inv"
                 }
             },
             {
                 "threshold": 1387,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_rim_fade_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_rim_fade_inv"
                 }
             },
             {
                 "threshold": 1388,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_architrave_fade_offset_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_architrave_fade_offset_inv"
                 }
             },
             {
                 "threshold": 1389,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_architrave_fade_bottom_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_architrave_fade_bottom_inv"
                 }
             },
             {
                 "threshold": 1390,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_architrave_fade_bottom_half_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_architrave_fade_bottom_half_inv"
                 }
             },
             {
                 "threshold": 1391,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_architrave_fade_bottom_offset_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_architrave_fade_bottom_offset_inv"
                 }
             },
             {
                 "threshold": 1392,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_architrave_fade_half_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_architrave_fade_half_inv"
                 }
             },
             {
                 "threshold": 1393,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_rim_fade_corner_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_rim_fade_corner_inv"
                 }
             },
             {
                 "threshold": 1394,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_pillar_2_fade_offset_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_pillar_2_fade_offset_inv"
                 }
             },
             {
@@ -4876,63 +4876,56 @@
                 "threshold": 1396,
                 "model": {
                     "type": "model",
-                    "model": "block/trapdoor_small_ghost_bricks_bottom"
+                    "model": "minecraft:item/held_glow/block/trapdoor_small_ghost_bricks_bottom"
                 }
             },
             {
                 "threshold": 1397,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_brick_vertical_quarter"
+                    "model": "minecraft:item/held_glow/block/ghost_brick_vertical_quarter"
                 }
             },
             {
                 "threshold": 1398,
                 "model": {
                     "type": "model",
-                    "model": "block/small_ghost_brick_vertical_quarter"
+                    "model": "minecraft:item/held_glow/block/small_ghost_brick_vertical_quarter"
                 }
             },
             {
                 "threshold": 1399,
                 "model": {
                     "type": "model",
-                    "model": "block/trapdoor_mixed_ghost_bricks_bottom"
+                    "model": "minecraft:item/held_glow/block/trapdoor_mixed_ghost_bricks_bottom"
                 }
             },
             {
                 "threshold": 1400,
                 "model": {
                     "type": "model",
-                    "model": "block/trapdoor_weathered_ghost_bricks_bottom"
-                }
-            },
-            {
-                "threshold": 1401,
-                "model": {
-                    "type": "model",
-                    "model": "block/vertical_slab_ghost_diamond_pattern"
+                    "model": "minecraft:item/held_glow/block/trapdoor_weathered_ghost_bricks_bottom"
                 }
             },
             {
                 "threshold": 1402,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_stone_vertical_quarter_fade_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_stone_vertical_quarter_fade_inv"
                 }
             },
             {
                 "threshold": 1403,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_brick_vertical_quarter_fade_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_brick_vertical_quarter_fade_inv"
                 }
             },
             {
                 "threshold": 1404,
                 "model": {
                     "type": "model",
-                    "model": "item/trapdoor_ghost_stone_fade_bottom_inv"
+                    "model": "minecraft:item/held_glow/item/trapdoor_ghost_stone_fade_bottom_inv"
                 }
             },
             {
@@ -5058,112 +5051,112 @@
                 "threshold": 1422,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_brick_side_stairs"
+                    "model": "minecraft:item/held_glow/block/ghost_brick_side_stairs"
                 }
             },
             {
                 "threshold": 1423,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_bricks_threequarter"
+                    "model": "minecraft:item/held_glow/block/ghost_bricks_threequarter"
                 }
             },
             {
                 "threshold": 1424,
                 "model": {
                     "type": "model",
-                    "model": "block/small_ghost_brick_side_stairs"
+                    "model": "minecraft:item/held_glow/block/small_ghost_brick_side_stairs"
                 }
             },
             {
                 "threshold": 1425,
                 "model": {
                     "type": "model",
-                    "model": "block/small_ghost_bricks_threequarter"
+                    "model": "minecraft:item/held_glow/block/small_ghost_bricks_threequarter"
                 }
             },
             {
                 "threshold": 1426,
                 "model": {
                     "type": "model",
-                    "model": "block/smooth_ghost_stone_side_stairs"
+                    "model": "minecraft:item/held_glow/block/smooth_ghost_stone_side_stairs"
                 }
             },
             {
                 "threshold": 1427,
                 "model": {
                     "type": "model",
-                    "model": "block/smooth_ghost_stone_threequarter"
+                    "model": "minecraft:item/held_glow/block/smooth_ghost_stone_threequarter"
                 }
             },
             {
                 "threshold": 1428,
                 "model": {
                     "type": "model",
-                    "model": "block/mixed_ghost_brick_side_stairs"
+                    "model": "minecraft:item/held_glow/block/mixed_ghost_brick_side_stairs"
                 }
             },
             {
                 "threshold": 1429,
                 "model": {
                     "type": "model",
-                    "model": "block/mixed_ghost_bricks_threequarter"
+                    "model": "minecraft:item/held_glow/block/mixed_ghost_bricks_threequarter"
                 }
             },
             {
                 "threshold": 1430,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_cobblestone_side_stairs"
+                    "model": "minecraft:item/held_glow/block/ghost_cobblestone_side_stairs"
                 }
             },
             {
                 "threshold": 1431,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_cobblestone_threequarter"
+                    "model": "minecraft:item/held_glow/block/ghost_cobblestone_threequarter"
                 }
             },
             {
                 "threshold": 1432,
                 "model": {
                     "type": "model",
-                    "model": "block/weathered_ghost_brick_side_stairs"
+                    "model": "minecraft:item/held_glow/block/weathered_ghost_brick_side_stairs"
                 }
             },
             {
                 "threshold": 1433,
                 "model": {
                     "type": "model",
-                    "model": "block/weathered_ghost_bricks_threequarter"
+                    "model": "minecraft:item/held_glow/block/weathered_ghost_bricks_threequarter"
                 }
             },
             {
                 "threshold": 1434,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_stone_fade_side_stairs_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_stone_fade_side_stairs_inv"
                 }
             },
             {
                 "threshold": 1435,
                 "model": {
                     "type": "model",
-                    "model": "item/fading_ghost_stone_threequarter_inv"
+                    "model": "minecraft:item/held_glow/item/fading_ghost_stone_threequarter_inv"
                 }
             },
             {
                 "threshold": 1436,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_brick_fade_side_stairs_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_brick_fade_side_stairs_inv"
                 }
             },
             {
                 "threshold": 1437,
                 "model": {
                     "type": "model",
-                    "model": "item/fading_ghost_bricks_threequarter_inv"
+                    "model": "minecraft:item/held_glow/item/fading_ghost_bricks_threequarter_inv"
                 }
             },
             {
@@ -5191,7 +5184,7 @@
                 "threshold": 1441,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_sword_ground"
+                    "model": "minecraft:item/held_glow/block/ghost_sword_ground"
                 }
             },
             {
@@ -5205,70 +5198,70 @@
                 "threshold": 1443,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_mace_ground"
+                    "model": "minecraft:item/held_glow/block/ghost_mace_ground"
                 }
             },
             {
                 "threshold": 1444,
                 "model": {
                     "type": "model",
-                    "model": "item/ghost_pillar_1_fade_corner_inv"
+                    "model": "minecraft:item/held_glow/item/ghost_pillar_1_fade_corner_inv"
                 }
             },
             {
                 "threshold": 1445,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_bricks_quarter_lower"
+                    "model": "minecraft:item/held_glow/block/ghost_bricks_quarter_lower"
                 }
             },
             {
                 "threshold": 1446,
                 "model": {
                     "type": "model",
-                    "model": "block/small_ghost_bricks_quarter_lower"
+                    "model": "minecraft:item/held_glow/block/small_ghost_bricks_quarter_lower"
                 }
             },
             {
                 "threshold": 1447,
                 "model": {
                     "type": "model",
-                    "model": "block/smooth_ghost_stone_quarter_lower"
+                    "model": "minecraft:item/held_glow/block/smooth_ghost_stone_quarter_lower"
                 }
             },
             {
                 "threshold": 1448,
                 "model": {
                     "type": "model",
-                    "model": "block/mixed_ghost_bricks_quarter_lower"
+                    "model": "minecraft:item/held_glow/block/mixed_ghost_bricks_quarter_lower"
                 }
             },
             {
                 "threshold": 1449,
                 "model": {
                     "type": "model",
-                    "model": "block/ghost_cobblestone_quarter_lower"
+                    "model": "minecraft:item/held_glow/block/ghost_cobblestone_quarter_lower"
                 }
             },
             {
                 "threshold": 1450,
                 "model": {
                     "type": "model",
-                    "model": "block/weathered_ghost_bricks_quarter_lower"
+                    "model": "minecraft:item/held_glow/block/weathered_ghost_bricks_quarter_lower"
                 }
             },
             {
                 "threshold": 1451,
                 "model": {
                     "type": "model",
-                    "model": "item/fading_ghost_stone_quarter_lower_inv"
+                    "model": "minecraft:item/held_glow/item/fading_ghost_stone_quarter_lower_inv"
                 }
             },
             {
                 "threshold": 1452,
                 "model": {
                     "type": "model",
-                    "model": "item/fading_ghost_bricks_quarter_lower_inv"
+                    "model": "minecraft:item/held_glow/item/fading_ghost_bricks_quarter_lower_inv"
                 }
             },
             {
@@ -5282,9 +5275,114 @@
                 "threshold": 2553,
                 "model": {
                     "type": "model",
-                    "model": "block/half_mud_bricks_smooth_ghost_stone"
+                    "model": "minecraft:item/held_glow/block/half_mud_bricks_smooth_ghost_stone"
+                }
+            },
+            {
+                "threshold": 2554,
+                "model": {
+                    "type": "model",
+                    "model": "block/pillar_bones_2"
+                }
+            },
+            {
+                "threshold": 2555,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_sulfur_bricks"
+                }
+            },
+            {
+                "threshold": 2556,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_resin_bricks"
+                }
+            },
+            {
+                "threshold": 2557,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_red_nether_bricks"
+                }
+            },
+            {
+                "threshold": 2558,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_tuff_bricks"
+                }
+            },
+            {
+                "threshold": 2559,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_end_stone_bricks"
+                }
+            },
+            {
+                "threshold": 2560,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_blackstone"
+                }
+            },
+            {
+                "threshold": 2561,
+                "model": {
+                    "type": "model",
+                    "model": "block/mud_brick_wall_ns_west"
+                }
+            },
+            {
+                "threshold": 2562,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_blackstone_bottom"
+                }
+            },
+            {
+                "threshold": 2563,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_tuff_bricks_bottom"
+                }
+            },
+            {
+                "threshold": 2564,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_red_nether_bricks_bottom"
+                }
+            },
+            {
+                "threshold": 2565,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_end_stone_bricks_bottom"
+                }
+            },
+            {
+                "threshold": 2566,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_sulfur_bricks_bottom"
+                }
+            },
+            {
+                "threshold": 2567,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_resin_bricks_bottom"
+                }
+            },
+            {
+                "threshold": 2568,
+                "model": {
+                    "type": "model",
+                    "model": "block/mud_brick_wall_ns_west_full"
                 }
             }
         ]
     }
-}
+}

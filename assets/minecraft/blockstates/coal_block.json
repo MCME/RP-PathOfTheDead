@@ -1,10 +1,15 @@
 {
     "variants": {
         "": [
-            { "model": "block/polished_granite" },
-            { "model": "block/polished_granite", "y": 90 },
-            { "model": "block/polished_granite", "y": 180 },
-            { "model": "block/polished_granite", "y": 270 }
+            {
+                "model": "block/coal_block"
+            },
+            {
+                "model": "block/coal_block_2"
+            },
+            {
+                "model": "block/coal_block_3"
+            }
         ]
     }
 }

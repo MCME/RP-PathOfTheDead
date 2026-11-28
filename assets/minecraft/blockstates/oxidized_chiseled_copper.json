@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "block/ghost_blackstone_zigzag"
+      },
+      {
+        "model": "block/ghost_blackstone_zigzag_2"
+      },
+      {
+        "model": "block/ghost_blackstone_zigzag_3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+    "variants": {
+        "": [
+            {
+                "model": "block/reinforced_deepslate"
+            },
+            {
+                "model": "block/reinforced_deepslate_2"
+            },
+            {
+                "model": "block/reinforced_deepslate_3"
+            }
+        ]
+    }
+}

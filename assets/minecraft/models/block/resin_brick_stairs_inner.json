@@ -1,0 +1,9 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "bottom": "block/resin_bricks",
+    "top": "block/resin_bricks",
+    "side": "block/resin_bricks",
+    "particle": "block/resin_bricks"
+  }
+}

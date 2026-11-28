@@ -55,11 +55,22 @@
     "small_ghost_brick_pile": 7,
     "weathered_cut_copper": 7,
     "oxidized_cut_copper": 7,
-    "chiseled_copper": 7,
     "green_stained_glass": 7,
     "lime_stained_glass": 7,
     "yellow_stained_glass": 7,
     "pink_stained_glass": 7,
-    "ghost_bricks_screen": 7
+    "ghost_bricks_screen": 7,
+    "ghost_mud_rotated": 7,
+    "ghost_mud_rotated_2": 7,
+    "ghost_mud_rotated_3": 7,
+    "ghost_mud_bricks_chevron": 7,
+    "ghost_mud_bricks_chevron_2": 7,
+    "ghost_mud_bricks_chevron_3": 7,
+    "ghost_blackstone_zigzag": 7,
+    "ghost_blackstone_zigzag_2": 7,
+    "ghost_blackstone_zigzag_3": 7,
+    "ghost_blackstone_zigzag_top": 7,
+    "ghost_blackstone_zigzag_top_2": 7,
+    "ghost_blackstone_zigzag_top_3": 7
   }
 }

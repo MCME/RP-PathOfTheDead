@@ -1,3 +1,10 @@
+// MCME_PASS_HAS comes from the shader base's mcme_pass.glsl (ResourcePackScripts
+// d5dec3b, development). A build with an older base - production builds with
+// ResourcePackScripts master - has no mcme_pass.glsl import, so fall back to
+// drawing these in every pass, as that base does.
+#ifndef MCME_PASS_HAS
+#define MCME_PASS_HAS(kind) true
+#endif
 // The base has told which fluid the face is (fluid) and where on it
 // (fluidHere), and drawn its water.
 // the fog blocks and clouds: the fog the view passes through behind the face,
@@ -11,19 +18,21 @@ if (fluid == FOG_BLOCK) {
 // taken here, before branching, as they must be
 vec2 stoneScreenDu = dFdx(MCME_TEXCOORD);
 vec2 stoneScreenDv = dFdy(MCME_TEXCOORD);
-// the fading ghost blocks: their textures, lit as any block's, but clearer
-// along thin strips that rise and split, and glowing (ghost_screen.glsl)
+// the fading ghost blocks: the other ghost blocks' churning fire, growing
+// with distance and glowing where it is opaque (stone_screen.glsl), at their
+// textures' own opacity...
 if (fluid == GHOST_SHIMMER && MCME_PASS_HAS(GHOST_SHIMMER)) {
-    float shimmer = ghostScreenShimmer(fluidHere, MCME_SECONDS);
-    color.rgb = ghostScreenGlow(color.rgb, Sampler0, MCME_TEXCOORD, stoneScreenDu, stoneScreenDv, shimmer);
-    color.a *= shimmer;
-}
-// ...and the other ghost blocks: churning fire, growing with distance and
-// glowing where it is opaque (stone_screen.glsl)
-if (fluid == STONE_SHIMMER && MCME_PASS_HAS(STONE_SHIMMER)) {
     float shimmer = stoneScreenShimmer(fluidHere, MCME_SECONDS);
     color.rgb = stoneScreenGlow(color.rgb, Sampler0, MCME_TEXCOORD, stoneScreenDu, stoneScreenDv, shimmer);
     color.a *= shimmer;
+}
+// ...and the other ghost blocks: the same, but more opaque (STONE_SCREEN_OPACITY),
+// their blobs too (STONE_SCREEN_BLOB_OPACITY) - glowing as the fading ones do
+if (fluid == STONE_SHIMMER && MCME_PASS_HAS(STONE_SHIMMER)) {
+    float shimmer = stoneScreenShimmer(fluidHere, MCME_SECONDS);
+    color.rgb = stoneScreenGlow(color.rgb, Sampler0, MCME_TEXCOORD, stoneScreenDu, stoneScreenDv, shimmer);
+    float blob = (1.0 - shimmer) / (1.0 - STONE_SCREEN_CLEAR);
+    color.a = min(color.a * STONE_SCREEN_OPACITY, 1.0) * mix(1.0, min(STONE_SCREEN_CLEAR * STONE_SCREEN_BLOB_OPACITY, 1.0), blob);
 }
 // ...kept down to 1% opacity, as Sodium keeps every translucent face: vanilla
 // drops translucent terrain under 10% (its translucent_terrain pipeline's

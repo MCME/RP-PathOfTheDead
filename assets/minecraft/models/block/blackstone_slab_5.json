@@ -1,0 +1,9 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "bottom": "block/blackstone_5",
+    "top": "block/blackstone_5",
+    "side": "block/blackstone_5",
+    "particle": "block/blackstone_5"
+  }
+}

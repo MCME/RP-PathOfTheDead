@@ -2,26 +2,32 @@
   "variants": {
     "extended=true,facing=down": {
       "model": "minecraft:block/brick_threequarter",
-      "x": 90
+      "x": 90,
+      "uvlock": true
     },
     "extended=true,facing=east": {
       "model": "minecraft:block/brick_threequarter",
-      "y": 90
+      "y": 90,
+      "uvlock": true
     },
     "extended=true,facing=north": {
-      "model": "minecraft:block/brick_threequarter"
+      "model": "minecraft:block/brick_threequarter",
+      "uvlock": true
     },
     "extended=true,facing=south": {
       "model": "minecraft:block/brick_threequarter",
-      "y": 180
+      "y": 180,
+      "uvlock": true
     },
     "extended=true,facing=up": {
       "model": "minecraft:block/brick_threequarter",
-      "x": 270
+      "x": 270,
+      "uvlock": true
     },
     "extended=true,facing=west": {
       "model": "minecraft:block/brick_threequarter",
-      "y": 270
+      "y": 270,
+      "uvlock": true
     }
   }
 }

@@ -1,0 +1,9 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "bottom": "block/sulfur_bricks",
+    "top": "block/sulfur_bricks",
+    "side": "block/sulfur_bricks",
+    "particle": "block/sulfur_bricks"
+  }
+}

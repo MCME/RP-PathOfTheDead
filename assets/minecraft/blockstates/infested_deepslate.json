@@ -1,0 +1,30 @@
+{
+    "variants": {
+        "axis=x": [
+            {
+                "model": "block/infested_deepslate_bronze"
+            },
+            {
+                "model": "block/infested_deepslate_bronze_2"
+            },
+            {
+                "model": "block/infested_deepslate_bronze_3"
+            }
+        ],
+        "axis=y": [
+            {
+                "model": "block/infested_deepslate_mud_bronze"
+            },
+            {
+                "model": "block/infested_deepslate_mud_bronze_2"
+            },
+            {
+                "model": "block/infested_deepslate_mud_bronze_3"
+            }
+        ],
+        "axis=z": {
+            "model": "minecraft:block/deepslate",
+            "x": 90
+        }
+    }
+}

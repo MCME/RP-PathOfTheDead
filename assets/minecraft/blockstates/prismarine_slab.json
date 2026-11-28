@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "type=bottom": {"model": "block/small_ghost_bricks_threequarter", "x": 270, "uvlock": true},
+    "type=top": {"model": "block/small_ghost_bricks_threequarter", "x": 90, "uvlock": true},
+    "type=double": {"model": "minecraft:block/prismarine"}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "bottom": "block/blackstone_4",
+    "top": "block/blackstone_4",
+    "side": "block/blackstone_4",
+    "particle": "block/blackstone_4"
+  }
+}

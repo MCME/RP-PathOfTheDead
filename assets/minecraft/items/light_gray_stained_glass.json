@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/held_glow/block/light_gray_stained_glass"
+  }
+}

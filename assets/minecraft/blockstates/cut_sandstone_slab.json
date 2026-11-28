@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "type=bottom": [{"model": "block/weathered_ghost_bricks_threequarter", "x": 270, "uvlock": true}, {"model": "block/weathered_ghost_bricks_threequarter_2", "x": 270, "uvlock": true}, {"model": "block/weathered_ghost_bricks_threequarter_3", "x": 270, "uvlock": true}, {"model": "block/weathered_ghost_bricks_threequarter_4", "x": 270, "uvlock": true}],
+    "type=top": [{"model": "block/weathered_ghost_bricks_threequarter", "x": 90, "uvlock": true}, {"model": "block/weathered_ghost_bricks_threequarter_2", "x": 90, "uvlock": true}, {"model": "block/weathered_ghost_bricks_threequarter_3", "x": 90, "uvlock": true}, {"model": "block/weathered_ghost_bricks_threequarter_4", "x": 90, "uvlock": true}],
+    "type=double": {"model": "minecraft:block/cut_sandstone"}
+  }
+}

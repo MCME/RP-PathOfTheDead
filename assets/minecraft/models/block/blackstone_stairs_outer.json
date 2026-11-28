@@ -1,0 +1,9 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "bottom": "block/blackstone",
+    "top": "block/blackstone",
+    "side": "block/blackstone",
+    "particle": "block/blackstone"
+  }
+}

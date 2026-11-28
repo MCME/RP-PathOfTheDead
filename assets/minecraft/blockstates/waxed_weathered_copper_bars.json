@@ -3,6 +3,10 @@
     "east=true,north=false,west=false,south=true": { "model": "block/ghost_pillar_2_fade_offset", "y":180, "uvlock": true },
     "east=false,north=false,west=true,south=true": { "model": "block/ghost_pillar_2_fade_offset", "y":270, "uvlock": true },
     "east=false,north=true,west=true,south=false": { "model": "block/ghost_pillar_2_fade_offset", "y":0 },
-    "east=true,north=true,west=false,south=false": { "model": "block/ghost_pillar_2_fade_offset", "y":90, "uvlock": true }
+    "east=true,north=true,west=false,south=false": { "model": "block/ghost_pillar_2_fade_offset", "y":90, "uvlock": true },
+    "east=true,north=false,west=true,south=true": { "model": "block/vertical_slab_ghost_pillar_2_fade", "y":180, "x":180, "uvlock": true },
+    "east=true,north=true,west=false,south=true": { "model": "block/vertical_slab_ghost_pillar_2_fade", "y":90, "x":180, "uvlock": true },
+    "east=true,north=true,west=true,south=false": { "model": "block/vertical_slab_ghost_pillar_2_fade", "x":180, "uvlock": true },
+    "east=false,north=true,west=true,south=true": { "model": "block/vertical_slab_ghost_pillar_2_fade", "y":270, "x":180, "uvlock": true }
   }
 }

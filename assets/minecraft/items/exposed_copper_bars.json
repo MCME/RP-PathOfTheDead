@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "minecraft:item/ghost_bars_fade_inv"
+    "model": "minecraft:item/held_glow/item/ghost_bars_fade_inv"
   }
-}
+}

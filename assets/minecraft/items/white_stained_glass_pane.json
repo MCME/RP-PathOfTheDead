@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "minecraft:block/ghost_fence_inventory"
+    "model": "minecraft:item/held_glow/block/ghost_fence_inventory"
   }
-}
+}

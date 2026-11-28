@@ -1,5 +1,5 @@
 {
-  "parent": "block/ballustrade",
+  "parent": "block/mud_brick_wall_ns",
   "textures": {
     "side": "block/mud_bricks"
   },

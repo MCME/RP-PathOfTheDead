@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "block/ghost_mud_rotated"
+      },
+      {
+        "model": "block/ghost_mud_rotated_2"
+      },
+      {
+        "model": "block/ghost_mud_rotated_3"
+      }
+    ]
+  }
+}

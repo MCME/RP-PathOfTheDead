@@ -29,6 +29,8 @@
 #define STONE_SCREEN_LEAST 3         // up to how many times smaller they get, close up, as a power of two (3: 8x)
 #define STONE_SCREEN_MOST 4          // up to how many times bigger they get, far away, as a power of two (4: 16x)
 #define STONE_SCREEN_CLEAR 0.45      // how much of its opacity the clearest pixels keep, 0 to 1
+#define STONE_SCREEN_OPACITY 1.2     // how much more opaque the ghost blocks (kind 7) are than their textures, before the blobs clear them: 1 as the textures, more less see-through - the fading ones (kind 6) keep their textures' own
+#define STONE_SCREEN_BLOB_OPACITY 1.8225 // ...and how much more opaque their blobs' clearest pixels are: STONE_SCREEN_CLEAR times this, 1 as the fading ones'
 #define STONE_SCREEN_SIZE 1.75       // as STONE_FIRE_SIZE, at STONE_SCREEN_DISTANCE - 64 times it a whole number of times 2 to the STONE_SCREEN_MOST (112/64; 1.5 was 1.17x bigger)
 #define STONE_SCREEN_WARP_SIZE 0.75  // as STONE_FIRE_WARP_SIZE, the same (48/64)
 #define STONE_SCREEN_PIXELS false    // whether its pixels grow with it, far away, as its blobs do (false: always a 16px texture's)

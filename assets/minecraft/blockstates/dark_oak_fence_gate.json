@@ -158,6 +158,210 @@
         "model": "block/vertical_slab_sulfur_bricks_3",
         "y": 270
       }
+    ],
+    "facing=south,in_wall=false,open=false,powered=true": [
+      {
+        "model": "block/vertical_slab_end_stone_bricks"
+      },
+      {
+        "model": "block/vertical_slab_end_stone_bricks_2"
+      },
+      {
+        "model": "block/vertical_slab_end_stone_bricks_3"
+      }
+    ],
+    "facing=west,in_wall=false,open=false,powered=true": [
+      {
+        "model": "block/vertical_slab_end_stone_bricks",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_end_stone_bricks_2",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_end_stone_bricks_3",
+        "y": 90
+      }
+    ],
+    "facing=north,in_wall=false,open=false,powered=true": [
+      {
+        "model": "block/vertical_slab_end_stone_bricks",
+        "y": 180
+      },
+      {
+        "model": "block/vertical_slab_end_stone_bricks_2",
+        "y": 180
+      },
+      {
+        "model": "block/vertical_slab_end_stone_bricks_3",
+        "y": 180
+      }
+    ],
+    "facing=east,in_wall=false,open=false,powered=true": [
+      {
+        "model": "block/vertical_slab_end_stone_bricks",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_end_stone_bricks_2",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_end_stone_bricks_3",
+        "y": 270
+      }
+    ],
+    "facing=south,in_wall=true,open=false,powered=false": [
+      {
+        "model": "block/vertical_slab_tuff_bricks"
+      },
+      {
+        "model": "block/vertical_slab_tuff_bricks_2"
+      },
+      {
+        "model": "block/vertical_slab_tuff_bricks_3"
+      }
+    ],
+    "facing=west,in_wall=true,open=false,powered=false": [
+      {
+        "model": "block/vertical_slab_tuff_bricks",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_tuff_bricks_2",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_tuff_bricks_3",
+        "y": 90
+      }
+    ],
+    "facing=north,in_wall=true,open=false,powered=false": [
+      {
+        "model": "block/vertical_slab_tuff_bricks",
+        "y": 180
+      },
+      {
+        "model": "block/vertical_slab_tuff_bricks_2",
+        "y": 180
+      },
+      {
+        "model": "block/vertical_slab_tuff_bricks_3",
+        "y": 180
+      }
+    ],
+    "facing=east,in_wall=true,open=false,powered=false": [
+      {
+        "model": "block/vertical_slab_tuff_bricks",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_tuff_bricks_2",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_tuff_bricks_3",
+        "y": 270
+      }
+    ],
+    "facing=south,in_wall=true,open=true,powered=false": [
+      {
+        "model": "block/vertical_slab_blackstone"
+      },
+      {
+        "model": "block/vertical_slab_blackstone_2"
+      },
+      {
+        "model": "block/vertical_slab_blackstone_3"
+      },
+      {
+        "model": "block/vertical_slab_blackstone_4"
+      },
+      {
+        "model": "block/vertical_slab_blackstone_5"
+      },
+      {
+        "model": "block/vertical_slab_blackstone_6"
+      }
+    ],
+    "facing=west,in_wall=true,open=true,powered=false": [
+      {
+        "model": "block/vertical_slab_blackstone",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_blackstone_2",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_blackstone_3",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_blackstone_4",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_blackstone_5",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_blackstone_6",
+        "y": 90
+      }
+    ],
+    "facing=north,in_wall=true,open=true,powered=false": [
+      {
+        "model": "block/vertical_slab_blackstone",
+        "y": 180
+      },
+      {
+        "model": "block/vertical_slab_blackstone_2",
+        "y": 180
+      },
+      {
+        "model": "block/vertical_slab_blackstone_3",
+        "y": 180
+      },
+      {
+        "model": "block/vertical_slab_blackstone_4",
+        "y": 180
+      },
+      {
+        "model": "block/vertical_slab_blackstone_5",
+        "y": 180
+      },
+      {
+        "model": "block/vertical_slab_blackstone_6",
+        "y": 180
+      }
+    ],
+    "facing=east,in_wall=true,open=true,powered=false": [
+      {
+        "model": "block/vertical_slab_blackstone",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_blackstone_2",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_blackstone_3",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_blackstone_4",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_blackstone_5",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_blackstone_6",
+        "y": 270
+      }
     ]
   }
 }

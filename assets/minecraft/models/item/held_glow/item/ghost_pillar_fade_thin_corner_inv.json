@@ -1,0 +1,85 @@
+{
+  "parent": "minecraft:item/ghost_pillar_fade_thin_corner_inv",
+  "elements": [
+    {
+      "from": [
+        -4.01,
+        -0.019,
+        -4.01
+      ],
+      "to": [
+        3.99,
+        15.986,
+        3.99
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          0,
+          8,
+          0
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#4"
+        },
+        "east": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#4"
+        },
+        "south": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#4"
+        },
+        "west": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#4"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#4",
+          "cullface": "up"
+        },
+        "down": {
+          "uv": [
+            0,
+            4,
+            8,
+            12
+          ],
+          "texture": "#4",
+          "cullface": "down"
+        }
+      },
+      "light_emission": 15
+    }
+  ]
+}

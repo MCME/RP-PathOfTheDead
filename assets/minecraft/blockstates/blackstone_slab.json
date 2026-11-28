@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "block/blackstone_slab"
+      },
+      {
+        "model": "block/blackstone_slab_2"
+      },
+      {
+        "model": "block/blackstone_slab_3"
+      },
+      {
+        "model": "block/blackstone_slab_4"
+      },
+      {
+        "model": "block/blackstone_slab_5"
+      },
+      {
+        "model": "block/blackstone_slab_6"
+      }
+    ],
+    "type=top": [
+      {
+        "model": "block/blackstone_slab_top"
+      },
+      {
+        "model": "block/blackstone_slab_top_2"
+      },
+      {
+        "model": "block/blackstone_slab_top_3"
+      },
+      {
+        "model": "block/blackstone_slab_top_4"
+      },
+      {
+        "model": "block/blackstone_slab_top_5"
+      },
+      {
+        "model": "block/blackstone_slab_top_6"
+      }
+    ],
+    "type=double": [
+      {
+        "model": "block/blackstone"
+      },
+      {
+        "model": "block/blackstone_2"
+      },
+      {
+        "model": "block/blackstone_3"
+      },
+      {
+        "model": "block/blackstone_4"
+      },
+      {
+        "model": "block/blackstone_5"
+      },
+      {
+        "model": "block/blackstone_6"
+      }
+    ]
+  }
+}

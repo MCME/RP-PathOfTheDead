@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube_no_culling",
+  "textures": {
+    "particle": "block/blackstone_brass_zigzag_3",
+    "down": "block/blackstone_brass_zigzag_top_3",
+    "up": "block/tuff_bricks_3",
+    "north": "block/blackstone_brass_zigzag_3",
+    "east": "block/blackstone_brass_zigzag_3",
+    "south": "block/blackstone_brass_zigzag_3",
+    "west": "block/blackstone_brass_zigzag_3"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/pillar_bones",
+  "textures": {
+    "4": "block/gray_stained_glass",
+    "particle": "block/gray_stained_glass"
+  }
+}

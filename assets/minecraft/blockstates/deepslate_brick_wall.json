@@ -224,28 +224,28 @@
     {
       "when": {"up": "true", "north": "tall", "east": "none", "south": "tall", "west": "tall"},
       "apply": [
-        {"model": "block/darkest_bricks_threequarter", "y": 90},
-        {"model": "block/darkest_bricks_threequarter_2", "y": 90},
-        {"model": "block/darkest_bricks_threequarter_3", "y": 90},
-        {"model": "block/darkest_bricks_threequarter_4", "y": 90}
+        {"model": "block/darkest_bricks_threequarter", "uvlock": true, "y": 90},
+        {"model": "block/darkest_bricks_threequarter_2", "uvlock": true, "y": 90},
+        {"model": "block/darkest_bricks_threequarter_3", "uvlock": true, "y": 90},
+        {"model": "block/darkest_bricks_threequarter_4", "uvlock": true, "y": 90}
       ]
     },
     {
       "when": {"up": "true", "north": "tall", "east": "tall", "south": "none", "west": "tall"},
       "apply": [
-        {"model": "block/darkest_bricks_threequarter", "y": 180},
-        {"model": "block/darkest_bricks_threequarter_2", "y": 180},
-        {"model": "block/darkest_bricks_threequarter_3", "y": 180},
-        {"model": "block/darkest_bricks_threequarter_4", "y": 180}
+        {"model": "block/darkest_bricks_threequarter", "uvlock": true, "y": 180},
+        {"model": "block/darkest_bricks_threequarter_2", "uvlock": true, "y": 180},
+        {"model": "block/darkest_bricks_threequarter_3", "uvlock": true, "y": 180},
+        {"model": "block/darkest_bricks_threequarter_4", "uvlock": true, "y": 180}
       ]
     },
     {
       "when": {"up": "true", "north": "tall", "east": "tall", "south": "tall", "west": "none"},
       "apply": [
-        {"model": "block/darkest_bricks_threequarter", "y": 270},
-        {"model": "block/darkest_bricks_threequarter_2", "y": 270},
-        {"model": "block/darkest_bricks_threequarter_3", "y": 270},
-        {"model": "block/darkest_bricks_threequarter_4", "y": 270}
+        {"model": "block/darkest_bricks_threequarter", "uvlock": true, "y": 270},
+        {"model": "block/darkest_bricks_threequarter_2", "uvlock": true, "y": 270},
+        {"model": "block/darkest_bricks_threequarter_3", "uvlock": true, "y": 270},
+        {"model": "block/darkest_bricks_threequarter_4", "uvlock": true, "y": 270}
       ]
     },
     {
@@ -260,28 +260,28 @@
     {
       "when": {"up": "true", "north": "low", "east": "none", "south": "low", "west": "low"},
       "apply": [
-        {"model": "block/darker_bricks_threequarter", "y": 90},
-        {"model": "block/darker_bricks_threequarter_2", "y": 90},
-        {"model": "block/darker_bricks_threequarter_3", "y": 90},
-        {"model": "block/darker_bricks_threequarter_4", "y": 90}
+        {"model": "block/darker_bricks_threequarter", "uvlock": true, "y": 90},
+        {"model": "block/darker_bricks_threequarter_2", "uvlock": true, "y": 90},
+        {"model": "block/darker_bricks_threequarter_3", "uvlock": true, "y": 90},
+        {"model": "block/darker_bricks_threequarter_4", "uvlock": true, "y": 90}
       ]
     },
     {
       "when": {"up": "true", "north": "low", "east": "low", "south": "none", "west": "low"},
       "apply": [
-        {"model": "block/darker_bricks_threequarter", "y": 180},
-        {"model": "block/darker_bricks_threequarter_2", "y": 180},
-        {"model": "block/darker_bricks_threequarter_3", "y": 180},
-        {"model": "block/darker_bricks_threequarter_4", "y": 180}
+        {"model": "block/darker_bricks_threequarter", "uvlock": true, "y": 180},
+        {"model": "block/darker_bricks_threequarter_2", "uvlock": true, "y": 180},
+        {"model": "block/darker_bricks_threequarter_3", "uvlock": true, "y": 180},
+        {"model": "block/darker_bricks_threequarter_4", "uvlock": true, "y": 180}
       ]
     },
     {
       "when": {"up": "true", "north": "low", "east": "low", "south": "low", "west": "none"},
       "apply": [
-        {"model": "block/darker_bricks_threequarter", "y": 270},
-        {"model": "block/darker_bricks_threequarter_2", "y": 270},
-        {"model": "block/darker_bricks_threequarter_3", "y": 270},
-        {"model": "block/darker_bricks_threequarter_4", "y": 270}
+        {"model": "block/darker_bricks_threequarter", "uvlock": true, "y": 270},
+        {"model": "block/darker_bricks_threequarter_2", "uvlock": true, "y": 270},
+        {"model": "block/darker_bricks_threequarter_3", "uvlock": true, "y": 270},
+        {"model": "block/darker_bricks_threequarter_4", "uvlock": true, "y": 270}
       ]
     }
   ]

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "": {
+      "model": "block/fading_ghost_bricks_threequarter",
+      "x": 270,
+      "uvlock": true
+    }
+  }
+}

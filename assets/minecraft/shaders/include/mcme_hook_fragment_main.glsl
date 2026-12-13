@@ -18,8 +18,8 @@ if (fluid == FOG_BLOCK) {
 // taken here, before branching, as they must be
 vec2 stoneScreenDu = dFdx(MCME_TEXCOORD);
 vec2 stoneScreenDv = dFdy(MCME_TEXCOORD);
-// the fading ghost blocks: the other ghost blocks' churning fire, growing
-// with distance and glowing where it is opaque (stone_screen.glsl), at their
+// the fading ghost blocks: the other ghost blocks' churning fire, at a fixed
+// size and glowing where it is opaque (stone_screen.glsl), at their
 // textures' own opacity...
 if (fluid == GHOST_SHIMMER && MCME_PASS_HAS(GHOST_SHIMMER)) {
     float shimmer = stoneScreenShimmer(fluidHere, MCME_SECONDS);

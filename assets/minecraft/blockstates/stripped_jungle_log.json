@@ -1,0 +1,46 @@
+{
+  "variants": {
+    "axis=x": [
+      {
+        "model": "block/light_pillar",
+        "y": 90,
+        "x": 90
+      },
+      {
+        "model": "block/light_pillar_2",
+        "y": 90,
+        "x": 90
+      },
+      {
+        "model": "block/light_pillar_3",
+        "y": 90,
+        "x": 90
+      }
+    ],
+    "axis=y": [
+      {
+        "model": "block/light_pillar"
+      },
+      {
+        "model": "block/light_pillar_2"
+      },
+      {
+        "model": "block/light_pillar_3"
+      }
+    ],
+    "axis=z": [
+      {
+        "model": "block/light_pillar",
+        "x": 90
+      },
+      {
+        "model": "block/light_pillar_2",
+        "x": 90
+      },
+      {
+        "model": "block/light_pillar_3",
+        "x": 90
+      }
+    ]
+  }
+}

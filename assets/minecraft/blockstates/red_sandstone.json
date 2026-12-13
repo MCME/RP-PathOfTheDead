@@ -1,0 +1,15 @@
+{
+    "variants": {
+        "": [
+            {
+                "model": "block/orange_framing"
+            },
+            {
+                "model": "block/orange_framing_2"
+            },
+            {
+                "model": "block/orange_framing_3"
+            }
+        ]
+    }
+}

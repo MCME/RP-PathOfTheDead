@@ -1,0 +1,408 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "minecraft:block/pale_moss_carpet"
+      },
+      "when": {
+        "bottom": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/pale_moss_carpet"
+      },
+      "when": {
+        "bottom": "false",
+        "east": "none",
+        "north": "none",
+        "south": "none",
+        "west": "none"
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": "tall",
+            "west": "low"
+          },
+          {
+            "north": "tall",
+            "south": "low|tall"
+          },
+          {
+            "east": "low|tall",
+            "north": "tall",
+            "west": "low|tall"
+          },
+          {
+            "east": "none",
+            "north": "tall",
+            "west": "none|low"
+          },
+          {
+            "bottom": "true",
+            "north": "tall"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/pale_moss_carpet_side_tall"
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": "low",
+            "west": "none|low"
+          },
+          {
+            "north": "low",
+            "south": "low|tall"
+          },
+          {
+            "east": "low|tall",
+            "north": "low"
+          },
+          {
+            "bottom": "true",
+            "north": "low"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/pale_moss_carpet_side_small"
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/pale_moss_carpet_side_tall"
+      },
+      "when": {
+        "bottom": "false",
+        "east": "none",
+        "north": "none",
+        "south": "none",
+        "west": "none"
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "east": "tall",
+            "west": "low|tall"
+          },
+          {
+            "east": "tall",
+            "north": "low|tall",
+            "south": "low|tall"
+          },
+          {
+            "east": "tall",
+            "north": "none|low",
+            "south": "none"
+          },
+          {
+            "bottom": "true",
+            "east": "tall"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/pale_moss_carpet_side_tall",
+        "uvlock": true,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "east": "low",
+            "west": "low|tall"
+          },
+          {
+            "east": "low",
+            "south": "low|tall"
+          },
+          {
+            "east": "low",
+            "north": "none|low"
+          },
+          {
+            "bottom": "true",
+            "east": "low"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/pale_moss_carpet_side_small",
+        "uvlock": true,
+        "y": 90
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/pale_moss_carpet_side_tall",
+        "uvlock": true,
+        "y": 90
+      },
+      "when": {
+        "bottom": "false",
+        "east": "none",
+        "north": "none",
+        "south": "none",
+        "west": "none"
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": "low|tall",
+            "south": "tall"
+          },
+          {
+            "east": "low|tall",
+            "south": "tall",
+            "west": "low|tall"
+          },
+          {
+            "east": "none|low",
+            "south": "tall",
+            "west": "none"
+          },
+          {
+            "bottom": "true",
+            "south": "tall"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/pale_moss_carpet_side_tall",
+        "uvlock": true,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "south": "low",
+            "west": "low|tall"
+          },
+          {
+            "north": "low|tall",
+            "south": "low"
+          },
+          {
+            "east": "none|low",
+            "south": "low"
+          },
+          {
+            "bottom": "true",
+            "south": "low"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/pale_moss_carpet_side_small",
+        "uvlock": true,
+        "y": 180
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/pale_moss_carpet_side_tall",
+        "uvlock": true,
+        "y": 180
+      },
+      "when": {
+        "bottom": "false",
+        "east": "none",
+        "north": "none",
+        "south": "none",
+        "west": "none"
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "south": "low",
+            "west": "tall"
+          },
+          {
+            "east": "low|tall",
+            "west": "tall"
+          },
+          {
+            "north": "low|tall",
+            "south": "low|tall",
+            "west": "tall"
+          },
+          {
+            "north": "none",
+            "south": "none|low",
+            "west": "tall"
+          },
+          {
+            "bottom": "true",
+            "west": "tall"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/pale_moss_carpet_side_tall",
+        "uvlock": true,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "south": "none|low",
+            "west": "low"
+          },
+          {
+            "north": "low|tall",
+            "west": "low"
+          },
+          {
+            "east": "low|tall",
+            "west": "low"
+          },
+          {
+            "bottom": "true",
+            "west": "low"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/pale_moss_carpet_side_small",
+        "uvlock": true,
+        "y": 270
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/pale_moss_carpet_side_tall",
+        "uvlock": true,
+        "y": 270
+      },
+      "when": {
+        "bottom": "false",
+        "east": "none",
+        "north": "none",
+        "south": "none",
+        "west": "none"
+      }
+    },
+    {
+      "when": {
+        "bottom": "false",
+        "east": "none",
+        "north": "tall",
+        "south": "none",
+        "west": "tall"
+      },
+      "apply": {
+        "model": "block/ghost_pillar_bones_2"
+      }
+    },
+    {
+      "when": {
+        "bottom": "false",
+        "east": "tall",
+        "north": "tall",
+        "south": "none",
+        "west": "none"
+      },
+      "apply": {
+        "model": "block/ghost_pillar_bones_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "bottom": "false",
+        "east": "tall",
+        "north": "none",
+        "south": "tall",
+        "west": "none"
+      },
+      "apply": {
+        "model": "block/ghost_pillar_bones_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "bottom": "false",
+        "east": "none",
+        "north": "none",
+        "south": "tall",
+        "west": "tall"
+      },
+      "apply": {
+        "model": "block/ghost_pillar_bones_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "bottom": "false",
+        "east": "none",
+        "north": "low",
+        "south": "none",
+        "west": "tall"
+      },
+      "apply": {
+        "model": "block/ghost_pillar_bones"
+      }
+    },
+    {
+      "when": {
+        "bottom": "false",
+        "east": "low",
+        "north": "tall",
+        "south": "none",
+        "west": "none"
+      },
+      "apply": {
+        "model": "block/ghost_pillar_bones",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "bottom": "false",
+        "east": "tall",
+        "north": "none",
+        "south": "low",
+        "west": "none"
+      },
+      "apply": {
+        "model": "block/ghost_pillar_bones",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "bottom": "false",
+        "east": "none",
+        "north": "none",
+        "south": "tall",
+        "west": "low"
+      },
+      "apply": {
+        "model": "block/ghost_pillar_bones",
+        "y": 270
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "": {
+      "model": "block/smooth_ghost_stone_threequarter",
+      "x": 270,
+      "uvlock": true
+    }
+  }
+}

@@ -1,14 +1,1557 @@
 {
   "multipart": [
-    {"apply": {"model": "minecraft:block/end_stone_brick_wall_post"}, "when": {"up": "true"}},
-    {"apply": {"model": "minecraft:block/end_stone_brick_wall_side", "uvlock": true}, "when": {"north": "low"}},
-    {"apply": {"model": "minecraft:block/end_stone_brick_wall_side", "uvlock": true, "y": 90}, "when": {"east": "low"}},
-    {"apply": {"model": "minecraft:block/end_stone_brick_wall_side", "uvlock": true, "y": 180}, "when": {"south": "low"}},
-    {"apply": {"model": "minecraft:block/end_stone_brick_wall_side", "uvlock": true, "y": 270}, "when": {"west": "low"}},
-    {"apply": {"model": "minecraft:block/end_stone_brick_wall_side_tall", "uvlock": true}, "when": {"AND": [{"north": "tall"}, {"OR": [{"north": "none|low"}, {"east": "none|low"}, {"south": "none|low"}, {"west": "none|low"}, {"up": "true"}]}]}},
-    {"apply": {"model": "minecraft:block/end_stone_brick_wall_side_tall", "uvlock": true, "y": 90}, "when": {"AND": [{"east": "tall"}, {"OR": [{"north": "none|low"}, {"east": "none|low"}, {"south": "none|low"}, {"west": "none|low"}, {"up": "true"}]}]}},
-    {"apply": {"model": "minecraft:block/end_stone_brick_wall_side_tall", "uvlock": true, "y": 180}, "when": {"AND": [{"south": "tall"}, {"OR": [{"north": "none|low"}, {"east": "none|low"}, {"south": "none|low"}, {"west": "none|low"}, {"up": "true"}]}]}},
-    {"apply": {"model": "minecraft:block/end_stone_brick_wall_side_tall", "uvlock": true, "y": 270}, "when": {"AND": [{"west": "tall"}, {"OR": [{"north": "none|low"}, {"east": "none|low"}, {"south": "none|low"}, {"west": "none|low"}, {"up": "true"}]}]}},
-    {"when": {"north": "tall", "east": "tall", "south": "tall", "west": "tall", "up": "false"}, "apply": [{"model": "block/ghost_cobblestone"}, {"model": "block/ghost_cobblestone_2"}, {"model": "block/ghost_cobblestone_3"}, {"model": "block/ghost_cobblestone_4"}, {"model": "block/ghost_cobblestone_5"}]}
+    {
+      "when": {
+        "OR": [
+          {
+            "east": "low|tall",
+            "west": "tall",
+            "up": "true"
+          },
+          {
+            "south": "tall",
+            "west": "low|tall",
+            "up": "true"
+          },
+          {
+            "north": "low|tall",
+            "south": "tall",
+            "up": "true"
+          },
+          {
+            "north": "low|tall",
+            "east": "none|tall",
+            "south": "low|tall",
+            "west": "none|tall",
+            "up": "true"
+          },
+          {
+            "south": "none|tall",
+            "west": "tall",
+            "up": "true"
+          },
+          {
+            "east": "tall",
+            "west": "low|tall",
+            "up": "true"
+          },
+          {
+            "north": "none|tall",
+            "east": "low|tall",
+            "south": "none|tall",
+            "west": "low|tall",
+            "up": "true"
+          },
+          {
+            "east": "none|tall",
+            "south": "tall",
+            "up": "true"
+          },
+          {
+            "east": "tall",
+            "south": "low|tall",
+            "up": "true"
+          },
+          {
+            "north": "none|tall",
+            "east": "tall",
+            "up": "true"
+          },
+          {
+            "north": "tall",
+            "south": "low|tall",
+            "up": "true"
+          },
+          {
+            "north": "tall",
+            "west": "none|tall",
+            "up": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/end_stone_brick_wall_post"
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": "low",
+            "south": "low|tall",
+            "up": "false"
+          },
+          {
+            "north": "low",
+            "west": "tall"
+          },
+          {
+            "north": "low",
+            "east": "low|tall",
+            "west": "low|tall",
+            "up": "false"
+          },
+          {
+            "north": "low",
+            "south": "tall"
+          },
+          {
+            "north": "low",
+            "east": "none|tall",
+            "south": "low|tall",
+            "west": "none|tall"
+          },
+          {
+            "north": "low",
+            "east": "none|tall",
+            "west": "none|tall",
+            "up": "false"
+          },
+          {
+            "north": "low",
+            "east": "tall",
+            "west": "low|tall"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/end_stone_brick_wall_side",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "east": "low",
+            "west": "low|tall",
+            "up": "false"
+          },
+          {
+            "north": "low|tall",
+            "east": "low",
+            "south": "low|tall",
+            "up": "false"
+          },
+          {
+            "east": "low",
+            "west": "tall"
+          },
+          {
+            "east": "low",
+            "south": "tall",
+            "west": "low|tall"
+          },
+          {
+            "north": "low|tall",
+            "east": "low",
+            "south": "tall"
+          },
+          {
+            "north": "none|tall",
+            "east": "low",
+            "south": "none|tall",
+            "west": "low|tall"
+          },
+          {
+            "north": "none|tall",
+            "east": "low",
+            "south": "none|tall",
+            "up": "false"
+          },
+          {
+            "north": "tall",
+            "east": "low"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/end_stone_brick_wall_side",
+        "uvlock": true,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "east": "low|tall",
+            "south": "low",
+            "west": "low|tall",
+            "up": "false"
+          },
+          {
+            "north": "low|tall",
+            "south": "low",
+            "up": "false"
+          },
+          {
+            "east": "low|tall",
+            "south": "low",
+            "west": "tall"
+          },
+          {
+            "north": "low|tall",
+            "east": "none|tall",
+            "south": "low",
+            "west": "none|tall"
+          },
+          {
+            "east": "tall",
+            "south": "low"
+          },
+          {
+            "east": "none|tall",
+            "south": "low",
+            "west": "none|tall",
+            "up": "false"
+          },
+          {
+            "north": "tall",
+            "south": "low"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/end_stone_brick_wall_side",
+        "uvlock": true,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "east": "low|tall",
+            "west": "low",
+            "up": "false"
+          },
+          {
+            "south": "tall",
+            "west": "low"
+          },
+          {
+            "north": "low|tall",
+            "south": "low|tall",
+            "west": "low",
+            "up": "false"
+          },
+          {
+            "east": "tall",
+            "west": "low"
+          },
+          {
+            "north": "none|tall",
+            "east": "low|tall",
+            "south": "none|tall",
+            "west": "low"
+          },
+          {
+            "north": "none|tall",
+            "south": "none|tall",
+            "west": "low",
+            "up": "false"
+          },
+          {
+            "north": "tall",
+            "south": "low|tall",
+            "west": "low"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/end_stone_brick_wall_side",
+        "uvlock": true,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": "tall",
+            "west": "low",
+            "up": "false"
+          },
+          {
+            "north": "tall",
+            "south": "low|tall",
+            "up": "true"
+          },
+          {
+            "north": "tall",
+            "south": "low|tall",
+            "west": "none|low"
+          },
+          {
+            "north": "tall",
+            "south": "none|low",
+            "west": "low|tall",
+            "up": "false"
+          },
+          {
+            "north": "tall",
+            "east": "low|tall",
+            "up": "true"
+          },
+          {
+            "north": "tall",
+            "east": "low|tall",
+            "west": "none|low"
+          },
+          {
+            "north": "tall",
+            "east": "none|low",
+            "west": "low|tall",
+            "up": "false"
+          },
+          {
+            "north": "tall",
+            "west": "none|tall",
+            "up": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/end_stone_brick_wall_side_tall",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "east": "tall",
+            "west": "low"
+          },
+          {
+            "east": "tall",
+            "south": "low|tall",
+            "west": "none|low"
+          },
+          {
+            "east": "tall",
+            "south": "none|low",
+            "west": "low|tall"
+          },
+          {
+            "north": "low|tall",
+            "east": "tall",
+            "west": "none|low",
+            "up": "false"
+          },
+          {
+            "north": "none|low",
+            "east": "tall",
+            "west": "low|tall"
+          },
+          {
+            "north": "none|tall",
+            "east": "tall",
+            "up": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/end_stone_brick_wall_side_tall",
+        "uvlock": true,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "south": "tall",
+            "west": "low"
+          },
+          {
+            "east": "low|tall",
+            "south": "tall",
+            "west": "none|low",
+            "up": "false"
+          },
+          {
+            "north": "low|tall",
+            "south": "tall",
+            "up": "true"
+          },
+          {
+            "east": "none|low",
+            "south": "tall",
+            "west": "low|tall"
+          },
+          {
+            "north": "low|tall",
+            "south": "tall",
+            "west": "none|low"
+          },
+          {
+            "north": "none|low",
+            "south": "tall",
+            "west": "low|tall"
+          },
+          {
+            "east": "none|tall",
+            "south": "tall",
+            "up": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/end_stone_brick_wall_side_tall",
+        "uvlock": true,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "south": "low",
+            "west": "tall",
+            "up": "false"
+          },
+          {
+            "east": "low|tall",
+            "west": "tall",
+            "up": "true"
+          },
+          {
+            "east": "low|tall",
+            "south": "none|low",
+            "west": "tall"
+          },
+          {
+            "east": "none|low",
+            "south": "low|tall",
+            "west": "tall",
+            "up": "false"
+          },
+          {
+            "north": "low|tall",
+            "west": "tall",
+            "up": "true"
+          },
+          {
+            "north": "low|tall",
+            "south": "none|low",
+            "west": "tall"
+          },
+          {
+            "north": "none|low",
+            "south": "low|tall",
+            "west": "tall",
+            "up": "false"
+          },
+          {
+            "south": "none|tall",
+            "west": "tall",
+            "up": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/end_stone_brick_wall_side_tall",
+        "uvlock": true,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "tall",
+        "east": "tall",
+        "south": "tall",
+        "west": "tall",
+        "up": "false"
+      },
+      "apply": [
+        {
+          "model": "block/ghost_cobblestone"
+        },
+        {
+          "model": "block/ghost_cobblestone_2"
+        },
+        {
+          "model": "block/ghost_cobblestone_3"
+        },
+        {
+          "model": "block/ghost_cobblestone_4"
+        },
+        {
+          "model": "block/ghost_cobblestone_5"
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "none",
+        "south": "none",
+        "west": "low",
+        "up": "false",
+        "waterlogged": "true"
+      },
+      "apply": {
+        "model": "block/light_bricks_side_stairs",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "none",
+        "south": "none",
+        "west": "low",
+        "up": "false",
+        "waterlogged": "false"
+      },
+      "apply": {
+        "model": "block/light_bricks_side_stairs",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "low",
+        "south": "none",
+        "west": "none",
+        "up": "false",
+        "waterlogged": "true"
+      },
+      "apply": {
+        "model": "block/light_bricks_side_stairs",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "low",
+        "south": "none",
+        "west": "none",
+        "up": "false",
+        "waterlogged": "false"
+      },
+      "apply": {
+        "model": "block/light_bricks_side_stairs",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "low",
+        "south": "low",
+        "west": "none",
+        "up": "false",
+        "waterlogged": "true"
+      },
+      "apply": {
+        "model": "block/light_bricks_side_stairs",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "low",
+        "south": "low",
+        "west": "none",
+        "up": "false",
+        "waterlogged": "false"
+      },
+      "apply": {
+        "model": "block/light_bricks_side_stairs",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "low",
+        "west": "low",
+        "up": "false",
+        "waterlogged": "true"
+      },
+      "apply": {
+        "model": "block/light_bricks_side_stairs"
+      }
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "low",
+        "west": "low",
+        "up": "false",
+        "waterlogged": "false"
+      },
+      "apply": {
+        "model": "block/light_bricks_side_stairs"
+      }
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "low",
+        "south": "low",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/light_bricks_threequarter"
+        },
+        {
+          "model": "block/light_bricks_threequarter_2"
+        },
+        {
+          "model": "block/light_bricks_threequarter_3"
+        },
+        {
+          "model": "block/light_bricks_threequarter_4"
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "low",
+        "south": "low",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/light_bricks_threequarter"
+        },
+        {
+          "model": "block/light_bricks_threequarter_2"
+        },
+        {
+          "model": "block/light_bricks_threequarter_3"
+        },
+        {
+          "model": "block/light_bricks_threequarter_4"
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "none",
+        "south": "low",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/light_bricks_threequarter",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "block/light_bricks_threequarter_2",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "block/light_bricks_threequarter_3",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "block/light_bricks_threequarter_4",
+          "uvlock": true,
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "none",
+        "south": "low",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/light_bricks_threequarter",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "block/light_bricks_threequarter_2",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "block/light_bricks_threequarter_3",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "block/light_bricks_threequarter_4",
+          "uvlock": true,
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "low",
+        "south": "none",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/light_bricks_threequarter",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "block/light_bricks_threequarter_2",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "block/light_bricks_threequarter_3",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "block/light_bricks_threequarter_4",
+          "uvlock": true,
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "low",
+        "south": "none",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/light_bricks_threequarter",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "block/light_bricks_threequarter_2",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "block/light_bricks_threequarter_3",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "block/light_bricks_threequarter_4",
+          "uvlock": true,
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "low",
+        "south": "low",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/light_bricks_threequarter",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "block/light_bricks_threequarter_2",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "block/light_bricks_threequarter_3",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "block/light_bricks_threequarter_4",
+          "uvlock": true,
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "low",
+        "south": "low",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/light_bricks_threequarter",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "block/light_bricks_threequarter_2",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "block/light_bricks_threequarter_3",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "block/light_bricks_threequarter_4",
+          "uvlock": true,
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "tall",
+        "east": "none",
+        "south": "none",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter"
+        },
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter"
+        },
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter"
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "tall",
+        "east": "none",
+        "south": "none",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter"
+        },
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter"
+        },
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter"
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "tall",
+        "south": "none",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter",
+          "y": 90
+        },
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter",
+          "y": 90
+        },
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "tall",
+        "south": "none",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter",
+          "y": 90
+        },
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter",
+          "y": 90
+        },
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "low",
+        "south": "tall",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter",
+          "y": 180
+        },
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter",
+          "y": 180
+        },
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "low",
+        "south": "tall",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter",
+          "y": 180
+        },
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter",
+          "y": 180
+        },
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "low",
+        "west": "tall",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter",
+          "y": 270
+        },
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter",
+          "y": 270
+        },
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "low",
+        "west": "tall",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter",
+          "y": 270
+        },
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter",
+          "y": 270
+        },
+        {
+          "model": "block/end_stone_bricks_framing_vertical_quarter",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "none",
+        "south": "none",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": {
+        "model": "block/end_stone_bricks_framing_vertical_stair",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "none",
+        "south": "none",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": {
+        "model": "block/end_stone_bricks_framing_vertical_stair",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "low",
+        "south": "none",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": {
+        "model": "block/end_stone_bricks_framing_vertical_stair"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "low",
+        "south": "none",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": {
+        "model": "block/end_stone_bricks_framing_vertical_stair"
+      }
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "low",
+        "south": "low",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": {
+        "model": "block/end_stone_bricks_framing_vertical_stair",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "low",
+        "south": "low",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": {
+        "model": "block/end_stone_bricks_framing_vertical_stair",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "low",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": {
+        "model": "block/end_stone_bricks_framing_vertical_stair",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "low",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": {
+        "model": "block/end_stone_bricks_framing_vertical_stair",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "none",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": {
+        "model": "block/end_stone_bricks_framing_pillar"
+      }
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "none",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": {
+        "model": "block/end_stone_bricks_framing_pillar"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "none",
+        "south": "none",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/vertical_slab_end_stone_bricks",
+          "y": 180
+        },
+        {
+          "model": "block/vertical_slab_end_stone_bricks_2",
+          "y": 180
+        },
+        {
+          "model": "block/vertical_slab_end_stone_bricks_3",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "none",
+        "south": "none",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/vertical_slab_end_stone_bricks",
+          "y": 180
+        },
+        {
+          "model": "block/vertical_slab_end_stone_bricks_2",
+          "y": 180
+        },
+        {
+          "model": "block/vertical_slab_end_stone_bricks_3",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "low",
+        "south": "none",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/vertical_slab_end_stone_bricks",
+          "y": 270
+        },
+        {
+          "model": "block/vertical_slab_end_stone_bricks_2",
+          "y": 270
+        },
+        {
+          "model": "block/vertical_slab_end_stone_bricks_3",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "low",
+        "south": "none",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/vertical_slab_end_stone_bricks",
+          "y": 270
+        },
+        {
+          "model": "block/vertical_slab_end_stone_bricks_2",
+          "y": 270
+        },
+        {
+          "model": "block/vertical_slab_end_stone_bricks_3",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "low",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/vertical_slab_end_stone_bricks"
+        },
+        {
+          "model": "block/vertical_slab_end_stone_bricks_2"
+        },
+        {
+          "model": "block/vertical_slab_end_stone_bricks_3"
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "low",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/vertical_slab_end_stone_bricks"
+        },
+        {
+          "model": "block/vertical_slab_end_stone_bricks_2"
+        },
+        {
+          "model": "block/vertical_slab_end_stone_bricks_3"
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "none",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/vertical_slab_end_stone_bricks",
+          "y": 90
+        },
+        {
+          "model": "block/vertical_slab_end_stone_bricks_2",
+          "y": 90
+        },
+        {
+          "model": "block/vertical_slab_end_stone_bricks_3",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "none",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/vertical_slab_end_stone_bricks",
+          "y": 90
+        },
+        {
+          "model": "block/vertical_slab_end_stone_bricks_2",
+          "y": 90
+        },
+        {
+          "model": "block/vertical_slab_end_stone_bricks_3",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "tall",
+        "east": "none",
+        "south": "none",
+        "west": "none",
+        "up": "false",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side"
+        },
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side_2"
+        },
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side_3"
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "tall",
+        "east": "none",
+        "south": "none",
+        "west": "none",
+        "up": "false",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side"
+        },
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side_2"
+        },
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side_3"
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "tall",
+        "south": "none",
+        "west": "none",
+        "up": "false",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side",
+          "y": 90
+        },
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side_2",
+          "y": 90
+        },
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side_3",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "tall",
+        "south": "none",
+        "west": "none",
+        "up": "false",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side",
+          "y": 90
+        },
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side_2",
+          "y": 90
+        },
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side_3",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "tall",
+        "west": "none",
+        "up": "false",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side",
+          "y": 180
+        },
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side_2",
+          "y": 180
+        },
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side_3",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "tall",
+        "west": "none",
+        "up": "false",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side",
+          "y": 180
+        },
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side_2",
+          "y": 180
+        },
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side_3",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "none",
+        "west": "tall",
+        "up": "false",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side",
+          "y": 270
+        },
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side_2",
+          "y": 270
+        },
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side_3",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "none",
+        "west": "tall",
+        "up": "false",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side",
+          "y": 270
+        },
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side_2",
+          "y": 270
+        },
+        {
+          "model": "block/end_stone_bricks_framing_pillar_side_3",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "low",
+        "south": "low",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": {
+        "model": "block/end_stone_bricks_framing_fancy_pillar"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "low",
+        "south": "low",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": {
+        "model": "block/end_stone_bricks_framing_fancy_pillar"
+      }
+    }
   ]
 }

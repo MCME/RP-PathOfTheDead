@@ -1,0 +1,7 @@
+{
+  "parent": "block/vertical_half_slab",
+  "textures": {
+    "slab": "block/resin_bricks",
+    "particle": "block/resin_bricks"
+  }
+}

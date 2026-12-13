@@ -1,0 +1,7 @@
+{
+  "parent": "block/deco_parent_n",
+  "textures": {
+    "base": "block/orange_framing",
+    "particle": "block/orange_framing"
+  }
+}

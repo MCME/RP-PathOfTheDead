@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "block/mixed_ghost_bricks_threequarter",
+        "x": 270,
+        "uvlock": true
+      },
+      {
+        "model": "block/mixed_ghost_bricks_threequarter_2",
+        "x": 270,
+        "uvlock": true
+      },
+      {
+        "model": "block/mixed_ghost_bricks_threequarter_3",
+        "x": 270,
+        "uvlock": true
+      }
+    ]
+  }
+}

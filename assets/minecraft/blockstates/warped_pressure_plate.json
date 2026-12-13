@@ -1,0 +1,68 @@
+{
+  "variants": {
+    "powered=false": [
+      {
+        "model": "block/shield_ground"
+      },
+      {
+        "model": "block/shield_ground",
+        "y": 90
+      },
+      {
+        "model": "block/shield_ground",
+        "y": 180
+      },
+      {
+        "model": "block/shield_ground",
+        "y": 270
+      },
+      {
+        "model": "block/shield_ground_2"
+      },
+      {
+        "model": "block/shield_ground_2",
+        "y": 90
+      },
+      {
+        "model": "block/shield_ground_2",
+        "y": 180
+      },
+      {
+        "model": "block/shield_ground_2",
+        "y": 270
+      }
+    ],
+    "powered=true": [
+      {
+        "model": "block/ghost_shield_ground"
+      },
+      {
+        "model": "block/ghost_shield_ground",
+        "y": 90
+      },
+      {
+        "model": "block/ghost_shield_ground",
+        "y": 180
+      },
+      {
+        "model": "block/ghost_shield_ground",
+        "y": 270
+      },
+      {
+        "model": "block/ghost_shield_ground_2"
+      },
+      {
+        "model": "block/ghost_shield_ground_2",
+        "y": 90
+      },
+      {
+        "model": "block/ghost_shield_ground_2",
+        "y": 180
+      },
+      {
+        "model": "block/ghost_shield_ground_2",
+        "y": 270
+      }
+    ]
+  }
+}

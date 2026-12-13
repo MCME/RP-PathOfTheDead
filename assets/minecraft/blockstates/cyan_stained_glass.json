@@ -2,19 +2,24 @@
   "variants": {
     "": [
       {
-        "model": "block/ghost_cobblestone"
+        "model": "block/weathered_ghost_bricks_threequarter",
+        "x": 90,
+        "uvlock": true
       },
       {
-        "model": "block/ghost_cobblestone_2"
+        "model": "block/weathered_ghost_bricks_threequarter_2",
+        "x": 90,
+        "uvlock": true
       },
       {
-        "model": "block/ghost_cobblestone_3"
+        "model": "block/weathered_ghost_bricks_threequarter_3",
+        "x": 90,
+        "uvlock": true
       },
       {
-        "model": "block/ghost_cobblestone_5"
-      },
-      {
-        "model": "block/ghost_cobblestone_5"
+        "model": "block/weathered_ghost_bricks_threequarter_4",
+        "x": 90,
+        "uvlock": true
       }
     ]
   }

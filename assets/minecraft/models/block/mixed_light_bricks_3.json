@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all_no_cull",
+  "textures": {
+    "all": "block/mixed_light_bricks_3"
+  }
+}

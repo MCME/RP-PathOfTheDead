@@ -1,6 +1,0 @@
-{
-    "parent": "block/cube_all_no_cull",
-    "textures": {
-        "all": "block/sulfur_bricks_3"
-    }
-}

@@ -1,6 +1,6 @@
 {
   "parent": "block/boulders_slab",
-  "textures": {
+  "textures": {"particle": "block/stone", 
     "stone": "block/polished_granite",
     "stone_1": "block/stone",
     "stone_2": "block/granite",

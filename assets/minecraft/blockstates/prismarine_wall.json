@@ -1,5 +1,8 @@
 {
     "variants": {
+        "east=none,north=none,south=none,up=true,west=none": {
+            "model": "block/yellow_stained_glass_med"
+        },
         "east=low,north=low,south=low,up=false,west=low": {
             "model": "block/fake_stone"
         },

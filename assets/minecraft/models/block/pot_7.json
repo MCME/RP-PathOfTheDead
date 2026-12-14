@@ -3,7 +3,7 @@
 	"textures": {
 		"0": "block/pot_7",
 		"1": "block/pot_lids",
-		"particle": "block/pot_lids"
+		"particle": "block/pot_7"
 	},
 	"elements": [
 		{

@@ -1,0 +1,7 @@
+{
+  "parent": "block/rim_parent",
+  "textures": {
+    "1": "block/light_gray_architrave_top",
+    "2": "block/light_smooth_stone_4"
+  }
+}

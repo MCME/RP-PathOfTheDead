@@ -1,0 +1,7 @@
+{
+  "parent": "block/deco_parent_n",
+  "textures": {
+    "base": "block/blackstone_4",
+    "particle": "block/blackstone_4"
+  }
+}

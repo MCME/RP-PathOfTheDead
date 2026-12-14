@@ -1,0 +1,7 @@
+{
+  "parent": "block/deco_parent_n",
+  "textures": {
+    "base": "block/red_nether_bricks_2",
+    "particle": "block/red_nether_bricks_2"
+  }
+}

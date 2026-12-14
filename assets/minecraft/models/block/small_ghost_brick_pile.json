@@ -1,8 +1,8 @@
 {
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "block/small_ghost_brick_pile",
-		"particle": "block/small_ghost_brick_pile"
+		"0": "block/ghost_bricks_weathered",
+		"particle": "block/ghost_bricks_weathered"
 	},
 	"elements": [
 		{

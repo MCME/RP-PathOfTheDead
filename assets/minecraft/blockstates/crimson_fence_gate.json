@@ -1,466 +1,479 @@
 {
-    "multipart": [
+  "variants": {
+    "facing=north,in_wall=true,open=true,powered=true": [
       {
-        "when": {
-          "facing": "south",
-          "in_wall": "false",
-          "open": "false",
-          "powered": "false"
-        },
-        "apply": [
-		{"model": "block/vertical_slab_polished_andesite"},
-		{"model": "block/vertical_slab_polished_andesite_2"},
-		{"model": "block/vertical_slab_polished_andesite_3"},
-		{"model": "block/vertical_slab_polished_andesite_4"},
-		{"model": "block/vertical_slab_polished_andesite_5"},
-		{"model": "block/vertical_slab_polished_andesite_6"}
-        ]
+        "model": "block/vertical_slab_dark_pillar",
+        "uvlock": false,
+        "y": 180
       },
       {
-        "when": {
-          "facing": "west",
-          "in_wall": "false",
-          "open": "false",
-          "powered": "false"
-        },
-        "apply": [
-		{"model": "block/vertical_slab_polished_andesite", "y": 90},
-		{"model": "block/vertical_slab_polished_andesite_2", "y": 90},
-		{"model": "block/vertical_slab_polished_andesite_3", "y": 90},
-		{"model": "block/vertical_slab_polished_andesite_4", "y": 90},
-		{"model": "block/vertical_slab_polished_andesite_5", "y": 90},
-		{"model": "block/vertical_slab_polished_andesite_6", "y": 90}
-        ]
+        "model": "block/vertical_slab_dark_pillar_2",
+        "uvlock": false,
+        "y": 180
       },
       {
-        "when": {
-          "facing": "north",
-          "in_wall": "false",
-          "open": "false",
-          "powered": "false"
-        },
-        "apply": [
-		{"model": "block/vertical_slab_polished_andesite", "y": 180},
-		{"model": "block/vertical_slab_polished_andesite_2", "y": 180},
-		{"model": "block/vertical_slab_polished_andesite_3", "y": 180},
-		{"model": "block/vertical_slab_polished_andesite_4", "y": 180},
-		{"model": "block/vertical_slab_polished_andesite_5", "y": 180},
-		{"model": "block/vertical_slab_polished_andesite_6", "y": 180}
-        ]
+        "model": "block/vertical_slab_dark_pillar_3",
+        "uvlock": false,
+        "y": 180
+      }
+    ],
+    "facing=north,in_wall=true,open=true,powered=false": [
+      {
+        "model": "block/dark_architrave_half",
+        "uvlock": false,
+        "y": 180
+      }
+    ],
+    "facing=north,in_wall=true,open=false,powered=true": [
+      {
+        "model": "block/vertical_slab_stone",
+        "y": 180
       },
       {
-        "when": {
-          "facing": "east",
-          "in_wall": "false",
-          "open": "false",
-          "powered": "false"
-        },
-        "apply": [
-		{"model": "block/vertical_slab_polished_andesite", "y": 270},
-		{"model": "block/vertical_slab_polished_andesite_2", "y": 270},
-		{"model": "block/vertical_slab_polished_andesite_3", "y": 270},
-		{"model": "block/vertical_slab_polished_andesite_4", "y": 270},
-		{"model": "block/vertical_slab_polished_andesite_5", "y": 270},
-		{"model": "block/vertical_slab_polished_andesite_6", "y": 270}
-        ]
+        "model": "block/vertical_slab_stone_2",
+        "y": 180
       },
       {
-        "when": {
-          "facing": "south",
-          "in_wall": "false",
-          "open": "true",
-          "powered": "false"
-        },
-        "apply": { 
-            "model": "block/vertical_slab_dripstone",
-             "uvlock": true 
-        }
-    
+        "model": "block/vertical_slab_stone_3",
+        "y": 180
       },
       {
-        "when": {
-          "facing": "west",
-          "in_wall": "false",
-          "open": "true",
-          "powered": "false"
-        },
-        "apply": { 
-            "model": "block/vertical_slab_dripstone",
-             "uvlock": true,
-              "y":90 
-        }
+        "model": "block/vertical_slab_stone_4",
+        "y": 180
       },
       {
-        "when": {
-          "facing": "north",
-          "in_wall": "false",
-          "open": "true",
-          "powered": "false"
-        },
-        "apply": { 
-            "model": "block/vertical_slab_dripstone",
-             "uvlock": true,
-              "y":180 
-        }
+        "model": "block/vertical_slab_stone_5",
+        "y": 180
       },
       {
-        "when": {
-          "facing": "east",
-          "in_wall": "false",
-          "open": "true",
-          "powered": "false"
-        },
-        "apply": { 
-            "model": "block/vertical_slab_dripstone",
-             "uvlock": true,
-              "y":270
-        }
+        "model": "block/vertical_slab_stone_6",
+        "y": 180
+      }
+    ],
+    "facing=north,in_wall=true,open=false,powered=false": {
+      "model": "block/vertical_slab_dark_dripstone",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=north,in_wall=false,open=true,powered=true": [
+      {
+        "model": "block/vertical_slab_double_slab_cobblestone",
+        "uvlock": false,
+        "y": 180
+      }
+    ],
+    "facing=north,in_wall=false,open=true,powered=false": {
+      "model": "block/vertical_slab_dripstone",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=north,in_wall=false,open=false,powered=true": [
+      {
+        "model": "block/vertical_slab_polished_granite",
+        "uvlock": true,
+        "y": 180
       },
       {
-        "when": {
-          "facing": "south",
-          "in_wall": "true",
-          "open": "false",
-          "powered": "false"
-        },
-        "apply": {
-          "model": "block/vertical_slab_dark_dripstone",
-          "uvlock": true
-        }
+        "model": "block/vertical_slab_polished_granite_2",
+        "uvlock": true,
+        "y": 180
       },
       {
-        "when": {
-          "facing": "west",
-          "in_wall": "true",
-          "open": "false",
-          "powered": "false"
-        },
-        "apply": {
-          "model": "block/vertical_slab_dark_dripstone",
-          "uvlock": true,
-          "y": 90
-        }
+        "model": "block/vertical_slab_polished_granite_3",
+        "uvlock": true,
+        "y": 180
       },
       {
-        "when": {
-          "facing": "north",
-          "in_wall": "true",
-          "open": "false",
-          "powered": "false"
-        },
-        "apply": {
-          "model": "block/vertical_slab_dark_dripstone",
-          "uvlock": true,
-          "y": 180
-        }
+        "model": "block/vertical_slab_polished_granite_4",
+        "uvlock": true,
+        "y": 180
       },
       {
-        "when": {
-          "facing": "east",
-          "in_wall": "true",
-          "open": "false",
-          "powered": "false"
-        },
-        "apply": {
-          "model": "block/vertical_slab_dark_dripstone",
-          "uvlock": true,
-          "y": 270
-        }
+        "model": "block/vertical_slab_polished_granite_5",
+        "uvlock": true,
+        "y": 180
       },
       {
-        "when": {
-          "facing": "south",
-          "in_wall": "true",
-          "open": "true",
-          "powered": "false"
-        },
-        "apply": [
-        {"model": "block/dark_architrave_half", "uvlock": false}
-		]
+        "model": "block/vertical_slab_polished_granite_6",
+        "uvlock": true,
+        "y": 180
+      }
+    ],
+    "facing=north,in_wall=false,open=false,powered=false": [
+      {
+        "model": "block/vertical_slab_polished_andesite",
+        "y": 180
       },
       {
-        "when": {
-          "facing": "west",
-          "in_wall": "true",
-          "open": "true",
-          "powered": "false"
-        },
-        "apply": [
-        {"model": "block/dark_architrave_half", "uvlock": false, "y": 90}
-		]
+        "model": "block/vertical_slab_polished_andesite_2",
+        "y": 180
       },
       {
-        "when": {
-          "facing": "north",
-          "in_wall": "true",
-          "open": "true",
-          "powered": "false"
-        },
-        "apply": [
-        {"model": "block/dark_architrave_half", "uvlock": false, "y": 180}
-		]
+        "model": "block/vertical_slab_polished_andesite_3",
+        "y": 180
       },
       {
-        "when": {
-          "facing": "east",
-          "in_wall": "true",
-          "open": "true",
-          "powered": "false"
-        },
-        "apply": [
-        {"model": "block/dark_architrave_half", "uvlock": false, "y": 270}
-		]
+        "model": "block/vertical_slab_polished_andesite_4",
+        "y": 180
       },
       {
-        "when": {
-          "facing": "south",
-          "in_wall": "false",
-          "open": "false",
-          "powered": "true"
-        },
-        "apply": [
-		{ "model": "block/vertical_slab_polished_granite",  "uvlock": true  },
-		{ "model": "block/vertical_slab_polished_granite_2",  "uvlock": true  },
-		{ "model": "block/vertical_slab_polished_granite_3",  "uvlock": true  },
-		{ "model": "block/vertical_slab_polished_granite_4",  "uvlock": true  },
-		{ "model": "block/vertical_slab_polished_granite_5",  "uvlock": true  },
-		{ "model": "block/vertical_slab_polished_granite_6",  "uvlock": true  }
-		]
+        "model": "block/vertical_slab_polished_andesite_5",
+        "y": 180
       },
       {
-        "when": {
-          "facing": "west",
-          "in_wall": "false",
-          "open": "false",
-          "powered": "true"
-        },
-        "apply": [
-		{ "model": "block/vertical_slab_polished_granite",  "uvlock": true, "y": 90  },
-		{ "model": "block/vertical_slab_polished_granite_2",  "uvlock": true, "y": 90  },
-		{ "model": "block/vertical_slab_polished_granite_3",  "uvlock": true, "y": 90  },
-		{ "model": "block/vertical_slab_polished_granite_4",  "uvlock": true, "y": 90  },
-		{ "model": "block/vertical_slab_polished_granite_5",  "uvlock": true, "y": 90  },
-		{ "model": "block/vertical_slab_polished_granite_6",  "uvlock": true, "y": 90  }
-		]
+        "model": "block/vertical_slab_polished_andesite_6",
+        "y": 180
+      }
+    ],
+    "facing=south,in_wall=true,open=true,powered=true": [
+      {
+        "model": "block/vertical_slab_dark_pillar",
+        "uvlock": false
       },
       {
-        "when": {
-          "facing": "north",
-          "in_wall": "false",
-          "open": "false",
-          "powered": "true"
-        },
-        "apply": [
-		{ "model": "block/vertical_slab_polished_granite",  "uvlock": true, "y": 180  },
-		{ "model": "block/vertical_slab_polished_granite_2",  "uvlock": true, "y": 180  },
-		{ "model": "block/vertical_slab_polished_granite_3",  "uvlock": true, "y": 180  },
-		{ "model": "block/vertical_slab_polished_granite_4",  "uvlock": true, "y": 180  },
-		{ "model": "block/vertical_slab_polished_granite_5",  "uvlock": true, "y": 180  },
-		{ "model": "block/vertical_slab_polished_granite_6",  "uvlock": true, "y": 180  }
-		]
+        "model": "block/vertical_slab_dark_pillar_2",
+        "uvlock": false
       },
       {
-        "when": {
-          "facing": "east",
-          "in_wall": "false",
-          "open": "false",
-          "powered": "true"
-        },
-        "apply": [
-		{ "model": "block/vertical_slab_polished_granite",  "uvlock": true, "y": 270  },
-		{ "model": "block/vertical_slab_polished_granite_2",  "uvlock": true, "y": 270  },
-		{ "model": "block/vertical_slab_polished_granite_3",  "uvlock": true, "y": 270  },
-		{ "model": "block/vertical_slab_polished_granite_4",  "uvlock": true, "y": 270  },
-		{ "model": "block/vertical_slab_polished_granite_5",  "uvlock": true, "y": 270  },
-		{ "model": "block/vertical_slab_polished_granite_6",  "uvlock": true, "y": 270  }
-		]
+        "model": "block/vertical_slab_dark_pillar_3",
+        "uvlock": false
+      }
+    ],
+    "facing=south,in_wall=true,open=true,powered=false": [
+      {
+        "model": "block/dark_architrave_half",
+        "uvlock": false
+      }
+    ],
+    "facing=south,in_wall=true,open=false,powered=true": [
+      {
+        "model": "block/vertical_slab_stone"
       },
       {
-        "when": {
-          "facing": "south",
-          "in_wall": "false",
-          "open": "true",
-          "powered": "true"
-        },
-        "apply": [
-        {"model": "block/vertical_slab_double_slab_cobblestone", "uvlock": false}
-        ]
+        "model": "block/vertical_slab_stone_2"
       },
       {
-        "when": {
-          "facing": "west",
-          "in_wall": "false",
-          "open": "true",
-          "powered": "true"
-        },
-        "apply": [
-        {"model": "block/vertical_slab_double_slab_cobblestone", "uvlock": false, "y": 90}
-        ]
+        "model": "block/vertical_slab_stone_3"
       },
       {
-        "when": {
-          "facing": "north",
-          "in_wall": "false",
-          "open": "true",
-          "powered": "true"
-        },
-        "apply": [
-        {"model": "block/vertical_slab_double_slab_cobblestone", "uvlock": false, "y": 180}
-        ]
+        "model": "block/vertical_slab_stone_4"
       },
       {
-        "when": {
-          "facing": "east",
-          "in_wall": "false",
-          "open": "true",
-          "powered": "true"
-        },
-        "apply": [
-        {"model": "block/vertical_slab_double_slab_cobblestone", "uvlock": false, "y": 270}
-        ]
+        "model": "block/vertical_slab_stone_5"
       },
       {
-        "when": {
-          "facing": "south",
-          "in_wall": "true",
-          "open": "false",
-          "powered": "true"
-        },
-        "apply": [
-		{"model": "block/vertical_slab_stone"},
-		{"model": "block/vertical_slab_stone_2"},
-		{"model": "block/vertical_slab_stone_3"},
-		{"model": "block/vertical_slab_stone_4"},
-		{"model": "block/vertical_slab_stone_5"},
-		{"model": "block/vertical_slab_stone_6"}
-        ]
+        "model": "block/vertical_slab_stone_6"
+      }
+    ],
+    "facing=south,in_wall=true,open=false,powered=false": {
+      "model": "block/vertical_slab_dark_dripstone",
+      "uvlock": true
+    },
+    "facing=south,in_wall=false,open=true,powered=true": [
+      {
+        "model": "block/vertical_slab_double_slab_cobblestone",
+        "uvlock": false
+      }
+    ],
+    "facing=south,in_wall=false,open=true,powered=false": {
+      "model": "block/vertical_slab_dripstone",
+      "uvlock": true
+    },
+    "facing=south,in_wall=false,open=false,powered=true": [
+      {
+        "model": "block/vertical_slab_polished_granite",
+        "uvlock": true
       },
       {
-        "when": {
-          "facing": "west",
-          "in_wall": "true",
-          "open": "false",
-          "powered": "true"
-        },
-        "apply": [
-		{"model": "block/vertical_slab_stone", "y": 90},
-		{"model": "block/vertical_slab_stone_2", "y": 90},
-		{"model": "block/vertical_slab_stone_3", "y": 90},
-		{"model": "block/vertical_slab_stone_4", "y": 90},
-		{"model": "block/vertical_slab_stone_5", "y": 90},
-		{"model": "block/vertical_slab_stone_6", "y": 90}
-        ]
+        "model": "block/vertical_slab_polished_granite_2",
+        "uvlock": true
       },
       {
-        "when": {
-          "facing": "north",
-          "in_wall": "true",
-          "open": "false",
-          "powered": "true"
-        },
-        "apply": [
-		{"model": "block/vertical_slab_stone", "y": 180},
-		{"model": "block/vertical_slab_stone_2", "y": 180},
-		{"model": "block/vertical_slab_stone_3", "y": 180},
-		{"model": "block/vertical_slab_stone_4", "y": 180},
-		{"model": "block/vertical_slab_stone_5", "y": 180},
-		{"model": "block/vertical_slab_stone_6", "y": 180}
-        ]
+        "model": "block/vertical_slab_polished_granite_3",
+        "uvlock": true
       },
       {
-        "when": {
-          "facing": "east",
-          "in_wall": "true",
-          "open": "false",
-          "powered": "true"
-        },
-        "apply": [
-		{"model": "block/vertical_slab_stone", "y": 270},
-		{"model": "block/vertical_slab_stone_2", "y": 270},
-		{"model": "block/vertical_slab_stone_3", "y": 270},
-		{"model": "block/vertical_slab_stone_4", "y": 270},
-		{"model": "block/vertical_slab_stone_5", "y": 270},
-		{"model": "block/vertical_slab_stone_6", "y": 270}
-        ]
+        "model": "block/vertical_slab_polished_granite_4",
+        "uvlock": true
       },
       {
-        "when": {
-          "facing": "south",
-          "in_wall": "true",
-          "open": "true",
-          "powered": "true"
-        },
-        "apply": [{
-          "model": "block/vertical_slab_dark_pillar",
-          "uvlock": false
-        },{
-          "model": "block/vertical_slab_dark_pillar_2",
-          "uvlock": false
-        },{
-          "model": "block/vertical_slab_dark_pillar_3",
-          "uvlock": false
-        }]
+        "model": "block/vertical_slab_polished_granite_5",
+        "uvlock": true
       },
       {
-        "when": {
-          "facing": "west",
-          "in_wall": "true",
-          "open": "true",
-          "powered": "true"
-        },
-        "apply": [{
-          "model": "block/vertical_slab_dark_pillar",
-          "uvlock": false,
-          "y": 90
-        },{
-          "model": "block/vertical_slab_dark_pillar_2",
-          "uvlock": false,
-          "y": 90
-        },{
-          "model": "block/vertical_slab_dark_pillar_3",
-          "uvlock": false,
-          "y": 90
-        }]
+        "model": "block/vertical_slab_polished_granite_6",
+        "uvlock": true
+      }
+    ],
+    "facing=south,in_wall=false,open=false,powered=false": [
+      {
+        "model": "block/vertical_slab_polished_andesite"
       },
       {
-        "when": {
-          "facing": "north",
-          "in_wall": "true",
-          "open": "true",
-          "powered": "true"
-        },
-        "apply": [{
-          "model": "block/vertical_slab_dark_pillar",
-          "uvlock": false, "y": 180
-        },{
-          "model": "block/vertical_slab_dark_pillar_2",
-          "uvlock": false, "y": 180
-        },{
-          "model": "block/vertical_slab_dark_pillar_3",
-          "uvlock": false, "y": 180
-        }]
+        "model": "block/vertical_slab_polished_andesite_2"
       },
       {
-        "when": {
-          "facing": "east",
-          "in_wall": "true",
-          "open": "true",
-          "powered": "true"
-        },
-        "apply": [{
-          "model": "block/vertical_slab_dark_pillar",
-          "uvlock": false,
-          "y": 270
-        },{
-          "model": "block/vertical_slab_dark_pillar_2",
-          "uvlock": false,
-          "y": 270
-        },{
-          "model": "block/vertical_slab_dark_pillar_3",
-          "uvlock": false,
-          "y": 270
-        }]
+        "model": "block/vertical_slab_polished_andesite_3"
+      },
+      {
+        "model": "block/vertical_slab_polished_andesite_4"
+      },
+      {
+        "model": "block/vertical_slab_polished_andesite_5"
+      },
+      {
+        "model": "block/vertical_slab_polished_andesite_6"
+      }
+    ],
+    "facing=east,in_wall=true,open=true,powered=true": [
+      {
+        "model": "block/vertical_slab_dark_pillar",
+        "uvlock": false,
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_dark_pillar_2",
+        "uvlock": false,
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_dark_pillar_3",
+        "uvlock": false,
+        "y": 270
+      }
+    ],
+    "facing=east,in_wall=true,open=true,powered=false": [
+      {
+        "model": "block/dark_architrave_half",
+        "uvlock": false,
+        "y": 270
+      }
+    ],
+    "facing=east,in_wall=true,open=false,powered=true": [
+      {
+        "model": "block/vertical_slab_stone",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_stone_2",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_stone_3",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_stone_4",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_stone_5",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_stone_6",
+        "y": 270
+      }
+    ],
+    "facing=east,in_wall=true,open=false,powered=false": {
+      "model": "block/vertical_slab_dark_dripstone",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=east,in_wall=false,open=true,powered=true": [
+      {
+        "model": "block/vertical_slab_double_slab_cobblestone",
+        "uvlock": false,
+        "y": 270
+      }
+    ],
+    "facing=east,in_wall=false,open=true,powered=false": {
+      "model": "block/vertical_slab_dripstone",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=east,in_wall=false,open=false,powered=true": [
+      {
+        "model": "block/vertical_slab_polished_granite",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_polished_granite_2",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_polished_granite_3",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_polished_granite_4",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_polished_granite_5",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_polished_granite_6",
+        "uvlock": true,
+        "y": 270
+      }
+    ],
+    "facing=east,in_wall=false,open=false,powered=false": [
+      {
+        "model": "block/vertical_slab_polished_andesite",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_polished_andesite_2",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_polished_andesite_3",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_polished_andesite_4",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_polished_andesite_5",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_polished_andesite_6",
+        "y": 270
+      }
+    ],
+    "facing=west,in_wall=true,open=true,powered=true": [
+      {
+        "model": "block/vertical_slab_dark_pillar",
+        "uvlock": false,
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_dark_pillar_2",
+        "uvlock": false,
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_dark_pillar_3",
+        "uvlock": false,
+        "y": 90
+      }
+    ],
+    "facing=west,in_wall=true,open=true,powered=false": [
+      {
+        "model": "block/dark_architrave_half",
+        "uvlock": false,
+        "y": 90
+      }
+    ],
+    "facing=west,in_wall=true,open=false,powered=true": [
+      {
+        "model": "block/vertical_slab_stone",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_stone_2",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_stone_3",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_stone_4",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_stone_5",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_stone_6",
+        "y": 90
+      }
+    ],
+    "facing=west,in_wall=true,open=false,powered=false": {
+      "model": "block/vertical_slab_dark_dripstone",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=west,in_wall=false,open=true,powered=true": [
+      {
+        "model": "block/vertical_slab_double_slab_cobblestone",
+        "uvlock": false,
+        "y": 90
+      }
+    ],
+    "facing=west,in_wall=false,open=true,powered=false": {
+      "model": "block/vertical_slab_dripstone",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=west,in_wall=false,open=false,powered=true": [
+      {
+        "model": "block/vertical_slab_polished_granite",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_polished_granite_2",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_polished_granite_3",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_polished_granite_4",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_polished_granite_5",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_polished_granite_6",
+        "uvlock": true,
+        "y": 90
+      }
+    ],
+    "facing=west,in_wall=false,open=false,powered=false": [
+      {
+        "model": "block/vertical_slab_polished_andesite",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_polished_andesite_2",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_polished_andesite_3",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_polished_andesite_4",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_polished_andesite_5",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_polished_andesite_6",
+        "y": 90
       }
     ]
   }
-  
+}

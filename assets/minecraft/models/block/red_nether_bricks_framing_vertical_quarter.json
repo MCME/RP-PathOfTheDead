@@ -1,0 +1,7 @@
+{
+  "parent": "block/vertical_half_slab",
+  "textures": {
+    "slab": "block/red_nether_bricks",
+    "particle": "block/red_nether_bricks"
+  }
+}

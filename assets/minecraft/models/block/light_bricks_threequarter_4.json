@@ -1,0 +1,8 @@
+{
+  "parent": "block/piston_extended",
+  "textures": {
+    "bottom": "block/light_bricks_4",
+    "side": "block/light_bricks_4",
+    "inside": "block/light_bricks_4"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/vertical_half_slab",
+  "textures": {
+    "slab": "block/orange_framing",
+    "particle": "block/orange_framing"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "block/light_bricks",
+    "top": "block/light_bricks",
+    "side": "block/light_bricks"
+  }
+}

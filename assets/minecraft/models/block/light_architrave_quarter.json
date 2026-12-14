@@ -1,0 +1,7 @@
+{
+  "parent": "block/architrave_quarter_parent",
+  "textures": {
+    "3": "block/mud_bricks_light",
+    "4": "block/light_pillar"
+  }
+}

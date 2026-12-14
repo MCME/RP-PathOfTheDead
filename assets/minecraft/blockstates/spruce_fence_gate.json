@@ -1,0 +1,190 @@
+{
+  "variants": {
+    "facing=north,in_wall=true,open=true,powered=true": {
+      "model": "minecraft:block/spruce_fence_gate_wall_open",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=north,in_wall=true,open=true,powered=false": {
+      "model": "minecraft:block/spruce_fence_gate_wall_open",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=north,in_wall=true,open=false,powered=true": {
+      "model": "block/vertical_slab_light_bricks",
+      "y": 180
+    },
+    "facing=north,in_wall=true,open=false,powered=false": {
+      "model": "minecraft:block/spruce_fence_gate_wall",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=north,in_wall=false,open=true,powered=true": {
+      "model": "minecraft:block/spruce_fence_gate_open",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=north,in_wall=false,open=true,powered=false": {
+      "model": "minecraft:block/spruce_fence_gate_open",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=north,in_wall=false,open=false,powered=true": [
+      {
+        "model": "block/vertical_slab_light_pillar",
+        "y": 180
+      },
+      {
+        "model": "block/vertical_slab_light_pillar_2",
+        "y": 180
+      },
+      {
+        "model": "block/vertical_slab_light_pillar_3",
+        "y": 180
+      }
+    ],
+    "facing=north,in_wall=false,open=false,powered=false": {
+      "model": "minecraft:block/spruce_fence_gate",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=south,in_wall=true,open=true,powered=true": {
+      "model": "minecraft:block/spruce_fence_gate_wall_open",
+      "uvlock": true
+    },
+    "facing=south,in_wall=true,open=true,powered=false": {
+      "model": "minecraft:block/spruce_fence_gate_wall_open",
+      "uvlock": true
+    },
+    "facing=south,in_wall=true,open=false,powered=true": {
+      "model": "block/vertical_slab_light_bricks",
+      "y": 0
+    },
+    "facing=south,in_wall=true,open=false,powered=false": {
+      "model": "minecraft:block/spruce_fence_gate_wall",
+      "uvlock": true
+    },
+    "facing=south,in_wall=false,open=true,powered=true": {
+      "model": "minecraft:block/spruce_fence_gate_open",
+      "uvlock": true
+    },
+    "facing=south,in_wall=false,open=true,powered=false": {
+      "model": "minecraft:block/spruce_fence_gate_open",
+      "uvlock": true
+    },
+    "facing=south,in_wall=false,open=false,powered=true": [
+      {
+        "model": "block/vertical_slab_light_pillar",
+        "y": 0
+      },
+      {
+        "model": "block/vertical_slab_light_pillar_2",
+        "y": 0
+      },
+      {
+        "model": "block/vertical_slab_light_pillar_3",
+        "y": 0
+      }
+    ],
+    "facing=south,in_wall=false,open=false,powered=false": {
+      "model": "minecraft:block/spruce_fence_gate",
+      "uvlock": true
+    },
+    "facing=east,in_wall=true,open=true,powered=true": {
+      "model": "minecraft:block/spruce_fence_gate_wall_open",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=east,in_wall=true,open=true,powered=false": {
+      "model": "minecraft:block/spruce_fence_gate_wall_open",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=east,in_wall=true,open=false,powered=true": {
+      "model": "block/vertical_slab_light_bricks",
+      "y": 270
+    },
+    "facing=east,in_wall=true,open=false,powered=false": {
+      "model": "minecraft:block/spruce_fence_gate_wall",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=east,in_wall=false,open=true,powered=true": {
+      "model": "minecraft:block/spruce_fence_gate_open",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=east,in_wall=false,open=true,powered=false": {
+      "model": "minecraft:block/spruce_fence_gate_open",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=east,in_wall=false,open=false,powered=true": [
+      {
+        "model": "block/vertical_slab_light_pillar",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_light_pillar_2",
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_light_pillar_3",
+        "y": 270
+      }
+    ],
+    "facing=east,in_wall=false,open=false,powered=false": {
+      "model": "minecraft:block/spruce_fence_gate",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=west,in_wall=true,open=true,powered=true": {
+      "model": "minecraft:block/spruce_fence_gate_wall_open",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=west,in_wall=true,open=true,powered=false": {
+      "model": "minecraft:block/spruce_fence_gate_wall_open",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=west,in_wall=true,open=false,powered=true": {
+      "model": "block/vertical_slab_light_bricks",
+      "y": 90
+    },
+    "facing=west,in_wall=true,open=false,powered=false": {
+      "model": "minecraft:block/spruce_fence_gate_wall",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=west,in_wall=false,open=true,powered=true": {
+      "model": "minecraft:block/spruce_fence_gate_open",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=west,in_wall=false,open=true,powered=false": {
+      "model": "minecraft:block/spruce_fence_gate_open",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=west,in_wall=false,open=false,powered=true": [
+      {
+        "model": "block/vertical_slab_light_pillar",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_light_pillar_2",
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_light_pillar_3",
+        "y": 90
+      }
+    ],
+    "facing=west,in_wall=false,open=false,powered=false": {
+      "model": "minecraft:block/spruce_fence_gate",
+      "uvlock": true,
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "item/architrave_bottom_inv_parent",
+  "textures": {
+    "texture": "block/mud_bricks_light",
+    "side": "block/light_pillar"
+  }
+}

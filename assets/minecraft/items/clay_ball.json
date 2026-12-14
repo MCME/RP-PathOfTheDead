@@ -5275,7 +5275,7 @@
                 "threshold": 2553,
                 "model": {
                     "type": "model",
-                    "model": "minecraft:item/held_glow/block/half_mud_bricks_smooth_ghost_stone"
+                    "model": "minecraft:item/held_glow/block/lg_framing_ghost"
                 }
             },
             {
@@ -5381,6 +5381,426 @@
                 "model": {
                     "type": "model",
                     "model": "block/mud_brick_wall_ns_west_full"
+                }
+            },
+            {
+                "threshold": 2569,
+                "model": {
+                    "type": "model",
+                    "model": "block/ghost_pillar_bones_2"
+                }
+            },
+            {
+                "threshold": 2570,
+                "model": {
+                    "type": "model",
+                    "model": "block/ghost_pillar_bones"
+                }
+            },
+            {
+                "threshold": 2571,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_light_bricks_bottom"
+                }
+            },
+            {
+                "threshold": 2572,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_brick_vertical_thin_slab"
+                }
+            },
+            {
+                "threshold": 2573,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_bricks_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 2574,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_bricks_side_stairs"
+                }
+            },
+            {
+                "threshold": 2575,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_light_bricks"
+                }
+            },
+            {
+                "threshold": 2576,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_stone_rim"
+                }
+            },
+            {
+                "threshold": 2577,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_architrave_half"
+                }
+            },
+            {
+                "threshold": 2578,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_light_pillar"
+                }
+            },
+            {
+                "threshold": 2579,
+                "model": {
+                    "type": "model",
+                    "model": "item/light_architrave_bottom_half_inv"
+                }
+            },
+            {
+                "threshold": 2580,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_mixed_light_brick"
+                }
+            },
+            {
+                "threshold": 2581,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_bricks_threequarter"
+                }
+            },
+            {
+                "threshold": 2582,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_bricks_quarter_top"
+                }
+            },
+            {
+                "threshold": 2583,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_bricks_quarter_bottom"
+                }
+            },
+            {
+                "threshold": 2584,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_architrave"
+                }
+            },
+            {
+                "threshold": 2585,
+                "model": {
+                    "type": "model",
+                    "model": "item/light_architrave_bottom_inv"
+                }
+            },
+            {
+                "threshold": 2586,
+                "model": {
+                    "type": "model",
+                    "model": "block/mixed_light_bricks"
+                }
+            },
+            {
+                "threshold": 2587,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_architrave_quarter"
+                }
+            },
+            {
+                "threshold": 2588,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_pillar_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 2589,
+                "model": {
+                    "type": "model",
+                    "model": "item/light_architrave_bottom_quarter_inv"
+                }
+            },
+            {
+                "threshold": 2590,
+                "model": {
+                    "type": "model",
+                    "model": "minecraft:item/held_glow/block/lg_framing_ghost_h"
+                }
+            },
+            {
+                "threshold": 2591,
+                "model": {
+                    "type": "model",
+                    "model": "minecraft:item/held_glow/block/lg_bricks_ghost"
+                }
+            },
+            {
+                "threshold": 2592,
+                "model": {
+                    "type": "model",
+                    "model": "minecraft:item/held_glow/block/lg_bricks_ghost_h"
+                }
+            },
+            {
+                "threshold": 2593,
+                "model": {
+                    "type": "model",
+                    "model": "block/double_slab_nether_brick"
+                }
+            },
+            {
+                "threshold": 2594,
+                "model": {
+                    "type": "model",
+                    "model": "block/double_slab_light_brick"
+                }
+            },
+            {
+                "threshold": 2595,
+                "model": {
+                    "type": "model",
+                    "model": "block/double_slab_deepslate_brick"
+                }
+            },
+            {
+                "threshold": 2596,
+                "model": {
+                    "type": "model",
+                    "model": "block/red_nether_bricks_framing_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 2597,
+                "model": {
+                    "type": "model",
+                    "model": "block/red_nether_bricks_framing_vertical_stair"
+                }
+            },
+            {
+                "threshold": 2598,
+                "model": {
+                    "type": "model",
+                    "model": "block/red_nether_bricks_framing_pillar"
+                }
+            },
+            {
+                "threshold": 2599,
+                "model": {
+                    "type": "model",
+                    "model": "block/tuff_bricks_framing_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 2600,
+                "model": {
+                    "type": "model",
+                    "model": "block/tuff_bricks_framing_vertical_stair"
+                }
+            },
+            {
+                "threshold": 2601,
+                "model": {
+                    "type": "model",
+                    "model": "block/tuff_bricks_framing_pillar"
+                }
+            },
+            {
+                "threshold": 2602,
+                "model": {
+                    "type": "model",
+                    "model": "block/blackstone_framing_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 2603,
+                "model": {
+                    "type": "model",
+                    "model": "block/blackstone_framing_vertical_stair"
+                }
+            },
+            {
+                "threshold": 2604,
+                "model": {
+                    "type": "model",
+                    "model": "block/blackstone_framing_pillar"
+                }
+            },
+            {
+                "threshold": 2605,
+                "model": {
+                    "type": "model",
+                    "model": "block/end_stone_bricks_framing_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 2606,
+                "model": {
+                    "type": "model",
+                    "model": "block/end_stone_bricks_framing_vertical_stair"
+                }
+            },
+            {
+                "threshold": 2607,
+                "model": {
+                    "type": "model",
+                    "model": "block/end_stone_bricks_framing_pillar"
+                }
+            },
+            {
+                "threshold": 2608,
+                "model": {
+                    "type": "model",
+                    "model": "block/sulfur_bricks_framing_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 2609,
+                "model": {
+                    "type": "model",
+                    "model": "block/sulfur_bricks_framing_vertical_stair"
+                }
+            },
+            {
+                "threshold": 2610,
+                "model": {
+                    "type": "model",
+                    "model": "block/sulfur_bricks_framing_pillar"
+                }
+            },
+            {
+                "threshold": 2611,
+                "model": {
+                    "type": "model",
+                    "model": "block/resin_bricks_framing_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 2612,
+                "model": {
+                    "type": "model",
+                    "model": "block/resin_bricks_framing_vertical_stair"
+                }
+            },
+            {
+                "threshold": 2613,
+                "model": {
+                    "type": "model",
+                    "model": "block/resin_bricks_framing_pillar"
+                }
+            },
+            {
+                "threshold": 2614,
+                "model": {
+                    "type": "model",
+                    "model": "block/red_nether_bricks_framing_pillar_side"
+                }
+            },
+            {
+                "threshold": 2615,
+                "model": {
+                    "type": "model",
+                    "model": "block/tuff_bricks_framing_pillar_side"
+                }
+            },
+            {
+                "threshold": 2616,
+                "model": {
+                    "type": "model",
+                    "model": "block/blackstone_framing_pillar_side"
+                }
+            },
+            {
+                "threshold": 2617,
+                "model": {
+                    "type": "model",
+                    "model": "block/end_stone_bricks_framing_pillar_side"
+                }
+            },
+            {
+                "threshold": 2618,
+                "model": {
+                    "type": "model",
+                    "model": "block/sulfur_bricks_framing_pillar_side"
+                }
+            },
+            {
+                "threshold": 2619,
+                "model": {
+                    "type": "model",
+                    "model": "block/resin_bricks_framing_pillar_side"
+                }
+            },
+            {
+                "threshold": 2620,
+                "model": {
+                    "type": "model",
+                    "model": "block/red_nether_bricks_framing_rim"
+                }
+            },
+            {
+                "threshold": 2621,
+                "model": {
+                    "type": "model",
+                    "model": "block/mud_bricks_framing_rim"
+                }
+            },
+            {
+                "threshold": 2622,
+                "model": {
+                    "type": "model",
+                    "model": "block/tuff_bricks_framing_rim"
+                }
+            },
+            {
+                "threshold": 2623,
+                "model": {
+                    "type": "model",
+                    "model": "block/blackstone_framing_rim"
+                }
+            },
+            {
+                "threshold": 2624,
+                "model": {
+                    "type": "model",
+                    "model": "block/end_stone_bricks_framing_rim"
+                }
+            },
+            {
+                "threshold": 2625,
+                "model": {
+                    "type": "model",
+                    "model": "block/sulfur_bricks_framing_rim"
+                }
+            },
+            {
+                "threshold": 2626,
+                "model": {
+                    "type": "model",
+                    "model": "block/resin_bricks_framing_rim"
+                }
+            },
+            {
+                "threshold": 2627,
+                "model": {
+                    "type": "model",
+                    "model": "block/shield_ground_2"
+                }
+            },
+            {
+                "threshold": 2628,
+                "model": {
+                    "type": "model",
+                    "model": "minecraft:item/held_glow/block/ghost_shield_ground_2"
                 }
             }
         ]

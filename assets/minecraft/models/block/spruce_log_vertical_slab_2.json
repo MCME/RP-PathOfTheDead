@@ -2,7 +2,7 @@
 	"credit": "Made with Blockbench",
 	"textures": {
 		"0": "block/spruce_wood_2",
-		"particle": "block/spruce_wood_3"
+		"particle": "block/spruce_wood_2"
 	},
 	"elements": [
 		{

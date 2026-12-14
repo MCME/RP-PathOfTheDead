@@ -1,0 +1,6 @@
+{
+  "parent": "block/framing_rim_parent",
+  "textures": {
+    "all": "block/tuff_bricks"
+  }
+}

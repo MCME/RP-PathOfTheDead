@@ -7,7 +7,7 @@
 		"1": "block/mud_bricks_2",
 		"2": "block/smooth_stone",
 		"3": "block/mud_bricks_3",
-		"particle": "block/mud_bricks_3"
+		"particle": "block/bricks"
 	},
 	"elements": [
 		{

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "block/small_light_bricks"
+      },
+      {
+        "model": "block/small_light_bricks_2"
+      },
+      {
+        "model": "block/small_light_bricks_3"
+      }
+    ]
+  }
+}

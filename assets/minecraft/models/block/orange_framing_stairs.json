@@ -1,0 +1,9 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "bottom": "block/orange_framing",
+    "top": "block/orange_framing",
+    "side": "block/orange_framing",
+    "particle": "block/orange_framing"
+  }
+}

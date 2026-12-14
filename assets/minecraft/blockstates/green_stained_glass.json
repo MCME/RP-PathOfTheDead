@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "": {
+      "model": "block/ghost_cobblestone_threequarter",
+      "x": 90,
+      "uvlock": true
+    }
+  }
+}

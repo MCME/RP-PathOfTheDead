@@ -1,5 +1,5 @@
 {
-  "parent": "minecraft:block/purple_stained_glass",
+  "parent": "minecraft:block/ghost_cobblestone",
   "elements": [
     {
       "from": [

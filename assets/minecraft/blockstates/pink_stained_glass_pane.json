@@ -18,15 +18,93 @@
       "when": {
         "OR": [
           {
-            "north": "true"
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "west": "true"
           },
           {
-            "east": "true"
+            "east": "false",
+            "north": "false",
+            "south": "true",
+            "west": "false"
           },
           {
-            "south": "true"
+            "east": "false",
+            "north": "false",
+            "south": "true",
+            "west": "true"
           },
           {
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "west": "false"
+          },
+          {
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "west": "true"
+          },
+          {
+            "east": "false",
+            "north": "true",
+            "south": "true",
+            "west": "false"
+          },
+          {
+            "east": "false",
+            "north": "true",
+            "south": "true",
+            "west": "true"
+          },
+          {
+            "east": "true",
+            "north": "false",
+            "south": "false",
+            "west": "false"
+          },
+          {
+            "east": "true",
+            "north": "false",
+            "south": "false",
+            "west": "true"
+          },
+          {
+            "east": "true",
+            "north": "false",
+            "south": "true",
+            "west": "false"
+          },
+          {
+            "east": "true",
+            "north": "false",
+            "south": "true",
+            "west": "true"
+          },
+          {
+            "east": "true",
+            "north": "true",
+            "south": "false",
+            "west": "false"
+          },
+          {
+            "east": "true",
+            "north": "true",
+            "south": "false",
+            "west": "true"
+          },
+          {
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "west": "false"
+          },
+          {
+            "east": "true",
+            "north": "true",
+            "south": "true",
             "west": "true"
           }
         ]
@@ -37,16 +115,114 @@
         "model": "minecraft:block/pink_stained_glass_pane_side"
       },
       "when": {
-        "north": "true"
+        "OR": [
+          {
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "west": "false"
+          },
+          {
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "west": "true"
+          },
+          {
+            "east": "false",
+            "north": "true",
+            "south": "true",
+            "west": "false"
+          },
+          {
+            "east": "false",
+            "north": "true",
+            "south": "true",
+            "west": "true"
+          },
+          {
+            "east": "true",
+            "north": "true",
+            "south": "false",
+            "west": "false"
+          },
+          {
+            "east": "true",
+            "north": "true",
+            "south": "false",
+            "west": "true"
+          },
+          {
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "west": "false"
+          },
+          {
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "west": "true"
+          }
+        ]
       }
     },
     {
       "apply": {
         "model": "minecraft:block/pink_stained_glass_pane_side",
-        "y": 90, "uvlock": true
+        "y": 90
       },
       "when": {
-        "east": "true"
+        "OR": [
+          {
+            "east": "true",
+            "north": "false",
+            "south": "false",
+            "west": "false"
+          },
+          {
+            "east": "true",
+            "north": "false",
+            "south": "false",
+            "west": "true"
+          },
+          {
+            "east": "true",
+            "north": "false",
+            "south": "true",
+            "west": "false"
+          },
+          {
+            "east": "true",
+            "north": "false",
+            "south": "true",
+            "west": "true"
+          },
+          {
+            "east": "true",
+            "north": "true",
+            "south": "false",
+            "west": "false"
+          },
+          {
+            "east": "true",
+            "north": "true",
+            "south": "false",
+            "west": "true"
+          },
+          {
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "west": "false"
+          },
+          {
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "west": "true"
+          }
+        ]
       }
     },
     {
@@ -54,16 +230,114 @@
         "model": "minecraft:block/pink_stained_glass_pane_side_alt"
       },
       "when": {
-        "south": "true"
+        "OR": [
+          {
+            "east": "false",
+            "north": "false",
+            "south": "true",
+            "west": "false"
+          },
+          {
+            "east": "false",
+            "north": "false",
+            "south": "true",
+            "west": "true"
+          },
+          {
+            "east": "false",
+            "north": "true",
+            "south": "true",
+            "west": "false"
+          },
+          {
+            "east": "false",
+            "north": "true",
+            "south": "true",
+            "west": "true"
+          },
+          {
+            "east": "true",
+            "north": "false",
+            "south": "true",
+            "west": "false"
+          },
+          {
+            "east": "true",
+            "north": "false",
+            "south": "true",
+            "west": "true"
+          },
+          {
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "west": "false"
+          },
+          {
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "west": "true"
+          }
+        ]
       }
     },
     {
       "apply": {
         "model": "minecraft:block/pink_stained_glass_pane_side_alt",
-        "y": 90, "uvlock": true
+        "y": 90
       },
       "when": {
-        "west": "true"
+        "OR": [
+          {
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "west": "true"
+          },
+          {
+            "east": "false",
+            "north": "false",
+            "south": "true",
+            "west": "true"
+          },
+          {
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "west": "true"
+          },
+          {
+            "east": "false",
+            "north": "true",
+            "south": "true",
+            "west": "true"
+          },
+          {
+            "east": "true",
+            "north": "false",
+            "south": "false",
+            "west": "true"
+          },
+          {
+            "east": "true",
+            "north": "false",
+            "south": "true",
+            "west": "true"
+          },
+          {
+            "east": "true",
+            "north": "true",
+            "south": "false",
+            "west": "true"
+          },
+          {
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "west": "true"
+          }
+        ]
       }
     },
     {
@@ -73,15 +347,45 @@
       "when": {
         "OR": [
           {
+            "east": "false",
             "north": "false",
-            "east": "true"
+            "south": "false",
+            "west": "true"
           },
           {
+            "east": "false",
             "north": "false",
-            "south": "true"
+            "south": "true",
+            "west": "false"
           },
           {
+            "east": "false",
             "north": "false",
+            "south": "true",
+            "west": "true"
+          },
+          {
+            "east": "true",
+            "north": "false",
+            "south": "false",
+            "west": "false"
+          },
+          {
+            "east": "true",
+            "north": "false",
+            "south": "false",
+            "west": "true"
+          },
+          {
+            "east": "true",
+            "north": "false",
+            "south": "true",
+            "west": "false"
+          },
+          {
+            "east": "true",
+            "north": "false",
+            "south": "true",
             "west": "true"
           }
         ]
@@ -95,14 +399,44 @@
         "OR": [
           {
             "east": "false",
-            "north": "true"
+            "north": "false",
+            "south": "false",
+            "west": "true"
           },
           {
             "east": "false",
-            "south": "true"
+            "north": "false",
+            "south": "true",
+            "west": "false"
           },
           {
             "east": "false",
+            "north": "false",
+            "south": "true",
+            "west": "true"
+          },
+          {
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "west": "false"
+          },
+          {
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "west": "true"
+          },
+          {
+            "east": "false",
+            "north": "true",
+            "south": "true",
+            "west": "false"
+          },
+          {
+            "east": "false",
+            "north": "true",
+            "south": "true",
             "west": "true"
           }
         ]
@@ -111,19 +445,49 @@
     {
       "apply": {
         "model": "minecraft:block/pink_stained_glass_pane_noside_alt",
-        "y": 90, "uvlock": true
+        "y": 90
       },
       "when": {
         "OR": [
           {
+            "east": "false",
+            "north": "false",
             "south": "false",
-            "north": "true"
+            "west": "true"
           },
           {
+            "east": "false",
+            "north": "true",
             "south": "false",
-            "east": "true"
+            "west": "false"
           },
           {
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "west": "true"
+          },
+          {
+            "east": "true",
+            "north": "false",
+            "south": "false",
+            "west": "false"
+          },
+          {
+            "east": "true",
+            "north": "false",
+            "south": "false",
+            "west": "true"
+          },
+          {
+            "east": "true",
+            "north": "true",
+            "south": "false",
+            "west": "false"
+          },
+          {
+            "east": "true",
+            "north": "true",
             "south": "false",
             "west": "true"
           }
@@ -133,21 +497,51 @@
     {
       "apply": {
         "model": "minecraft:block/pink_stained_glass_pane_noside",
-        "y": 270, "uvlock": true
+        "y": 270
       },
       "when": {
         "OR": [
           {
-            "west": "false",
-            "north": "true"
+            "east": "false",
+            "north": "false",
+            "south": "true",
+            "west": "false"
           },
           {
-            "west": "false",
-            "east": "true"
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "west": "false"
           },
           {
-            "west": "false",
-            "south": "true"
+            "east": "false",
+            "north": "true",
+            "south": "true",
+            "west": "false"
+          },
+          {
+            "east": "true",
+            "north": "false",
+            "south": "false",
+            "west": "false"
+          },
+          {
+            "east": "true",
+            "north": "false",
+            "south": "true",
+            "west": "false"
+          },
+          {
+            "east": "true",
+            "north": "true",
+            "south": "false",
+            "west": "false"
+          },
+          {
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "west": "false"
           }
         ]
       }

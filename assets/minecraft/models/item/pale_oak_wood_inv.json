@@ -2,7 +2,7 @@
   "parent": "minecraft:block/pale_oak_wood",
   "textures": {
     "0": "minecraft:block/pale_oak_wood_inv",
-    "1": "minecraft:block/magenta_stained_glass_inv",
+    "1": "minecraft:block/waxed_oxidized_cut_copper_inv",
     "particle": "minecraft:block/pale_oak_wood_inv"
   }
 }

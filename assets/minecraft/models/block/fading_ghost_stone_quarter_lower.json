@@ -1,7 +1,7 @@
 {
 	"parent": "minecraft:block/resin_block_offset_down",
 	"textures": {
-		"0": "minecraft:block/magenta_stained_glass",
-		"particle": "minecraft:block/magenta_stained_glass"
+		"0": "minecraft:block/waxed_oxidized_cut_copper",
+		"particle": "minecraft:block/waxed_oxidized_cut_copper"
 	}
 }

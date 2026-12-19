@@ -1,7 +1,7 @@
 {
   "parent": "block/door_bottom_rh",
   "textures": {
-    "top": "block/brown_stained_glass",
-    "bottom": "block/brown_stained_glass"
+    "top": "block/exposed_cut_copper",
+    "bottom": "block/exposed_cut_copper"
   }
 }

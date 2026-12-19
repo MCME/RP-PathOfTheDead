@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/ghost_fence_fade_inventory",
   "textures": {
-    "texture": "minecraft:block/magenta_stained_glass_inv"
+    "texture": "minecraft:block/waxed_oxidized_cut_copper_inv"
   }
 }

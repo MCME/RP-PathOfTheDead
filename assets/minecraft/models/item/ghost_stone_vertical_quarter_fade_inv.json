@@ -1,7 +1,7 @@
 {
 	"parent": "block/ghost_stone_vertical_quarter_fade",
 	"textures": {
-		"particle": "block/magenta_stained_glass_inv",
-		"slab": "block/magenta_stained_glass_inv"
+		"particle": "block/waxed_oxidized_cut_copper_inv",
+		"slab": "block/waxed_oxidized_cut_copper_inv"
 	}
 }

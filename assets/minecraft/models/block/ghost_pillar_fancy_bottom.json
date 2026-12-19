@@ -3,9 +3,9 @@
 	"credit": "Made with Blockbench",
 	"parent": "block/block",
 	"textures": {
-		"0": "block/red_stained_glass",
-		"2": "block/gray_stained_glass",
-		"particle": "block/blue_stained_glass"
+		"0": "block/cut_copper",
+		"2": "block/weathered_cut_copper",
+		"particle": "block/waxed_weathered_cut_copper"
 	},
 	"elements": [
 		{

@@ -3,8 +3,8 @@
 	"credit": "Made with Blockbench",
 	"ambientocclusion": false,
 	"textures": {
-		"0": "block/magenta_stained_glass",
-		"particle": "block/magenta_stained_glass"
+		"0": "block/waxed_oxidized_cut_copper",
+		"particle": "block/waxed_oxidized_cut_copper"
 	},
 	"elements": [
 		{

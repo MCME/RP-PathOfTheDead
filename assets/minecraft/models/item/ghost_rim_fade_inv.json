@@ -1,7 +1,7 @@
 {
 	"parent": "block/ghost_rim_fade",
 	"textures": {
-		"1": "block/magenta_stained_glass_inv",
-		"particle": "block/magenta_stained_glass_inv"
+		"1": "block/waxed_oxidized_cut_copper_inv",
+		"particle": "block/waxed_oxidized_cut_copper_inv"
 	}
 }

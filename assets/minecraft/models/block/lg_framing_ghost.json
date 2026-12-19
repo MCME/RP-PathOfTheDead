@@ -1,7 +1,7 @@
 {
   "parent": "block/half_pillar_ghost_parent",
   "textures": {
-    "ghost": "block/gray_stained_glass",
+    "ghost": "block/weathered_cut_copper",
     "pillar": "block/red_nether_bricks"
   }
 }

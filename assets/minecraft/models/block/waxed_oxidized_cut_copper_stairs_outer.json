@@ -1,8 +1,8 @@
 {
   "parent": "minecraft:block/outer_stairs",
   "textures": {
-    "bottom": "minecraft:block/magenta_stained_glass",
-    "side": "minecraft:block/magenta_stained_glass",
-    "top": "minecraft:block/magenta_stained_glass"
+    "bottom": "minecraft:block/waxed_oxidized_cut_copper",
+    "side": "minecraft:block/waxed_oxidized_cut_copper",
+    "top": "minecraft:block/waxed_oxidized_cut_copper"
   }
 }

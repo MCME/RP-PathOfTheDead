@@ -1,8 +1,8 @@
 {
   "parent": "block/slab",
   "textures": {
-    "bottom": "block/red_stained_glass",
-    "top": "block/red_stained_glass",
-    "side": "block/red_stained_glass"
+    "bottom": "block/cut_copper",
+    "top": "block/cut_copper",
+    "side": "block/cut_copper"
   }
 }

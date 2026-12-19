@@ -1,7 +1,7 @@
 {
 	"parent": "minecraft:block/fading_ghost_stone_quarter_lower",
 	"textures": {
-		"0": "minecraft:block/magenta_stained_glass_inv",
-		"particle": "minecraft:block/magenta_stained_glass_inv"
+		"0": "minecraft:block/waxed_oxidized_cut_copper_inv",
+		"particle": "minecraft:block/waxed_oxidized_cut_copper_inv"
 	}
 }

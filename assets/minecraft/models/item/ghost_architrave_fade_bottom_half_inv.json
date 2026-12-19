@@ -3,9 +3,9 @@
 	"credit": "Made with Blockbench",
 	"ambientocclusion": false,
 	"textures": {
-		"2": "block/magenta_stained_glass_inv",
+		"2": "block/waxed_oxidized_cut_copper_inv",
 		"3": "block/architrave_base_fade_inv",
-		"particle": "block/magenta_stained_glass_inv"
+		"particle": "block/waxed_oxidized_cut_copper_inv"
 	},
 	"elements": [
 		{

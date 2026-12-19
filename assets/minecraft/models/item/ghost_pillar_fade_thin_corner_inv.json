@@ -1,7 +1,7 @@
 {
 	"parent": "block/ghost_pillar_fade_thin_corner",
 	"textures": {
-		"4": "block/magenta_stained_glass_inv",
-		"particle": "block/magenta_stained_glass_inv"
+		"4": "block/waxed_oxidized_cut_copper_inv",
+		"particle": "block/waxed_oxidized_cut_copper_inv"
 	}
 }

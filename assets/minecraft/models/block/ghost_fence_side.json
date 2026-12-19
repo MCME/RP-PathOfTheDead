@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/fence_side",
   "textures": {
-    "texture": "minecraft:block/gray_stained_glass"
+    "texture": "minecraft:block/weathered_cut_copper"
   }
 }

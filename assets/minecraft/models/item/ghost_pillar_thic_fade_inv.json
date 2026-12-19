@@ -2,7 +2,7 @@
 	"parent": "block/ghost_pillar_thic_fade",
 	"textures": {
 		"0": "block/pale_oak_log_inv",
-		"1": "block/magenta_stained_glass_inv",
+		"1": "block/waxed_oxidized_cut_copper_inv",
 		"particle": "block/pale_oak_log_inv"
 	}
 }

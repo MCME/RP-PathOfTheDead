@@ -2,7 +2,7 @@
   "variants": {
     "": [
       {
-        "model": "block/black_stained_glass"
+        "model": "block/weathered_cut_copper_dark"
       },
       {
         "model": "block/black_stained_glass_2"

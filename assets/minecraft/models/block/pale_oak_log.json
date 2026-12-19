@@ -3,7 +3,7 @@
 	"credit": "Made with Blockbench",
 	"textures": {
 		"0": "block/pale_oak_log",
-		"1": "block/magenta_stained_glass",
+		"1": "block/waxed_oxidized_cut_copper",
 		"particle": "block/pale_oak_log"
 	},
 	"elements": [

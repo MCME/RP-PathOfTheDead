@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": {
+      "force_translucent": true,
+      "sprite": "minecraft:block/waxed_weathered_cut_copper"
+    }
+  }
+}

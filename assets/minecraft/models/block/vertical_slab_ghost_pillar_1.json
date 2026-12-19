@@ -1,8 +1,8 @@
 {
   "parent": "block/vertical_slab_glass_parent",
   "textures": {
-    "bottom": "block/orange_stained_glass",
-    "top": "block/gray_stained_glass",
-    "side": "block/orange_stained_glass"
+    "bottom": "block/weathered_cut_copper_pillar_1",
+    "top": "block/weathered_cut_copper",
+    "side": "block/weathered_cut_copper_pillar_1"
   }
 }

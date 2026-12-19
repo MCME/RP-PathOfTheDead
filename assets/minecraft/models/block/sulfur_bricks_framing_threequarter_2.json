@@ -1,0 +1,9 @@
+{
+  "parent": "block/piston_extended_no_cull",
+  "textures": {
+    "bottom": "block/orange_framing_2",
+    "side": "block/orange_framing_2",
+    "inside": "block/orange_framing_2",
+    "particle": "block/orange_framing_2"
+  }
+}

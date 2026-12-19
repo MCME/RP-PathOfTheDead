@@ -1,6 +1,6 @@
 {
   "parent": "block/cube_all",
   "textures": {
-    "all": "block/black_stained_glass_2"
+    "all": "block/weathered_cut_copper_dark_2"
   }
 }

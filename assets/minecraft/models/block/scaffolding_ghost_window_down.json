@@ -4,7 +4,7 @@
 	"parent": "block/block",
 	"ambientocclusion": false,
 	"textures": {
-		"particle": "block/gray_stained_glass"
+		"particle": "block/weathered_cut_copper"
 	},
 	"elements": [
 		{

@@ -1,7 +1,7 @@
 {
   "parent": "block/ghost_pillar_fancy_middle",
   "textures": {
-    "particle": "block/magenta_stained_glass",
-    "0": "block/magenta_stained_glass"
+    "particle": "block/waxed_oxidized_cut_copper",
+    "0": "block/waxed_oxidized_cut_copper"
   }
 }

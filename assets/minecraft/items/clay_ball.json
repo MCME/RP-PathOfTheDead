@@ -428,13 +428,6 @@
                 }
             },
             {
-                "threshold": 85,
-                "model": {
-                    "type": "model",
-                    "model": "block/double_slab_stonebrick_seamless"
-                }
-            },
-            {
                 "threshold": 86,
                 "model": {
                     "type": "model",
@@ -729,13 +722,6 @@
                 }
             },
             {
-                "threshold": 160,
-                "model": {
-                    "type": "model",
-                    "model": "block/grass_block_dirt_inventory"
-                }
-            },
-            {
                 "threshold": 161,
                 "model": {
                     "type": "model",
@@ -820,13 +806,6 @@
                 }
             },
             {
-                "threshold": 189,
-                "model": {
-                    "type": "model",
-                    "model": "block/grass_block_stone_inventory"
-                }
-            },
-            {
                 "threshold": 190,
                 "model": {
                     "type": "model",
@@ -845,13 +824,6 @@
                 "model": {
                     "type": "model",
                     "model": "block/repeater_delay3_e"
-                }
-            },
-            {
-                "threshold": 194,
-                "model": {
-                    "type": "model",
-                    "model": "block/repeater_delay4_s"
                 }
             },
             {
@@ -1226,13 +1198,6 @@
                 }
             },
             {
-                "threshold": 307,
-                "model": {
-                    "type": "model",
-                    "model": "block/pink_concrete_0"
-                }
-            },
-            {
                 "threshold": 308,
                 "model": {
                     "type": "model",
@@ -1279,13 +1244,6 @@
                 "model": {
                     "type": "model",
                     "model": "block/replace"
-                }
-            },
-            {
-                "threshold": 321,
-                "model": {
-                    "type": "model",
-                    "model": "block/acacia_fence_gate_powered_closed_ne"
                 }
             },
             {
@@ -3284,13 +3242,6 @@
                 }
             },
             {
-                "threshold": 844,
-                "model": {
-                    "type": "model",
-                    "model": "block/stone_rim"
-                }
-            },
-            {
                 "threshold": 845,
                 "model": {
                     "type": "model",
@@ -3351,13 +3302,6 @@
                 "model": {
                     "type": "model",
                     "model": "minecraft:item/clay_ball"
-                }
-            },
-            {
-                "threshold": 855,
-                "model": {
-                    "type": "model",
-                    "model": "block/grass_block_dark_inventory"
                 }
             },
             {
@@ -3543,31 +3487,10 @@
                 }
             },
             {
-                "threshold": 1010,
-                "model": {
-                    "type": "model",
-                    "model": "block/beam_core_cut_stone"
-                }
-            },
-            {
-                "threshold": 1011,
-                "model": {
-                    "type": "model",
-                    "model": "item/small_stone_bricks_flat_1x1arch"
-                }
-            },
-            {
                 "threshold": 1012,
                 "model": {
                     "type": "model",
                     "model": "minecraft:item/clay_ball"
-                }
-            },
-            {
-                "threshold": 1016,
-                "model": {
-                    "type": "model",
-                    "model": "item/small_stone_bricks_flat_1x3arch"
                 }
             },
             {
@@ -4775,20 +4698,6 @@
                 }
             },
             {
-                "threshold": 1382,
-                "model": {
-                    "type": "model",
-                    "model": "block/ghost_bricks_fade_offset"
-                }
-            },
-            {
-                "threshold": 1383,
-                "model": {
-                    "type": "model",
-                    "model": "block/smooth_ghost_stone_fade_quarter"
-                }
-            },
-            {
                 "threshold": 1384,
                 "model": {
                     "type": "model",
@@ -5802,7 +5711,63 @@
                     "type": "model",
                     "model": "minecraft:item/held_glow/block/ghost_shield_ground_2"
                 }
+            },
+            {
+                "threshold": 2629,
+                "model": {
+                    "type": "model",
+                    "model": "block/mud_bricks_rim"
+                }
+            },
+            {
+                "threshold": 2630,
+                "model": {
+                    "type": "model",
+                    "model": "block/end_stone_bricks_framing_threequarter"
+                }
+            },
+            {
+                "threshold": 2631,
+                "model": {
+                    "type": "model",
+                    "model": "block/sulfur_bricks_framing_threequarter"
+                }
+            },
+            {
+                "threshold": 2632,
+                "model": {
+                    "type": "model",
+                    "model": "block/resin_bricks_framing_threequarter"
+                }
+            },
+            {
+                "threshold": 2633,
+                "model": {
+                    "type": "model",
+                    "model": "block/red_nether_bricks_framing_threequarter"
+                }
+            },
+            {
+                "threshold": 2634,
+                "model": {
+                    "type": "model",
+                    "model": "block/mud_bricks_framing_threequarter"
+                }
+            },
+            {
+                "threshold": 2635,
+                "model": {
+                    "type": "model",
+                    "model": "block/tuff_bricks_framing_threequarter"
+                }
+            },
+            {
+                "threshold": 2636,
+                "model": {
+                    "type": "model",
+                    "model": "block/blackstone_framing_threequarter"
+                }
             }
         ]
     }
-}
+}

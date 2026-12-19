@@ -1,8 +1,8 @@
 {
 	"parent": "block/waxed_oxidized_cut_copper_slab",
 	"textures": {
-		"bottom": "block/magenta_stained_glass_inv",
-		"top": "block/magenta_stained_glass_inv",
-		"side": "block/magenta_stained_glass_inv"
+		"bottom": "block/waxed_oxidized_cut_copper_inv",
+		"top": "block/waxed_oxidized_cut_copper_inv",
+		"side": "block/waxed_oxidized_cut_copper_inv"
 	}
 }

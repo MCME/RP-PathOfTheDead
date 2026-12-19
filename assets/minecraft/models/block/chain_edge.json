@@ -11,11 +11,7 @@
 			"to": [-0.0147, 1.52, 16],
 			"rotation": {"angle": 0, "axis": "z", "origin": [0.03014, 0.03651, 8]},
 			"faces": {
-				"north": {"uv": [0, 0, 3, 0], "rotation": 90, "texture": "#missing"},
-				"south": {"uv": [0, 0, 3, 0], "rotation": 90, "texture": "#missing"},
-				"west": {"uv": [3, 0, 6, 16], "rotation": 90, "texture": "#1"},
-				"up": {"uv": [0, 0, 0, 16], "rotation": 180, "texture": "#missing"},
-				"down": {"uv": [0, 0, 0, 16], "texture": "#missing"}
+				"west": {"uv": [3, 0, 6, 16], "rotation": 90, "texture": "#1"}
 			}
 		},
 		{
@@ -23,11 +19,7 @@
 			"to": [0.0147, 1.52, 16],
 			"rotation": {"angle": 0, "axis": "y", "origin": [0.03014, 0.03651, 8]},
 			"faces": {
-				"north": {"uv": [0, 0, 3, 0], "rotation": 90, "texture": "#missing"},
-				"east": {"uv": [3, 0, 6, 16], "rotation": 270, "texture": "#1"},
-				"south": {"uv": [0, 0, 3, 0], "rotation": 90, "texture": "#missing"},
-				"up": {"uv": [0, 0, 0, 16], "rotation": 180, "texture": "#missing"},
-				"down": {"uv": [0, 0, 0, 16], "texture": "#missing"}
+				"east": {"uv": [3, 0, 6, 16], "rotation": 270, "texture": "#1"}
 			}
 		},
 		{
@@ -35,10 +27,6 @@
 			"to": [1.5, 0.02, 16],
 			"rotation": {"angle": 0, "axis": "y", "origin": [0.03014, 0.03651, 8]},
 			"faces": {
-				"north": {"uv": [0, 0, 3, 0], "rotation": 180, "texture": "#missing"},
-				"east": {"uv": [0, 0, 0, 16], "rotation": 270, "texture": "#missing"},
-				"south": {"uv": [0, 0, 3, 0], "texture": "#missing"},
-				"west": {"uv": [0, 0, 0, 16], "rotation": 90, "texture": "#missing"},
 				"up": {"uv": [3, 0, 6, 16], "rotation": 180, "texture": "#1"}
 			}
 		},
@@ -47,10 +35,6 @@
 			"to": [1.5, -0.02, 16],
 			"rotation": {"angle": 0, "axis": "y", "origin": [0.03014, 0.03651, 8]},
 			"faces": {
-				"north": {"uv": [0, 0, 3, 0], "rotation": 180, "texture": "#missing"},
-				"east": {"uv": [0, 0, 0, 16], "rotation": 270, "texture": "#missing"},
-				"south": {"uv": [0, 0, 3, 0], "texture": "#missing"},
-				"west": {"uv": [0, 0, 0, 16], "rotation": 90, "texture": "#missing"},
 				"down": {"uv": [3, 0, 6, 16], "texture": "#1"}
 			}
 		}

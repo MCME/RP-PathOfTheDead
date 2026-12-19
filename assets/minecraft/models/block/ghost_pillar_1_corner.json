@@ -3,8 +3,8 @@
 	"credit": "Made with Blockbench",
 	"ambientocclusion": false,
 	"textures": {
-		"particle": "block/orange_stained_glass",
-		"slab": "block/orange_stained_glass"
+		"particle": "block/weathered_cut_copper_pillar_1",
+		"slab": "block/weathered_cut_copper_pillar_1"
 	},
 	"elements": [
 		{

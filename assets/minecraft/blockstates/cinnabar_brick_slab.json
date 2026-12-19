@@ -1,7 +1,71 @@
 {
   "variants": {
-    "type=bottom": {"model": "block/ghost_cobblestone_threequarter", "x": 270, "uvlock": true},
-    "type=top": {"model": "block/ghost_cobblestone_threequarter", "x": 90, "uvlock": true},
-    "type=double": {"model": "minecraft:block/cinnabar_bricks"}
+    "type=bottom": [
+      {
+        "model": "block/blackstone_framing_threequarter",
+        "x": 270,
+        "uvlock": true
+      },
+      {
+        "model": "block/blackstone_framing_threequarter_2",
+        "x": 270,
+        "uvlock": true
+      },
+      {
+        "model": "block/blackstone_framing_threequarter_3",
+        "x": 270,
+        "uvlock": true
+      },
+      {
+        "model": "block/blackstone_framing_threequarter_4",
+        "x": 270,
+        "uvlock": true
+      },
+      {
+        "model": "block/blackstone_framing_threequarter_5",
+        "x": 270,
+        "uvlock": true
+      },
+      {
+        "model": "block/blackstone_framing_threequarter_6",
+        "x": 270,
+        "uvlock": true
+      }
+    ],
+    "type=double": {
+      "model": "minecraft:block/cinnabar_bricks"
+    },
+    "type=top": [
+      {
+        "model": "block/blackstone_framing_threequarter",
+        "x": 90,
+        "uvlock": true
+      },
+      {
+        "model": "block/blackstone_framing_threequarter_2",
+        "x": 90,
+        "uvlock": true
+      },
+      {
+        "model": "block/blackstone_framing_threequarter_3",
+        "x": 90,
+        "uvlock": true
+      },
+      {
+        "model": "block/blackstone_framing_threequarter_4",
+        "x": 90,
+        "uvlock": true
+      },
+      {
+        "model": "block/blackstone_framing_threequarter_5",
+        "x": 90,
+        "uvlock": true
+      },
+      {
+        "model": "block/blackstone_framing_threequarter_6",
+        "x": 90,
+        "uvlock": true
+      }
+    ]
   }
 }

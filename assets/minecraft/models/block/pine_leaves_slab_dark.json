@@ -1,8 +1,0 @@
-{
-  "parent": "block/slab",
-  "textures": {
-    "bottom": "block/pine_leaves_dark",
-    "top": "block/pine_leaves_dark",
-    "side": "block/pine_leaves_dark"
-  }
-}

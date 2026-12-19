@@ -3,7 +3,8 @@
 	"credit": "Made with Blockbench",
 	"parent": "block/block",
 	"textures": {
-		"top": "block/red_stained_glass"
+		"top": "block/cut_copper",
+		"particle": "#top"
 	},
 	"elements": [
 		{

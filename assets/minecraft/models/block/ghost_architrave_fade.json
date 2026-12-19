@@ -3,9 +3,9 @@
 	"credit": "Made with Blockbench",
 	"ambientocclusion": false,
 	"textures": {
-		"2": "block/magenta_stained_glass",
+		"2": "block/waxed_oxidized_cut_copper",
 		"3": "block/architrave_base_fade",
-		"particle": "block/magenta_stained_glass"
+		"particle": "block/waxed_oxidized_cut_copper"
 	},
 	"elements": [
 		{
@@ -72,7 +72,6 @@
 			"to": [16, 16.05, 16],
 			"rotation": {"angle": 0, "axis": "y", "origin": [0, 8, 16]},
 			"faces": {
-				"east": {"uv": [0, 4, 16, 12.05], "rotation": 180, "texture": "#missing"},
 				"up": {"uv": [0, 0, 16, 16], "texture": "#2"}
 			}
 		},
@@ -81,7 +80,6 @@
 			"to": [16, 0, 16],
 			"rotation": {"angle": 0, "axis": "y", "origin": [0, -8, 16]},
 			"faces": {
-				"east": {"uv": [0, 4, 16, 12.05], "rotation": 180, "texture": "#missing"},
 				"down": {"uv": [0, 0, 16, 16], "texture": "#2"}
 			}
 		},

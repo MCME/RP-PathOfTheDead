@@ -1,9 +1,9 @@
 {
   "parent": "block/ghost_pillar_fancy_top",
   "textures": {
-    "particle": "block/red_stained_glass",
-    "0": "block/red_stained_glass",
-    "1": "block/gray_stained_glass",
-    "2": "block/gray_stained_glass"
+    "particle": "block/cut_copper",
+    "0": "block/cut_copper",
+    "1": "block/weathered_cut_copper",
+    "2": "block/weathered_cut_copper"
   }
 }

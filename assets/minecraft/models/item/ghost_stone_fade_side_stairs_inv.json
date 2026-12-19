@@ -1,6 +1,6 @@
 {
 	"parent": "block/ghost_stone_fade_side_stairs",
 	"textures": {
-		"side": "block/magenta_stained_glass_inv"
+		"side": "block/waxed_oxidized_cut_copper_inv"
 	}
 }

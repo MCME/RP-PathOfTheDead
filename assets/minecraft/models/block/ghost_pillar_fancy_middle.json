@@ -3,7 +3,7 @@
 	"credit": "Made with Blockbench",
 	"parent": "block/block",
 	"textures": {
-		"0": "block/magenta_stained_glass"
+		"0": "block/waxed_oxidized_cut_copper"
 	},
 	"elements": [
 		{

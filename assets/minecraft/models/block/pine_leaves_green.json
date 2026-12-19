@@ -1,7 +1,0 @@
-{
-  "parent": "block/cube_all",
-  "textures": {
-    "all": "block/pine_leaves_green",
-	"particle": "block/pine_leaves_green"
-  }
-}

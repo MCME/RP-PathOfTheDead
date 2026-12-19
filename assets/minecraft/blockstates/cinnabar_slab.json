@@ -1,7 +1,41 @@
 {
   "variants": {
-    "type=bottom": {"model": "block/smooth_ghost_stone_threequarter", "x": 270, "uvlock": true},
-    "type=top": {"model": "block/smooth_ghost_stone_threequarter", "x": 90, "uvlock": true},
-    "type=double": {"model": "minecraft:block/cinnabar"}
+    "type=bottom": [
+      {
+        "model": "block/tuff_bricks_framing_threequarter",
+        "x": 270,
+        "uvlock": true
+      },
+      {
+        "model": "block/tuff_bricks_framing_threequarter_2",
+        "x": 270,
+        "uvlock": true
+      },
+      {
+        "model": "block/tuff_bricks_framing_threequarter_3",
+        "x": 270,
+        "uvlock": true
+      }
+    ],
+    "type=double": {
+      "model": "minecraft:block/cinnabar"
+    },
+    "type=top": [
+      {
+        "model": "block/tuff_bricks_framing_threequarter",
+        "x": 90,
+        "uvlock": true
+      },
+      {
+        "model": "block/tuff_bricks_framing_threequarter_2",
+        "x": 90,
+        "uvlock": true
+      },
+      {
+        "model": "block/tuff_bricks_framing_threequarter_3",
+        "x": 90,
+        "uvlock": true
+      }
+    ]
   }
 }

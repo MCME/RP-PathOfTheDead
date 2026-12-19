@@ -2,9 +2,9 @@
 	"format_version": "1.9.0",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "block/light_gray_stained_glass",
-		"1": "block/gray_stained_glass",
-		"particle": "block/light_gray_stained_glass"
+		"0": "block/weathered_cut_copper_pillar_2",
+		"1": "block/weathered_cut_copper",
+		"particle": "block/weathered_cut_copper_pillar_2"
 	},
 	"elements": [
 		{

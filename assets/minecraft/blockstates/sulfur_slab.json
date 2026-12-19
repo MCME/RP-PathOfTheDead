@@ -1,7 +1,41 @@
 {
   "variants": {
-    "type=bottom": {"model": "block/ghost_bricks_threequarter", "x": 270, "uvlock": true},
-    "type=top": {"model": "block/ghost_bricks_threequarter", "x": 90, "uvlock": true},
-    "type=double": {"model": "minecraft:block/sulfur"}
+    "type=bottom": [
+      {
+        "model": "block/sulfur_bricks_framing_threequarter",
+        "x": 270,
+        "uvlock": true
+      },
+      {
+        "model": "block/sulfur_bricks_framing_threequarter_2",
+        "x": 270,
+        "uvlock": true
+      },
+      {
+        "model": "block/sulfur_bricks_framing_threequarter_3",
+        "x": 270,
+        "uvlock": true
+      }
+    ],
+    "type=double": {
+      "model": "minecraft:block/sulfur"
+    },
+    "type=top": [
+      {
+        "model": "block/sulfur_bricks_framing_threequarter",
+        "x": 90,
+        "uvlock": true
+      },
+      {
+        "model": "block/sulfur_bricks_framing_threequarter_2",
+        "x": 90,
+        "uvlock": true
+      },
+      {
+        "model": "block/sulfur_bricks_framing_threequarter_3",
+        "x": 90,
+        "uvlock": true
+      }
+    ]
   }
 }

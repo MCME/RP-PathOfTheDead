@@ -1,0 +1,9 @@
+{
+  "parent": "block/piston_extended_no_cull",
+  "textures": {
+    "bottom": "block/blackstone_4",
+    "side": "block/blackstone_4",
+    "inside": "block/blackstone_4",
+    "particle": "block/blackstone_4"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/rim_parent",
+  "textures": {
+    "1": "block/mud_bricks",
+    "2": "block/mud_bricks"
+  }
+}

@@ -49,10 +49,7 @@
       "model": "minecraft:block/crimson_door_top_right_open",
       "y": 180
     },
-    "facing=north,half=upper,hinge=right,open=false,powered=true": {
-      "model": "minecraft:block/crimson_door_top_right",
-      "y": 270
-    },
+    "facing=north,half=upper,hinge=right,open=false,powered=true": { "model": "block/mud_bricks_rim" },
     "facing=north,half=upper,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/crimson_door_top_right",
       "y": 270
@@ -109,10 +106,7 @@
     "facing=south,half=upper,hinge=right,open=true,powered=false": {
       "model": "minecraft:block/crimson_door_top_right_open"
     },
-    "facing=south,half=upper,hinge=right,open=false,powered=true": {
-      "model": "minecraft:block/crimson_door_top_right",
-      "y": 90
-    },
+    "facing=south,half=upper,hinge=right,open=false,powered=true": { "model": "block/mud_bricks_rim", "y": 180 },
     "facing=south,half=upper,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/crimson_door_top_right",
       "y": 90
@@ -170,9 +164,7 @@
       "model": "minecraft:block/crimson_door_top_right_open",
       "y": 270
     },
-    "facing=east,half=upper,hinge=right,open=false,powered=true": {
-      "model": "minecraft:block/crimson_door_top_right"
-    },
+    "facing=east,half=upper,hinge=right,open=false,powered=true": { "model": "block/mud_bricks_rim", "y": 90 },
     "facing=east,half=upper,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/crimson_door_top_right"
     },
@@ -232,10 +224,7 @@
       "model": "minecraft:block/crimson_door_top_right_open",
       "y": 90
     },
-    "facing=west,half=upper,hinge=right,open=false,powered=true": {
-      "model": "minecraft:block/crimson_door_top_right",
-      "y": 180
-    },
+    "facing=west,half=upper,hinge=right,open=false,powered=true": { "model": "block/mud_bricks_rim", "y": 270 },
     "facing=west,half=upper,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/crimson_door_top_right",
       "y": 180

@@ -3,9 +3,9 @@
 	"credit": "Made with Blockbench",
 	"ambientocclusion": false,
 	"textures": {
-		"3": "block/gray_stained_glass_2",
+		"3": "block/weathered_cut_copper_2",
 		"4": "block/architrave_base",
-		"particle": "block/gray_stained_glass_2"
+		"particle": "block/weathered_cut_copper_2"
 	},
 	"elements": [
 		{

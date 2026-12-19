@@ -1,0 +1,98 @@
+// 26.4's copy of assets/minecraft/shaders/include/stone_screen.glsl, translated by ResourcePackScripts' shader_base.py: don't edit it.
+#ifndef MCME_STONE_SCREEN_GLSL
+#define MCME_STONE_SCREEN_GLSL
+// Every ghost block (pack fluid kinds 6 and 7): stone_shimmer.glsl's churning
+// fire, at one fixed size and speed whatever the distance, and glowing where it
+// leaves them opaque (STONE_SCREEN_GLOW_). First tried on a test block,
+// ghost_bricks_screen (sulfur_wall, all sides tall, up=false), which
+// stoneScreenIs still tells apart by its 128px texture, though nothing needs to now.
+//
+// It is fixed to the block, not to the screen.
+//
+// The noise repeats every 64 blocks; so must the fire, so its size here is one
+// that 64 blocks hold a whole number of (STONE_SCREEN_SIZE / STONE_SCREEN_SCALE).
+
+#define STONE_SCREEN_TEXELS 128.0  // how many texels a block its texture shows, which marks it (every other ghost face: 60 or fewer)
+#define STONE_SCREEN_SCALE 2.0      // how many times bigger its blobs are than STONE_SCREEN_SIZE says, everywhere (2.0: about the size they were up close when they grew with distance) - a power of two
+#define STONE_SCREEN_SLOW 0.65      // how fast it moves, as a share of STONE_FIRE_SPEED
+#define STONE_SCREEN_CLEAR 0.45      // how much of its opacity the clearest pixels keep, 0 to 1
+#define STONE_SCREEN_OPACITY 1.2     // how much more opaque the ghost blocks (kind 7) are than their textures, before the blobs clear them: 1 as the textures, more less see-through - the fading ones (kind 6) keep their textures' own
+#define STONE_SCREEN_BLOB_OPACITY 1.8225 // ...and how much more opaque their blobs' clearest pixels are: STONE_SCREEN_CLEAR times this, 1 as the fading ones'
+#define STONE_SCREEN_SIZE 1.75       // as STONE_FIRE_SIZE, before STONE_SCREEN_SCALE - 64 times it over STONE_SCREEN_SCALE a whole number (112/64; 1.5 was 1.17x bigger)
+#define STONE_SCREEN_WARP_SIZE 0.75  // as STONE_FIRE_WARP_SIZE, the same (48/64)
+#define STONE_SCREEN_PIXELS false    // whether its pixels grow with STONE_SCREEN_SCALE, as its blobs do (false: always a 16px texture's)
+#define STONE_SCREEN_GLOW_MOST 0.7   // how much its most opaque parts glow: how far towards STONE_SCREEN_GLOW_BRIGHT, whatever the light, 0 to 1
+#define STONE_SCREEN_GLOW_LEAST 0.45 // ...and its clearest parts
+#define STONE_SCREEN_GLOW_BRIGHT 1.1 // how bright the glow is: 1 its texture as in full daylight, more brighter still
+
+// How many texels a block the face shows at uv: its texture's, as the atlas
+// holds it, over the face's size - taken before branching, as it needs
+// derivatives.
+float stoneScreenTexels(sampler2D atlas, vec2 uv, FluidFrame f) {
+    vec2 size = vec2(textureSize(atlas, 0));
+    vec2 ux = dFdx(uv) * size;
+    vec2 uy = dFdy(uv) * size;
+    float face = length(cross(f.dx, f.dy));
+    return face > 0.0 ? sqrt(abs(ux.x * uy.y - ux.y * uy.x) / face) : 0.0;
+}
+
+// Whether a face that fine is this texture's.
+bool stoneScreenIs(float texels) {
+    return texels > STONE_SCREEN_TEXELS * 0.75 && texels < STONE_SCREEN_TEXELS * 1.5;
+}
+
+// The fire's pattern at p, scale times as big in the world as STONE_SCREEN_SIZE
+// says: stoneFireField's, every size, drift and warp scaled.
+float stoneScreenField(vec3 p, float time, float scale, float speed) {
+    float t = float(STONE_FIRE_SPEED) * speed * FLUID_STEP * time * scale;
+    float size = STONE_SCREEN_SIZE / scale;
+    float warp = STONE_SCREEN_WARP_SIZE / scale;
+    vec3 w = p - vec3(0.0, 6.0, 0.0) * t;
+    vec3 q = p + (vec3(fogNoise3(w, warp, 960), fogNoise3(w, warp, 961), fogNoise3(w, warp, 962)) - 0.5) * STONE_FIRE_WARP * scale;
+    float a = fogNoise3(q - vec3(0.0, 10.0, 4.0) * t, size, 970) * 0.7
+            + fogNoise3(q - vec3(0.0, 14.0, 4.0) * t, size * 2.0, 971) * 0.3;
+    float b = fogNoise3(q - vec3(6.0, 8.0, -6.0) * t, size * 2.0, 972) * 0.7
+            + fogNoise3(q - vec3(6.0, 12.0, -6.0) * t, size * 4.0, 973) * 0.3;
+    float c = fogNoise3(q - vec3(-8.0, 4.0, 8.0) * t, size, 974);
+    return a * b * c * 8.0;
+}
+
+// The middle of the fragment's pixel, pixel blocks big, on its face (as stonePixel).
+vec3 stoneScreenPixel(FluidFrame f, float pixel) {
+    vec3 n = fluidNormal(f);
+    bool top = abs(n.y) > 0.6;
+    vec3 axisU = top ? vec3(1.0, 0.0, 0.0) : abs(n.x) > abs(n.z) ? vec3(0.0, 0.0, 1.0) : vec3(1.0, 0.0, 0.0);
+    vec3 axisV = top ? vec3(0.0, 0.0, 1.0) : vec3(0.0, 1.0, 0.0);
+    vec2 s = vec2(dot(f.world, axisU), dot(f.world, axisV));
+    vec2 snap = (floor(s / pixel) + 0.5) * pixel - s;
+    return f.world + axisU * snap.x + axisV * snap.y - n * (0.5 * FOG_PIXEL);
+}
+
+// How clear the fire leaves it at one size and speed, 0 to 1.
+float stoneScreenClear(FluidFrame f, float time, float scale, float speed) {
+    float pixel = STONE_SCREEN_PIXELS ? FOG_PIXEL * max(scale, 1.0) : FOG_PIXEL;
+    return 1.0 - smoothstep(STONE_FIRE_DARK, STONE_FIRE_BRIGHT, stoneScreenField(stoneScreenPixel(f, pixel), time, scale, speed));
+}
+
+// How much of its opacity the fragment keeps: 1 opaque, STONE_SCREEN_CLEAR clearest.
+float stoneScreenShimmer(FluidFrame f, float time) {
+    float clear = stoneScreenClear(f, time, STONE_SCREEN_SCALE, STONE_SCREEN_SLOW);
+    if (STONE_SHIMMER_STEPS > 0.0) clear = floor(clear * STONE_SHIMMER_STEPS + 0.5) / STONE_SHIMMER_STEPS;
+    return mix(1.0, STONE_SCREEN_CLEAR, clear);
+}
+
+// Its colour, lit as any block's (lit), glowing where the fire leaves it
+// opaque (shimmer: stoneScreenShimmer's, 1 opaque) and less where it leaves it
+// clear: its texture, unlit, mixed in - read pixel-sharp, as the terrain
+// shaders' sampleNearest reads it, with uv's derivatives (du, dv) taken before
+// branching. (A plain texture() read of the atlas is filtered: blurry.)
+vec3 stoneScreenGlow(vec3 lit, sampler2D atlas, vec2 uv, vec2 du, vec2 dv, float shimmer) {
+    vec2 pixel = 1.0 / vec2(textureSize(atlas, 0));
+    vec2 texels = uv / pixel;
+    vec2 centre = round(texels) - 0.5;
+    vec2 offset = clamp((texels - centre - 0.5) * pixel / max(sqrt(du * du + dv * dv), vec2(1e-9)) + 0.5, 0.0, 1.0);
+    vec3 own = textureGrad(atlas, (centre + offset) * pixel, du, dv).rgb * STONE_SCREEN_GLOW_BRIGHT;
+    float opaque = clamp((shimmer - STONE_SCREEN_CLEAR) / (1.0 - STONE_SCREEN_CLEAR), 0.0, 1.0);
+    return mix(lit, max(lit, own), mix(STONE_SCREEN_GLOW_LEAST, STONE_SCREEN_GLOW_MOST, opaque));
+}
+#endif

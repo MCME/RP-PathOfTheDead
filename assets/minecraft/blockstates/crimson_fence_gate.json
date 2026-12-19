@@ -17,13 +17,11 @@
         "y": 180
       }
     ],
-    "facing=north,in_wall=true,open=true,powered=false": [
-      {
-        "model": "block/dark_architrave_half",
-        "uvlock": false,
-        "y": 180
-      }
-    ],
+    "facing=north,in_wall=true,open=true,powered=false": {
+      "model": "block/dark_architrave_half",
+      "uvlock": false,
+      "y": 180
+    },
     "facing=north,in_wall=true,open=false,powered=true": [
       {
         "model": "block/vertical_slab_stone",
@@ -50,18 +48,23 @@
         "y": 180
       }
     ],
-    "facing=north,in_wall=true,open=false,powered=false": {
-      "model": "block/vertical_slab_dark_dripstone",
-      "uvlock": true,
-      "y": 180
-    },
-    "facing=north,in_wall=false,open=true,powered=true": [
+    "facing=north,in_wall=true,open=false,powered=false": [
       {
-        "model": "block/vertical_slab_double_slab_cobblestone",
-        "uvlock": false,
+        "model": "block/vertical_slab_dark_dripstone",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "block/vertical_slab_dark_dripstone_2",
+        "uvlock": true,
         "y": 180
       }
     ],
+    "facing=north,in_wall=false,open=true,powered=true": {
+      "model": "block/vertical_slab_double_slab_cobblestone",
+      "uvlock": false,
+      "y": 180
+    },
     "facing=north,in_wall=false,open=true,powered=false": {
       "model": "block/vertical_slab_dripstone",
       "uvlock": true,
@@ -139,12 +142,10 @@
         "uvlock": false
       }
     ],
-    "facing=south,in_wall=true,open=true,powered=false": [
-      {
-        "model": "block/dark_architrave_half",
-        "uvlock": false
-      }
-    ],
+    "facing=south,in_wall=true,open=true,powered=false": {
+      "model": "block/dark_architrave_half",
+      "uvlock": false
+    },
     "facing=south,in_wall=true,open=false,powered=true": [
       {
         "model": "block/vertical_slab_stone"
@@ -165,16 +166,20 @@
         "model": "block/vertical_slab_stone_6"
       }
     ],
-    "facing=south,in_wall=true,open=false,powered=false": {
-      "model": "block/vertical_slab_dark_dripstone",
-      "uvlock": true
-    },
-    "facing=south,in_wall=false,open=true,powered=true": [
+    "facing=south,in_wall=true,open=false,powered=false": [
       {
-        "model": "block/vertical_slab_double_slab_cobblestone",
-        "uvlock": false
+        "model": "block/vertical_slab_dark_dripstone",
+        "uvlock": true
+      },
+      {
+        "model": "block/vertical_slab_dark_dripstone_2",
+        "uvlock": true
       }
     ],
+    "facing=south,in_wall=false,open=true,powered=true": {
+      "model": "block/vertical_slab_double_slab_cobblestone",
+      "uvlock": false
+    },
     "facing=south,in_wall=false,open=true,powered=false": {
       "model": "block/vertical_slab_dripstone",
       "uvlock": true
@@ -242,13 +247,11 @@
         "y": 270
       }
     ],
-    "facing=east,in_wall=true,open=true,powered=false": [
-      {
-        "model": "block/dark_architrave_half",
-        "uvlock": false,
-        "y": 270
-      }
-    ],
+    "facing=east,in_wall=true,open=true,powered=false": {
+      "model": "block/dark_architrave_half",
+      "uvlock": false,
+      "y": 270
+    },
     "facing=east,in_wall=true,open=false,powered=true": [
       {
         "model": "block/vertical_slab_stone",
@@ -275,18 +278,23 @@
         "y": 270
       }
     ],
-    "facing=east,in_wall=true,open=false,powered=false": {
-      "model": "block/vertical_slab_dark_dripstone",
-      "uvlock": true,
-      "y": 270
-    },
-    "facing=east,in_wall=false,open=true,powered=true": [
+    "facing=east,in_wall=true,open=false,powered=false": [
       {
-        "model": "block/vertical_slab_double_slab_cobblestone",
-        "uvlock": false,
+        "model": "block/vertical_slab_dark_dripstone",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "block/vertical_slab_dark_dripstone_2",
+        "uvlock": true,
         "y": 270
       }
     ],
+    "facing=east,in_wall=false,open=true,powered=true": {
+      "model": "block/vertical_slab_double_slab_cobblestone",
+      "uvlock": false,
+      "y": 270
+    },
     "facing=east,in_wall=false,open=true,powered=false": {
       "model": "block/vertical_slab_dripstone",
       "uvlock": true,
@@ -367,13 +375,11 @@
         "y": 90
       }
     ],
-    "facing=west,in_wall=true,open=true,powered=false": [
-      {
-        "model": "block/dark_architrave_half",
-        "uvlock": false,
-        "y": 90
-      }
-    ],
+    "facing=west,in_wall=true,open=true,powered=false": {
+      "model": "block/dark_architrave_half",
+      "uvlock": false,
+      "y": 90
+    },
     "facing=west,in_wall=true,open=false,powered=true": [
       {
         "model": "block/vertical_slab_stone",
@@ -400,18 +406,23 @@
         "y": 90
       }
     ],
-    "facing=west,in_wall=true,open=false,powered=false": {
-      "model": "block/vertical_slab_dark_dripstone",
-      "uvlock": true,
-      "y": 90
-    },
-    "facing=west,in_wall=false,open=true,powered=true": [
+    "facing=west,in_wall=true,open=false,powered=false": [
       {
-        "model": "block/vertical_slab_double_slab_cobblestone",
-        "uvlock": false,
+        "model": "block/vertical_slab_dark_dripstone",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "block/vertical_slab_dark_dripstone_2",
+        "uvlock": true,
         "y": 90
       }
     ],
+    "facing=west,in_wall=false,open=true,powered=true": {
+      "model": "block/vertical_slab_double_slab_cobblestone",
+      "uvlock": false,
+      "y": 90
+    },
     "facing=west,in_wall=false,open=true,powered=false": {
       "model": "block/vertical_slab_dripstone",
       "uvlock": true,

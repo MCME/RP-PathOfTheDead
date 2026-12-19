@@ -338,16 +338,6 @@
         ]
       },
       "faces": {
-        "east": {
-          "uv": [
-            0,
-            4,
-            16,
-            12.05
-          ],
-          "rotation": 180,
-          "texture": "#missing"
-        },
         "up": {
           "uv": [
             0,
@@ -381,16 +371,6 @@
         ]
       },
       "faces": {
-        "east": {
-          "uv": [
-            0,
-            4,
-            16,
-            12.05
-          ],
-          "rotation": 180,
-          "texture": "#missing"
-        },
         "down": {
           "uv": [
             0,

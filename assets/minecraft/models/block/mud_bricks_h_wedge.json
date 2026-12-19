@@ -1,8 +1,0 @@
-{
-  "parent": "block/diagonal",
-  "textures": {
-    "bottom": "block/mud_bricks_wedge_side",
-    "side": "block/mud_bricks_wedge_top",
-    "particle": "block/mud_bricks"
-  }
-}

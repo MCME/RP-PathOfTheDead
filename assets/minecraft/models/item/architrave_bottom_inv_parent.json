@@ -4,7 +4,8 @@
 	"ambientocclusion": false,
 	"textures": {
 		"3": "#texture",
-		"4": "#side"
+		"4": "#side",
+		"particle": "#texture"
 	},
 	"elements": [
 		{

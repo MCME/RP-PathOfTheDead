@@ -2,8 +2,7 @@
 	"format_version": "1.21.11",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "",
-		"particle": ""
+		"particle": "#0"
 	},
 	"elements": [
 		{

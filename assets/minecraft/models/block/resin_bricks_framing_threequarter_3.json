@@ -1,0 +1,9 @@
+{
+  "parent": "block/piston_extended_no_cull",
+  "textures": {
+    "bottom": "block/resin_bricks_3",
+    "side": "block/resin_bricks_3",
+    "inside": "block/resin_bricks_3",
+    "particle": "block/resin_bricks_3"
+  }
+}

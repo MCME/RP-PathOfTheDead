@@ -1,0 +1,41 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "block/red_nether_bricks_framing_threequarter",
+        "x": 270,
+        "uvlock": true
+      },
+      {
+        "model": "block/red_nether_bricks_framing_threequarter_2",
+        "x": 270,
+        "uvlock": true
+      },
+      {
+        "model": "block/red_nether_bricks_framing_threequarter_3",
+        "x": 270,
+        "uvlock": true
+      }
+    ],
+    "type=double": {
+      "model": "minecraft:block/prismarine"
+    },
+    "type=top": [
+      {
+        "model": "block/red_nether_bricks_framing_threequarter",
+        "x": 90,
+        "uvlock": true
+      },
+      {
+        "model": "block/red_nether_bricks_framing_threequarter_2",
+        "x": 90,
+        "uvlock": true
+      },
+      {
+        "model": "block/red_nether_bricks_framing_threequarter_3",
+        "x": 90,
+        "uvlock": true
+      }
+    ]
+  }
+}

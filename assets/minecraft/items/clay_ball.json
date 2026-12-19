@@ -5718,6 +5718,55 @@
                     "type": "model",
                     "model": "block/mud_bricks_rim"
                 }
+            },
+            {
+                "threshold": 2630,
+                "model": {
+                    "type": "model",
+                    "model": "block/end_stone_bricks_framing_threequarter"
+                }
+            },
+            {
+                "threshold": 2631,
+                "model": {
+                    "type": "model",
+                    "model": "block/sulfur_bricks_framing_threequarter"
+                }
+            },
+            {
+                "threshold": 2632,
+                "model": {
+                    "type": "model",
+                    "model": "block/resin_bricks_framing_threequarter"
+                }
+            },
+            {
+                "threshold": 2633,
+                "model": {
+                    "type": "model",
+                    "model": "block/red_nether_bricks_framing_threequarter"
+                }
+            },
+            {
+                "threshold": 2634,
+                "model": {
+                    "type": "model",
+                    "model": "block/mud_bricks_framing_threequarter"
+                }
+            },
+            {
+                "threshold": 2635,
+                "model": {
+                    "type": "model",
+                    "model": "block/tuff_bricks_framing_threequarter"
+                }
+            },
+            {
+                "threshold": 2636,
+                "model": {
+                    "type": "model",
+                    "model": "block/blackstone_framing_threequarter"
+                }
             }
         ]
     }

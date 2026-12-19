@@ -1,0 +1,9 @@
+{
+  "parent": "block/piston_extended_no_cull",
+  "textures": {
+    "bottom": "block/end_stone_bricks",
+    "side": "block/end_stone_bricks",
+    "inside": "block/end_stone_bricks",
+    "particle": "block/end_stone_bricks"
+  }
+}

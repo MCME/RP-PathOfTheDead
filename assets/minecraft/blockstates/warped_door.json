@@ -11,7 +11,43 @@
 	  "facing=west,half=upper,hinge=left,open=false,powered=true": { "model": "block/iron_bars_edge", "y": 90},
 	  "facing=north,half=upper,hinge=left,open=false,powered=true": { "model": "block/iron_bars_edge", "y": 180},
 	  "facing=east,half=upper,hinge=left,open=false,powered=true": { "model": "block/iron_bars_edge", "y": 270},
-	  "facing=south,half=upper,hinge=left,open=false,powered=true": { "model": "block/iron_bars_edge"}
+	  "facing=south,half=upper,hinge=left,open=false,powered=true": { "model": "block/iron_bars_edge"},
+	  "facing=north,half=upper,hinge=right,open=false,powered=true": { "model": "block/darker_architrave_thin"},
+	  "facing=east,half=upper,hinge=right,open=false,powered=true": { "model": "block/darker_architrave_thin", "y": 90},
+	  "facing=south,half=upper,hinge=right,open=false,powered=true": { "model": "block/darker_architrave_thin", "y": 180},
+	  "facing=west,half=upper,hinge=right,open=false,powered=true": { "model": "block/darker_architrave_thin", "y": 270},
+	  "facing=north,half=upper,hinge=right,open=false,powered=false": { "model": "block/darkest_architrave_thin"},
+	  "facing=east,half=upper,hinge=right,open=false,powered=false": { "model": "block/darkest_architrave_thin", "y": 90},
+	  "facing=south,half=upper,hinge=right,open=false,powered=false": { "model": "block/darkest_architrave_thin", "y": 180},
+	  "facing=west,half=upper,hinge=right,open=false,powered=false": { "model": "block/darkest_architrave_thin", "y": 270},
+	  "facing=north,half=upper,hinge=left,open=false,powered=false": { "model": "block/light_architrave_thin"},
+	  "facing=east,half=upper,hinge=left,open=false,powered=false": { "model": "block/light_architrave_thin", "y": 90},
+	  "facing=south,half=upper,hinge=left,open=false,powered=false": { "model": "block/light_architrave_thin", "y": 180},
+	  "facing=west,half=upper,hinge=left,open=false,powered=false": { "model": "block/light_architrave_thin", "y": 270},
+	  "facing=north,half=upper,hinge=left,open=true,powered=true": [
+	  { "model": "block/trapdoor_light_pillar_open", "y": 90},
+	  { "model": "block/trapdoor_light_pillar_open_2", "y": 90},
+	  { "model": "block/trapdoor_light_pillar_open_3", "y": 90}
+	  ],
+	  "facing=east,half=upper,hinge=left,open=true,powered=true": [
+	  { "model": "block/trapdoor_light_pillar_open", "y": 180},
+	  { "model": "block/trapdoor_light_pillar_open_2", "y": 180},
+	  { "model": "block/trapdoor_light_pillar_open_3", "y": 180}
+	  ],
+	  "facing=south,half=upper,hinge=left,open=true,powered=true": [
+	  { "model": "block/trapdoor_light_pillar_open", "y": 270},
+	  { "model": "block/trapdoor_light_pillar_open_2", "y": 270},
+	  { "model": "block/trapdoor_light_pillar_open_3", "y": 270}
+	  ],
+	  "facing=west,half=upper,hinge=left,open=true,powered=true": [
+	  { "model": "block/trapdoor_light_pillar_open", "y": 0},
+	  { "model": "block/trapdoor_light_pillar_open_2", "y": 0},
+	  { "model": "block/trapdoor_light_pillar_open_3", "y": 0}
+	  ],
+	  "facing=north,half=upper,hinge=left,open=true,powered=false": { "model": "block/trapdoor_ghost_pillar_open", "y": 90},
+	  "facing=east,half=upper,hinge=left,open=true,powered=false": { "model": "block/trapdoor_ghost_pillar_open", "y": 180},
+	  "facing=south,half=upper,hinge=left,open=true,powered=false": { "model": "block/trapdoor_ghost_pillar_open", "y": 270},
+	  "facing=west,half=upper,hinge=left,open=true,powered=false": { "model": "block/trapdoor_ghost_pillar_open", "y": 0}
 
   }
 }

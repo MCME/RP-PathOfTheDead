@@ -1,0 +1,6 @@
+{
+  "parent": "block/trapdoor_open",
+  "textures": {
+    "texture": "block/weathered_cut_copper_pillar_1"
+  }
+}

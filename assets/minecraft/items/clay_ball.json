@@ -5767,6 +5767,76 @@
                     "type": "model",
                     "model": "block/blackstone_framing_threequarter"
                 }
+            },
+            {
+                "threshold": 2637,
+                "model": {
+                    "type": "model",
+                    "model": "block/darker_architrave_thin"
+                }
+            },
+            {
+                "threshold": 2638,
+                "model": {
+                    "type": "model",
+                    "model": "block/darkest_architrave_thin"
+                }
+            },
+            {
+                "threshold": 2639,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_architrave_thin"
+                }
+            },
+            {
+                "threshold": 2640,
+                "model": {
+                    "type": "model",
+                    "model": "item/darker_architrave_thin_bottom_inv"
+                }
+            },
+            {
+                "threshold": 2641,
+                "model": {
+                    "type": "model",
+                    "model": "item/darkest_architrave_thin_bottom_inv"
+                }
+            },
+            {
+                "threshold": 2642,
+                "model": {
+                    "type": "model",
+                    "model": "item/light_architrave_thin_bottom_inv"
+                }
+            },
+            {
+                "threshold": 2643,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_darker_pillar_open"
+                }
+            },
+            {
+                "threshold": 2644,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_darkest_pillar_open"
+                }
+            },
+            {
+                "threshold": 2645,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_light_pillar_open"
+                }
+            },
+            {
+                "threshold": 2646,
+                "model": {
+                    "type": "model",
+                    "model": "minecraft:item/held_glow/block/trapdoor_ghost_pillar_open"
+                }
             }
         ]
     }

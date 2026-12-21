@@ -23,7 +23,19 @@
 	  { "model": "mcme:block/pine_leaves_vertical_slab_2_2"},
 	  { "model": "mcme:block/pine_leaves_vertical_slab_2_3"},
 	  { "model": "mcme:block/pine_leaves_vertical_slab_2_4"}
-	  ]
+	  ],
+	  "facing=north,half=upper,hinge=right,open=false,powered=true": { "model": "block/darker_architrave_thin", "x": 180, "y": 180},
+	  "facing=east,half=upper,hinge=right,open=false,powered=true": { "model": "block/darker_architrave_thin", "x": 180, "y": 270},
+	  "facing=south,half=upper,hinge=right,open=false,powered=true": { "model": "block/darker_architrave_thin", "x": 180},
+	  "facing=west,half=upper,hinge=right,open=false,powered=true": { "model": "block/darker_architrave_thin", "x": 180, "y": 90},
+	  "facing=north,half=upper,hinge=right,open=false,powered=false": { "model": "block/darkest_architrave_thin", "x": 180, "y": 180},
+	  "facing=east,half=upper,hinge=right,open=false,powered=false": { "model": "block/darkest_architrave_thin", "x": 180, "y": 270},
+	  "facing=south,half=upper,hinge=right,open=false,powered=false": { "model": "block/darkest_architrave_thin", "x": 180},
+	  "facing=west,half=upper,hinge=right,open=false,powered=false": { "model": "block/darkest_architrave_thin", "x": 180, "y": 90},
+	  "facing=north,half=upper,hinge=left,open=false,powered=true": { "model": "block/light_architrave_thin", "x": 180, "y": 180},
+	  "facing=east,half=upper,hinge=left,open=false,powered=true": { "model": "block/light_architrave_thin", "x": 180, "y": 270},
+	  "facing=south,half=upper,hinge=left,open=false,powered=true": { "model": "block/light_architrave_thin", "x": 180},
+	  "facing=west,half=upper,hinge=left,open=false,powered=true": { "model": "block/light_architrave_thin", "x": 180, "y": 90}
 
   }
 }

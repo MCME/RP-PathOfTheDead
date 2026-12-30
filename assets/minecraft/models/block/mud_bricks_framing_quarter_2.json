@@ -1,0 +1,6 @@
+{
+  "parent": "block/quarter_slab_no_cull",
+  "textures": {
+    "slab": "block/mud_bricks_2"
+  }
+}

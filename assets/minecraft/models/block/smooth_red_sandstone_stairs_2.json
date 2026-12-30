@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "block/red_mushroom_block_new_2",
+    "top": "block/red_mushroom_block_new_2",
+    "side": "block/red_mushroom_block_new_2"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/door_bottom_rh",
+  "textures": {
+    "top": "block/ghost_bricks_mixed_2",
+    "bottom": "block/ghost_bricks_mixed_2"
+  }
+}

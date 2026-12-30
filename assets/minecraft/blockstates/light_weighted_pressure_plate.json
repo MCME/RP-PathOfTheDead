@@ -147,6 +147,16 @@
 	  { "model": "block/pot_slab_7", "weight": 2, "y": 90 },
 	  { "model": "block/pot_slab_7", "weight": 2, "y": 180 },
 	  { "model": "block/pot_slab_7", "weight": 2, "y": 270 }
-	]
+	],
+    "power=10": { "model": "block/darker_architrave_overhead_45" },
+    "power=11": { "model": "block/darker_architrave_overhead_45", "y": 90 },
+    "power=12": { "model": "block/darkest_architrave_overhead_45" },
+    "power=13": { "model": "block/darkest_architrave_overhead_45", "y": 90 },
+    "power=14": { "model": "block/light_architrave_overhead_45" },
+    "power=15": { "model": "block/light_architrave_overhead_45", "y": 90 },
+    "power=5": { "model": "block/ghost_architrave_overhead_45" },
+    "power=6": { "model": "block/ghost_architrave_overhead_45", "y": 90 },
+    "power=7": { "model": "block/ghost_architrave_fade_overhead_45" },
+    "power=0": { "model": "block/ghost_architrave_fade_overhead_45", "y": 90 }
   }
 }

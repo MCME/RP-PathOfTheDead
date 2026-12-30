@@ -1,0 +1,141 @@
+{
+  "parent": "minecraft:block/ghost_chain_corner",
+  "elements": [
+    {
+      "from": [
+        14.56027,
+        0.07302,
+        -0.02
+      ],
+      "to": [
+        17.56027,
+        16.07302,
+        -0.02
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          15.975,
+          13.68,
+          0.88527
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            3,
+            0,
+            6,
+            16
+          ],
+          "rotation": 180,
+          "texture": "#1"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        14.56027,
+        0.07302,
+        0.02
+      ],
+      "to": [
+        17.56027,
+        16.07302,
+        0.02
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          15.975,
+          13.68,
+          0.88527
+        ]
+      },
+      "faces": {
+        "south": {
+          "uv": [
+            3,
+            0,
+            6,
+            16
+          ],
+          "rotation": 180,
+          "texture": "#1"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        15.98,
+        0,
+        -1.5
+      ],
+      "to": [
+        15.98,
+        16,
+        1.5
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          15.975,
+          13.68,
+          0.08527
+        ]
+      },
+      "faces": {
+        "west": {
+          "uv": [
+            0,
+            0,
+            3,
+            16
+          ],
+          "rotation": 180,
+          "texture": "#1"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        16.02,
+        0,
+        -1.5
+      ],
+      "to": [
+        16.02,
+        16,
+        1.5
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          15.975,
+          13.68,
+          0.08527
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            0,
+            0,
+            3,
+            16
+          ],
+          "rotation": 180,
+          "texture": "#1"
+        }
+      },
+      "light_emission": 15
+    }
+  ]
+}

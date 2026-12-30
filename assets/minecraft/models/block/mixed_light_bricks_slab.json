@@ -1,0 +1,8 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "bottom": "block/mixed_light_bricks",
+    "top": "block/mixed_light_bricks",
+    "side": "block/mixed_light_bricks"
+  }
+}

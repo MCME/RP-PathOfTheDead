@@ -1,0 +1,6 @@
+{
+  "parent": "block/lg_framing_ghost_h_fade",
+  "textures": {
+    "ghost": "block/waxed_oxidized_cut_copper_inv"
+  }
+}

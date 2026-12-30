@@ -1,0 +1,6 @@
+{
+  "parent": "block/quarter_slab_no_cull",
+  "textures": {
+    "slab": "block/blackstone_4"
+  }
+}

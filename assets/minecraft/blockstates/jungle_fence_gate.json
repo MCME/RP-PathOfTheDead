@@ -1,25 +1,13 @@
 {
   "variants": {
-    "facing=north,in_wall=true,open=true,powered=true": {
-      "model": "block/vertical_slab_cobblestone_mossy",
-      "uvlock": true,
-      "y": 180
-    },
+    "facing=north,in_wall=true,open=true,powered=true": {"model": "block/replace"},
     "facing=north,in_wall=true,open=true,powered=false": {
       "model": "minecraft:block/jungle_fence_gate_wall_open",
       "uvlock": true,
       "y": 180
     },
-    "facing=north,in_wall=true,open=false,powered=true": {
-      "model": "block/vertical_slab_double_slab_cobblestone",
-      "uvlock": true,
-      "y": 180
-    },
-    "facing=north,in_wall=true,open=false,powered=false": {
-      "model": "block/vertical_slab_cobblestone",
-      "uvlock": true,
-      "y": 180
-    },
+    "facing=north,in_wall=true,open=false,powered=true": {"model": "block/replace"},
+    "facing=north,in_wall=true,open=false,powered=false": {"model": "block/replace"},
     "facing=north,in_wall=false,open=true,powered=true": {
       "model": "block/jungle_fence_gate_powered_open",
       "uvlock": true,
@@ -57,27 +45,17 @@
       "uvlock": true,
       "y": 180
     },
-    "facing=north,in_wall=false,open=false,powered=false": {
-      "model": "block/jungle_fence_gate_closed",
-      "uvlock": true,
-      "y": 180
-    },
-    "facing=south,in_wall=true,open=true,powered=true": {
-      "model": "block/vertical_slab_cobblestone_mossy",
-      "uvlock": true
-    },
+    "facing=north,in_wall=false,open=false,powered=false": [
+      { "model": "block/jungle_fence_gate_closed", "uvlock": true, "y": 180 },
+      { "model": "block/jungle_fence_gate_closed_2", "uvlock": true, "y": 180 }
+    ],
+    "facing=south,in_wall=true,open=true,powered=true": {"model": "block/replace"},
     "facing=south,in_wall=true,open=true,powered=false": {
       "model": "minecraft:block/jungle_fence_gate_wall_open",
       "uvlock": true
     },
-    "facing=south,in_wall=true,open=false,powered=true": {
-      "model": "block/vertical_slab_double_slab_cobblestone",
-      "uvlock": true
-    },
-    "facing=south,in_wall=true,open=false,powered=false": {
-      "model": "block/vertical_slab_cobblestone",
-      "uvlock": true
-    },
+    "facing=south,in_wall=true,open=false,powered=true": {"model": "block/replace"},
+    "facing=south,in_wall=true,open=false,powered=false": {"model": "block/replace"},
     "facing=south,in_wall=false,open=true,powered=true": {
       "model": "block/jungle_fence_gate_powered_open",
       "uvlock": true
@@ -108,30 +86,18 @@
       "model": "block/jungle_fence_gate_powered_closed",
       "uvlock": true
     },
-    "facing=south,in_wall=false,open=false,powered=false": {
-      "model": "block/jungle_fence_gate_closed",
-      "uvlock": true
-    },
-    "facing=east,in_wall=true,open=true,powered=true": {
-      "model": "block/vertical_slab_cobblestone_mossy",
-      "uvlock": true,
-      "y": 270
-    },
+    "facing=south,in_wall=false,open=false,powered=false": [
+      { "model": "block/jungle_fence_gate_closed", "uvlock": true },
+      { "model": "block/jungle_fence_gate_closed_2", "uvlock": true }
+    ],
+    "facing=east,in_wall=true,open=true,powered=true": {"model": "block/replace"},
     "facing=east,in_wall=true,open=true,powered=false": {
       "model": "minecraft:block/jungle_fence_gate_wall_open",
       "uvlock": true,
       "y": 270
     },
-    "facing=east,in_wall=true,open=false,powered=true": {
-      "model": "block/vertical_slab_double_slab_cobblestone",
-      "uvlock": true,
-      "y": 270
-    },
-    "facing=east,in_wall=true,open=false,powered=false": {
-      "model": "block/vertical_slab_cobblestone",
-      "uvlock": true,
-      "y": 270
-    },
+    "facing=east,in_wall=true,open=false,powered=true": {"model": "block/replace"},
+    "facing=east,in_wall=true,open=false,powered=false": {"model": "block/replace"},
     "facing=east,in_wall=false,open=true,powered=true": {
       "model": "block/jungle_fence_gate_powered_open",
       "uvlock": true,
@@ -169,31 +135,18 @@
       "uvlock": true,
       "y": 270
     },
-    "facing=east,in_wall=false,open=false,powered=false": {
-      "model": "block/jungle_fence_gate_closed",
-      "uvlock": true,
-      "y": 270
-    },
-    "facing=west,in_wall=true,open=true,powered=true": {
-      "model": "block/vertical_slab_cobblestone_mossy",
-      "uvlock": true,
-      "y": 90
-    },
+    "facing=east,in_wall=false,open=false,powered=false": [
+      { "model": "block/jungle_fence_gate_closed", "uvlock": true, "y": 270 },
+      { "model": "block/jungle_fence_gate_closed_2", "uvlock": true, "y": 270 }
+    ],
+    "facing=west,in_wall=true,open=true,powered=true": {"model": "block/replace"},
     "facing=west,in_wall=true,open=true,powered=false": {
       "model": "minecraft:block/jungle_fence_gate_wall_open",
       "uvlock": true,
       "y": 90
     },
-    "facing=west,in_wall=true,open=false,powered=true": {
-      "model": "block/vertical_slab_double_slab_cobblestone",
-      "uvlock": true,
-      "y": 90
-    },
-    "facing=west,in_wall=true,open=false,powered=false": {
-      "model": "block/vertical_slab_cobblestone",
-      "uvlock": true,
-      "y": 90
-    },
+    "facing=west,in_wall=true,open=false,powered=true": {"model": "block/replace"},
+    "facing=west,in_wall=true,open=false,powered=false": {"model": "block/replace"},
     "facing=west,in_wall=false,open=true,powered=true": {
       "model": "block/jungle_fence_gate_powered_open",
       "uvlock": true,
@@ -231,10 +184,9 @@
       "uvlock": true,
       "y": 90
     },
-    "facing=west,in_wall=false,open=false,powered=false": {
-      "model": "block/jungle_fence_gate_closed",
-      "uvlock": true,
-      "y": 90
-    }
+    "facing=west,in_wall=false,open=false,powered=false": [
+      { "model": "block/jungle_fence_gate_closed", "uvlock": true, "y": 90 },
+      { "model": "block/jungle_fence_gate_closed_2", "uvlock": true, "y": 90 }
+    ]
   }
 }

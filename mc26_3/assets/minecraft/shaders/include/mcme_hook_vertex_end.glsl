@@ -17,6 +17,26 @@ fogLight = texture(u_LightTex, vec2(_vert_tex_light_coord.x, 15.5 / 16.0));
 #else
 fogLight = minecraft_sample_lightmap(Sampler2, ivec2(UV2.x, 248));
 #endif
+// ...and, in its alpha, which is otherwise always 1, how much night vision the
+// player has, 0 to 1, for the ghost blocks (stone_screen.glsl). Told by the
+// lightmap's darkest texel, no block or sky light: night vision makes it a
+// bright grey (0.6 or more), where the overworld's own is at most 0.15, and the
+// Nether's and the End's are tinted.
+#ifdef MCME_SODIUM
+vec3 darkest = texelFetch(u_LightTex, ivec2(0), 0).rgb;
+#else
+vec3 darkest = minecraft_sample_lightmap(Sampler2, ivec2(0)).rgb;
+#endif
+float darkestLeast = min(darkest.r, min(darkest.g, darkest.b));
+float darkestMost = max(darkest.r, max(darkest.g, darkest.b));
+fogLight.a = smoothstep(0.3, 0.5, darkestLeast) * smoothstep(0.92, 0.97, darkestLeast / max(darkestMost, 1.0e-3));
+// the block and sky light's levels over 15: 16 a level (Sodium: 8 more)
+#ifdef MCME_SODIUM
+ghostLight = clamp((_vert_tex_light_coord * 256.0 - 8.0) / 240.0, 0.0, 1.0);
+#else
+ghostLight = clamp(vec2(UV2) / 240.0, 0.0, 1.0);
+#endif
+ghostLight.y = max(ghostLight.x, ghostLight.y);
 // ...and a fog cloud's faces pushed back (see there)
 float fogPush = fogCloudPush(Sampler0, texCoord2);
 if (fogPush > 0.0) {

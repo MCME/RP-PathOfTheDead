@@ -1,11 +1,173 @@
 {
   "variants": {
-	  "facing=north,half=bottom,open=false,powered=true": { "model": "block/trapdoor_ghost_cobblestone_bottom"},
-	  "facing=north,half=top,open=false,powered=true": { "model": "block/trapdoor_ghost_cobblestone_bottom", "x": 180, "uvlock": true},
-	  "facing=north,half=bottom,open=true,powered=true": { "model": "block/trapdoor_ghost_cobblestone_bottom", "x":90, "uvlock": true},
-	  "facing=east,half=bottom,open=true,powered=true": { "model": "block/trapdoor_ghost_cobblestone_bottom", "y":90, "x":90, "uvlock": true},
-	  "facing=south,half=bottom,open=true,powered=true": { "model": "block/trapdoor_ghost_cobblestone_bottom", "y":180, "x":90, "uvlock": true},
-	  "facing=west,half=bottom,open=true,powered=true": { "model": "block/trapdoor_ghost_cobblestone_bottom", "y":270, "x":90, "uvlock": true}
+    "facing=east,half=bottom,open=false,powered=true,waterlogged=false": [
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_bottom"},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_bottom_2"},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_bottom_3"},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_bottom_4"},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_bottom_5"}
+    ],
+    "facing=east,half=top,open=false,powered=true,waterlogged=false": [
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_bottom", "x": 180},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_bottom_2", "x": 180},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_bottom_3", "x": 180},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_bottom_4", "x": 180},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_bottom_5", "x": 180}
+    ],
+    "facing=north,half=top,open=true,powered=true,waterlogged=false": [
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_open"},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_open_2"},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_open_3"},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_open_4"},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_open_5"}
+    ],
+    "facing=east,half=top,open=true,powered=true,waterlogged=false": [
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_open", "y": 90},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_open_2", "y": 90},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_open_3", "y": 90},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_open_4", "y": 90},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_open_5", "y": 90}
+    ],
+    "facing=south,half=top,open=true,powered=true,waterlogged=false": [
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_open", "y": 180},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_open_2", "y": 180},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_open_3", "y": 180},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_open_4", "y": 180},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_open_5", "y": 180}
+    ],
+    "facing=west,half=top,open=true,powered=true,waterlogged=false": [
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_open", "y": 270},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_open_2", "y": 270},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_open_3", "y": 270},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_open_4", "y": 270},
+      {"model": "minecraft:block/trapdoor_charcoal_cobblestone_open_5", "y": 270}
+    ],
+    "facing=south,half=bottom,open=false,powered=true,waterlogged=false": [
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_bottom"},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_bottom_2"},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_bottom_3"},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_bottom_4"},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_bottom_5"}
+    ],
+    "facing=south,half=top,open=false,powered=true,waterlogged=false": [
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_bottom", "x": 180},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_bottom_2", "x": 180},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_bottom_3", "x": 180},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_bottom_4", "x": 180},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_bottom_5", "x": 180}
+    ],
+    "facing=north,half=bottom,open=true,powered=false,waterlogged=false": [
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_open"},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_open_2"},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_open_3"},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_open_4"},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_open_5"}
+    ],
+    "facing=east,half=bottom,open=true,powered=false,waterlogged=false": [
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_open", "y": 90},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_open_2", "y": 90},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_open_3", "y": 90},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_open_4", "y": 90},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_open_5", "y": 90}
+    ],
+    "facing=south,half=bottom,open=true,powered=false,waterlogged=false": [
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_open", "y": 180},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_open_2", "y": 180},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_open_3", "y": 180},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_open_4", "y": 180},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_open_5", "y": 180}
+    ],
+    "facing=west,half=bottom,open=true,powered=false,waterlogged=false": [
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_open", "y": 270},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_open_2", "y": 270},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_open_3", "y": 270},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_open_4", "y": 270},
+      {"model": "minecraft:block/trapdoor_dark_gray_cobblestone_open_5", "y": 270}
+    ],
+    "facing=west,half=bottom,open=false,powered=true,waterlogged=false": [
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_bottom"},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_bottom_2"},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_bottom_3"},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_bottom_4"},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_bottom_5"}
+    ],
+    "facing=west,half=top,open=false,powered=true,waterlogged=false": [
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_bottom", "x": 180},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_bottom_2", "x": 180},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_bottom_3", "x": 180},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_bottom_4", "x": 180},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_bottom_5", "x": 180}
+    ],
+    "facing=north,half=top,open=true,powered=false,waterlogged=false": [
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_open"},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_open_2"},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_open_3"},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_open_4"},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_open_5"}
+    ],
+    "facing=east,half=top,open=true,powered=false,waterlogged=false": [
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_open", "y": 90},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_open_2", "y": 90},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_open_3", "y": 90},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_open_4", "y": 90},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_open_5", "y": 90}
+    ],
+    "facing=south,half=top,open=true,powered=false,waterlogged=false": [
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_open", "y": 180},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_open_2", "y": 180},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_open_3", "y": 180},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_open_4", "y": 180},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_open_5", "y": 180}
+    ],
+    "facing=west,half=top,open=true,powered=false,waterlogged=false": [
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_open", "y": 270},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_open_2", "y": 270},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_open_3", "y": 270},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_open_4", "y": 270},
+      {"model": "minecraft:block/trapdoor_gray_cobblestone_open_5", "y": 270}
+    ],
+	  "facing=north,half=bottom,open=false,powered=true": [
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom" },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_2" },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_3" },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_4" },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_5" }
+	  ],
+	  "facing=north,half=top,open=false,powered=true": [
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom", "x": 180, "uvlock": true },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_2", "x": 180, "uvlock": true },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_3", "x": 180, "uvlock": true },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_4", "x": 180, "uvlock": true },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_5", "x": 180, "uvlock": true }
+	  ],
+	  "facing=north,half=bottom,open=true,powered=true": [
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom", "x": 90, "uvlock": true },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_2", "x": 90, "uvlock": true },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_3", "x": 90, "uvlock": true },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_4", "x": 90, "uvlock": true },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_5", "x": 90, "uvlock": true }
+	  ],
+	  "facing=east,half=bottom,open=true,powered=true": [
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom", "y": 90, "x": 90, "uvlock": true },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_2", "y": 90, "x": 90, "uvlock": true },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_3", "y": 90, "x": 90, "uvlock": true },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_4", "y": 90, "x": 90, "uvlock": true },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_5", "y": 90, "x": 90, "uvlock": true }
+	  ],
+	  "facing=south,half=bottom,open=true,powered=true": [
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom", "y": 180, "x": 90, "uvlock": true },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_2", "y": 180, "x": 90, "uvlock": true },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_3", "y": 180, "x": 90, "uvlock": true },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_4", "y": 180, "x": 90, "uvlock": true },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_5", "y": 180, "x": 90, "uvlock": true }
+	  ],
+	  "facing=west,half=bottom,open=true,powered=true": [
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom", "y": 270, "x": 90, "uvlock": true },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_2", "y": 270, "x": 90, "uvlock": true },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_3", "y": 270, "x": 90, "uvlock": true },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_4", "y": 270, "x": 90, "uvlock": true },
+	    { "model": "block/trapdoor_ghost_cobblestone_bottom_5", "y": 270, "x": 90, "uvlock": true }
+	  ]
 
   }
 }

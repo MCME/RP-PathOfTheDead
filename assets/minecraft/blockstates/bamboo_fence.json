@@ -75,6 +75,11 @@
     },{
       "model": "block/vertical_slab_ghost_bricks_mixed_3",
       "y": 180, "uvlock": true
-    }]
+    }],
+    "north=false,east=false,south=false,west=false,waterlogged=false": [
+      { "model": "block/bronze_door_shifted_corners", "y": 90 },
+      { "model": "block/bronze_door_shifted_corners_2", "y": 90 },
+      { "model": "block/bronze_door_shifted_corners_3", "y": 90 }
+    ]
   }
 }

@@ -1,11 +1,21 @@
 {
-    "variants": {
-        "": [
-		{ "model": "block/cobblestone" },
-		{ "model": "block/cobblestone_2" },
-		{ "model": "block/cobblestone_3" },
-		{ "model": "block/cobblestone_4" },
-		{ "model": "block/cobblestone_5" }
-		]
-    }
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/light_gray_cobblestone"
+      },
+      {
+        "model": "minecraft:block/light_gray_cobblestone_2"
+      },
+      {
+        "model": "minecraft:block/light_gray_cobblestone_3"
+      },
+      {
+        "model": "minecraft:block/light_gray_cobblestone_4"
+      },
+      {
+        "model": "minecraft:block/light_gray_cobblestone_5"
+      }
+    ]
+  }
 }

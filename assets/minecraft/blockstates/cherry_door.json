@@ -1,35 +1,53 @@
 {
     "variants": {
-        "facing=east,half=lower,hinge=right,open=false,powered=true": {
-            "model": "minecraft:block/resin_block_offset_down"
-        },
-        "facing=east,half=lower,hinge=right,open=true,powered=true": {
-            "model": "minecraft:block/resin_block_offset_up",
-            "y": 180
-        },
-        "facing=north,half=lower,hinge=right,open=false,powered=true": {
-            "model": "minecraft:block/resin_block_offset_down",
-            "y": 270
-        },
-        "facing=north,half=lower,hinge=right,open=true,powered=true": {
-            "model": "minecraft:block/resin_block_offset_up",
-            "y": 90
-        },
-        "facing=south,half=lower,hinge=right,open=false,powered=true": {
-            "model": "minecraft:block/resin_block_offset_down",
-            "y": 90
-        },
-        "facing=south,half=lower,hinge=right,open=true,powered=true": {
-            "model": "minecraft:block/resin_block_offset_up",
-            "y": 270
-        },
-        "facing=west,half=lower,hinge=right,open=false,powered=true": {
-            "model": "minecraft:block/resin_block_offset_down",
-            "y": 180
-        },
-        "facing=west,half=lower,hinge=right,open=true,powered=true": {
-            "model": "minecraft:block/resin_block_offset_up"
-        },
+        "facing=east,half=lower,hinge=right,open=false,powered=true": [
+          { "model": "minecraft:block/resin_block_offset_down" },
+          { "model": "minecraft:block/resin_block_offset_down_2" },
+          { "model": "minecraft:block/resin_block_offset_down_3" },
+          { "model": "minecraft:block/resin_block_offset_down_4" }
+        ],
+        "facing=east,half=lower,hinge=right,open=true,powered=true": [
+          { "model": "minecraft:block/resin_block_offset_up", "y": 180 },
+          { "model": "minecraft:block/resin_block_offset_up_2", "y": 180 },
+          { "model": "minecraft:block/resin_block_offset_up_3", "y": 180 },
+          { "model": "minecraft:block/resin_block_offset_up_4", "y": 180 }
+        ],
+        "facing=north,half=lower,hinge=right,open=false,powered=true": [
+          { "model": "minecraft:block/resin_block_offset_down", "y": 270 },
+          { "model": "minecraft:block/resin_block_offset_down_2", "y": 270 },
+          { "model": "minecraft:block/resin_block_offset_down_3", "y": 270 },
+          { "model": "minecraft:block/resin_block_offset_down_4", "y": 270 }
+        ],
+        "facing=north,half=lower,hinge=right,open=true,powered=true": [
+          { "model": "minecraft:block/resin_block_offset_up", "y": 90 },
+          { "model": "minecraft:block/resin_block_offset_up_2", "y": 90 },
+          { "model": "minecraft:block/resin_block_offset_up_3", "y": 90 },
+          { "model": "minecraft:block/resin_block_offset_up_4", "y": 90 }
+        ],
+        "facing=south,half=lower,hinge=right,open=false,powered=true": [
+          { "model": "minecraft:block/resin_block_offset_down", "y": 90 },
+          { "model": "minecraft:block/resin_block_offset_down_2", "y": 90 },
+          { "model": "minecraft:block/resin_block_offset_down_3", "y": 90 },
+          { "model": "minecraft:block/resin_block_offset_down_4", "y": 90 }
+        ],
+        "facing=south,half=lower,hinge=right,open=true,powered=true": [
+          { "model": "minecraft:block/resin_block_offset_up", "y": 270 },
+          { "model": "minecraft:block/resin_block_offset_up_2", "y": 270 },
+          { "model": "minecraft:block/resin_block_offset_up_3", "y": 270 },
+          { "model": "minecraft:block/resin_block_offset_up_4", "y": 270 }
+        ],
+        "facing=west,half=lower,hinge=right,open=false,powered=true": [
+          { "model": "minecraft:block/resin_block_offset_down", "y": 180 },
+          { "model": "minecraft:block/resin_block_offset_down_2", "y": 180 },
+          { "model": "minecraft:block/resin_block_offset_down_3", "y": 180 },
+          { "model": "minecraft:block/resin_block_offset_down_4", "y": 180 }
+        ],
+        "facing=west,half=lower,hinge=right,open=true,powered=true": [
+          { "model": "minecraft:block/resin_block_offset_up" },
+          { "model": "minecraft:block/resin_block_offset_up_2" },
+          { "model": "minecraft:block/resin_block_offset_up_3" },
+          { "model": "minecraft:block/resin_block_offset_up_4" }
+        ],
         "facing=north,half=upper,hinge=left,open=true,powered=true": [
             {
                 "model": "block/trapdoor_darker_pillar_open",
@@ -141,6 +159,30 @@
                 "model": "block/trapdoor_darkest_pillar_open_3",
                 "y": 0
             }
-        ]
+        ],
+        "facing=south,half=lower,hinge=left,open=false,powered=false": [{ "model": "block/end_stone_bricks_framing_quarter" }, { "model": "block/end_stone_bricks_framing_quarter_2" }, { "model": "block/end_stone_bricks_framing_quarter_3" }],
+        "facing=east,half=lower,hinge=left,open=true,powered=false": [{ "model": "block/end_stone_bricks_framing_quarter", "x": 180, "y": 180, "uvlock": true }, { "model": "block/end_stone_bricks_framing_quarter_2", "x": 180, "y": 180, "uvlock": true }, { "model": "block/end_stone_bricks_framing_quarter_3", "x": 180, "y": 180, "uvlock": true }],
+        "facing=west,half=lower,hinge=left,open=false,powered=false": [{ "model": "block/end_stone_bricks_framing_quarter", "y": 90, "uvlock": true }, { "model": "block/end_stone_bricks_framing_quarter_2", "y": 90, "uvlock": true }, { "model": "block/end_stone_bricks_framing_quarter_3", "y": 90, "uvlock": true }],
+        "facing=south,half=lower,hinge=left,open=true,powered=false": [{ "model": "block/end_stone_bricks_framing_quarter", "x": 180, "y": 270, "uvlock": true }, { "model": "block/end_stone_bricks_framing_quarter_2", "x": 180, "y": 270, "uvlock": true }, { "model": "block/end_stone_bricks_framing_quarter_3", "x": 180, "y": 270, "uvlock": true }],
+        "facing=north,half=lower,hinge=left,open=false,powered=false": [{ "model": "block/end_stone_bricks_framing_quarter", "y": 180, "uvlock": true }, { "model": "block/end_stone_bricks_framing_quarter_2", "y": 180, "uvlock": true }, { "model": "block/end_stone_bricks_framing_quarter_3", "y": 180, "uvlock": true }],
+        "facing=west,half=lower,hinge=left,open=true,powered=false": [{ "model": "block/end_stone_bricks_framing_quarter", "x": 180, "uvlock": true }, { "model": "block/end_stone_bricks_framing_quarter_2", "x": 180, "uvlock": true }, { "model": "block/end_stone_bricks_framing_quarter_3", "x": 180, "uvlock": true }],
+        "facing=east,half=lower,hinge=left,open=false,powered=false": [{ "model": "block/end_stone_bricks_framing_quarter", "y": 270, "uvlock": true }, { "model": "block/end_stone_bricks_framing_quarter_2", "y": 270, "uvlock": true }, { "model": "block/end_stone_bricks_framing_quarter_3", "y": 270, "uvlock": true }],
+        "facing=north,half=lower,hinge=left,open=true,powered=false": [{ "model": "block/end_stone_bricks_framing_quarter", "x": 180, "y": 90, "uvlock": true }, { "model": "block/end_stone_bricks_framing_quarter_2", "x": 180, "y": 90, "uvlock": true }, { "model": "block/end_stone_bricks_framing_quarter_3", "x": 180, "y": 90, "uvlock": true }],
+        "facing=south,half=lower,hinge=left,open=false,powered=true": [{ "model": "block/sulfur_bricks_framing_quarter" }, { "model": "block/sulfur_bricks_framing_quarter_2" }, { "model": "block/sulfur_bricks_framing_quarter_3" }],
+        "facing=east,half=lower,hinge=left,open=true,powered=true": [{ "model": "block/sulfur_bricks_framing_quarter", "x": 180, "y": 180, "uvlock": true }, { "model": "block/sulfur_bricks_framing_quarter_2", "x": 180, "y": 180, "uvlock": true }, { "model": "block/sulfur_bricks_framing_quarter_3", "x": 180, "y": 180, "uvlock": true }],
+        "facing=west,half=lower,hinge=left,open=false,powered=true": [{ "model": "block/sulfur_bricks_framing_quarter", "y": 90, "uvlock": true }, { "model": "block/sulfur_bricks_framing_quarter_2", "y": 90, "uvlock": true }, { "model": "block/sulfur_bricks_framing_quarter_3", "y": 90, "uvlock": true }],
+        "facing=south,half=lower,hinge=left,open=true,powered=true": [{ "model": "block/sulfur_bricks_framing_quarter", "x": 180, "y": 270, "uvlock": true }, { "model": "block/sulfur_bricks_framing_quarter_2", "x": 180, "y": 270, "uvlock": true }, { "model": "block/sulfur_bricks_framing_quarter_3", "x": 180, "y": 270, "uvlock": true }],
+        "facing=north,half=lower,hinge=left,open=false,powered=true": [{ "model": "block/sulfur_bricks_framing_quarter", "y": 180, "uvlock": true }, { "model": "block/sulfur_bricks_framing_quarter_2", "y": 180, "uvlock": true }, { "model": "block/sulfur_bricks_framing_quarter_3", "y": 180, "uvlock": true }],
+        "facing=west,half=lower,hinge=left,open=true,powered=true": [{ "model": "block/sulfur_bricks_framing_quarter", "x": 180, "uvlock": true }, { "model": "block/sulfur_bricks_framing_quarter_2", "x": 180, "uvlock": true }, { "model": "block/sulfur_bricks_framing_quarter_3", "x": 180, "uvlock": true }],
+        "facing=east,half=lower,hinge=left,open=false,powered=true": [{ "model": "block/sulfur_bricks_framing_quarter", "y": 270, "uvlock": true }, { "model": "block/sulfur_bricks_framing_quarter_2", "y": 270, "uvlock": true }, { "model": "block/sulfur_bricks_framing_quarter_3", "y": 270, "uvlock": true }],
+        "facing=north,half=lower,hinge=left,open=true,powered=true": [{ "model": "block/sulfur_bricks_framing_quarter", "x": 180, "y": 90, "uvlock": true }, { "model": "block/sulfur_bricks_framing_quarter_2", "x": 180, "y": 90, "uvlock": true }, { "model": "block/sulfur_bricks_framing_quarter_3", "x": 180, "y": 90, "uvlock": true }],
+        "facing=south,half=lower,hinge=right,open=false,powered=false": [{ "model": "block/resin_bricks_framing_quarter" }, { "model": "block/resin_bricks_framing_quarter_2" }, { "model": "block/resin_bricks_framing_quarter_3" }],
+        "facing=west,half=lower,hinge=right,open=true,powered=false": [{ "model": "block/resin_bricks_framing_quarter", "x": 180, "y": 180, "uvlock": true }, { "model": "block/resin_bricks_framing_quarter_2", "x": 180, "y": 180, "uvlock": true }, { "model": "block/resin_bricks_framing_quarter_3", "x": 180, "y": 180, "uvlock": true }],
+        "facing=west,half=lower,hinge=right,open=false,powered=false": [{ "model": "block/resin_bricks_framing_quarter", "y": 90, "uvlock": true }, { "model": "block/resin_bricks_framing_quarter_2", "y": 90, "uvlock": true }, { "model": "block/resin_bricks_framing_quarter_3", "y": 90, "uvlock": true }],
+        "facing=north,half=lower,hinge=right,open=true,powered=false": [{ "model": "block/resin_bricks_framing_quarter", "x": 180, "y": 270, "uvlock": true }, { "model": "block/resin_bricks_framing_quarter_2", "x": 180, "y": 270, "uvlock": true }, { "model": "block/resin_bricks_framing_quarter_3", "x": 180, "y": 270, "uvlock": true }],
+        "facing=north,half=lower,hinge=right,open=false,powered=false": [{ "model": "block/resin_bricks_framing_quarter", "y": 180, "uvlock": true }, { "model": "block/resin_bricks_framing_quarter_2", "y": 180, "uvlock": true }, { "model": "block/resin_bricks_framing_quarter_3", "y": 180, "uvlock": true }],
+        "facing=east,half=lower,hinge=right,open=true,powered=false": [{ "model": "block/resin_bricks_framing_quarter", "x": 180, "uvlock": true }, { "model": "block/resin_bricks_framing_quarter_2", "x": 180, "uvlock": true }, { "model": "block/resin_bricks_framing_quarter_3", "x": 180, "uvlock": true }],
+        "facing=east,half=lower,hinge=right,open=false,powered=false": [{ "model": "block/resin_bricks_framing_quarter", "y": 270, "uvlock": true }, { "model": "block/resin_bricks_framing_quarter_2", "y": 270, "uvlock": true }, { "model": "block/resin_bricks_framing_quarter_3", "y": 270, "uvlock": true }],
+        "facing=south,half=lower,hinge=right,open=true,powered=false": [{ "model": "block/resin_bricks_framing_quarter", "x": 180, "y": 90, "uvlock": true }, { "model": "block/resin_bricks_framing_quarter_2", "x": 180, "y": 90, "uvlock": true }, { "model": "block/resin_bricks_framing_quarter_3", "x": 180, "y": 90, "uvlock": true }]
     }
 }

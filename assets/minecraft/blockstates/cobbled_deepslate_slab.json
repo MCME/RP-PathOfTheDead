@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "type=bottom": [
+      { "model": "minecraft:block/cobbled_deepslate_slab" },
+      { "model": "minecraft:block/cobbled_deepslate_slab_2" },
+      { "model": "minecraft:block/cobbled_deepslate_slab_3" },
+      { "model": "minecraft:block/cobbled_deepslate_slab_4" }
+    ],
+    "type=double": [
+      { "model": "minecraft:block/cobbled_deepslate" },
+      { "model": "minecraft:block/cobbled_deepslate_2" },
+      { "model": "minecraft:block/cobbled_deepslate_3" }
+    ],
+    "type=top": [
+      { "model": "minecraft:block/cobbled_deepslate_slab_top" },
+      { "model": "minecraft:block/cobbled_deepslate_slab_top_2" },
+      { "model": "minecraft:block/cobbled_deepslate_slab_top_3" },
+      { "model": "minecraft:block/cobbled_deepslate_slab_top_4" }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/trapdoor_open",
+  "textures": {
+    "texture": "block/nether_bricks_2"
+  }
+}

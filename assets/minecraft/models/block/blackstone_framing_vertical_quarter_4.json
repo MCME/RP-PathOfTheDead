@@ -1,0 +1,7 @@
+{
+  "parent": "block/vertical_half_slab",
+  "textures": {
+    "slab": "block/blackstone_4",
+    "particle": "block/blackstone_4"
+  }
+}

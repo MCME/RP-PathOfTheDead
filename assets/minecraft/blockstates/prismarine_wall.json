@@ -3,51 +3,108 @@
         "east=none,north=none,south=none,up=true,west=none": {
             "model": "block/yellow_stained_glass_med"
         },
-        "east=low,north=low,south=low,up=false,west=low": {
-            "model": "block/fake_stone"
-        },
-        "east=tall,north=tall,south=tall,up=false,west=tall": {
-            "model": "block/fake_granite"
-        },
-        "east=tall,north=tall,south=tall,up=true,west=tall": {
-            "model": "block/fake_p_granite"
-        },
-        "east=low,north=low,south=low,up=true,west=low": {
-            "model": "block/fake_p_andesite"
-        },
-        "east=tall,north=low,south=low,up=true,west=tall": {
-            "model": "block/fake_tuff"
-        },
-        "east=tall,north=low,south=low,up=false,west=tall": {
-            "model": "block/fake_p_tuff"
-        },
-        "east=tall,north=tall,south=low,up=false,west=tall": {
-            "model": "block/fake_bricks"
-        },
+        "east=low,north=low,south=low,up=false,west=low": [
+          { "model": "block/fake_stone" },
+          { "model": "block/fake_stone_2" },
+          { "model": "block/fake_stone_3" },
+          { "model": "block/fake_stone_4" },
+          { "model": "block/fake_stone_5" },
+          { "model": "block/fake_stone_6" },
+          { "model": "block/fake_stone_7" }
+        ],
+        "east=tall,north=tall,south=tall,up=false,west=tall": [
+          { "model": "block/fake_granite" },
+          { "model": "block/fake_granite_2" },
+          { "model": "block/fake_granite_3" },
+          { "model": "block/fake_granite_4" },
+          { "model": "block/fake_granite_5" }
+        ],
+        "east=tall,north=tall,south=tall,up=true,west=tall": [
+          { "model": "block/fake_p_granite" },
+          { "model": "block/fake_p_granite_2" },
+          { "model": "block/fake_p_granite_3" },
+          { "model": "block/fake_p_granite_4" },
+          { "model": "block/fake_p_granite_5" },
+          { "model": "block/fake_p_granite_6" },
+          { "model": "block/fake_p_granite_7" },
+          { "model": "block/fake_p_granite_8" }
+        ],
+        "east=low,north=low,south=low,up=true,west=low": [
+          { "model": "block/fake_p_andesite" },
+          { "model": "block/fake_p_andesite_2" },
+          { "model": "block/fake_p_andesite_3" },
+          { "model": "block/fake_p_andesite_4" },
+          { "model": "block/fake_p_andesite_5" },
+          { "model": "block/fake_p_andesite_6" },
+          { "model": "block/fake_p_andesite_7" }
+        ],
+        "east=tall,north=low,south=low,up=true,west=tall": [
+          { "model": "block/fake_tuff" },
+          { "model": "block/fake_tuff_2" },
+          { "model": "block/fake_tuff_3" },
+          { "model": "block/fake_tuff_4" },
+          { "model": "block/fake_tuff_5" },
+          { "model": "block/fake_tuff_6" },
+          { "model": "block/fake_tuff_7" },
+          { "model": "block/fake_tuff_8" }
+        ],
+        "east=tall,north=low,south=low,up=false,west=tall": [
+          { "model": "block/fake_p_tuff" },
+          { "model": "block/fake_p_tuff_2" },
+          { "model": "block/fake_p_tuff_3" },
+          { "model": "block/fake_p_tuff_4" },
+          { "model": "block/fake_p_tuff_5" },
+          { "model": "block/fake_p_tuff_6" },
+          { "model": "block/fake_p_tuff_7" },
+          { "model": "block/fake_p_tuff_8" }
+        ],
+        "east=tall,north=tall,south=low,up=false,west=tall": [
+          { "model": "block/fake_bricks" },
+          { "model": "block/fake_bricks_2" },
+          { "model": "block/fake_bricks_3" },
+          { "model": "block/fake_bricks_4" }
+        ],
         "east=none,north=none,south=none,up=true,west=low": {
             "model": "block/iron_bars_diagonal"
         },
         "east=none,north=none,south=low,up=true,west=none": {
             "model": "block/iron_bars_diagonal", "y": 90
         },
-        "east=low,north=tall,south=tall,up=false,west=low": {
-            "model": "block/fake_cracked_bricks"
-        },
-        "east=low,north=low,south=tall,up=false,west=low": {
-            "model": "block/fake_mud_bricks"
-        },
-        "east=low,north=low,south=tall,up=true,west=low": {
-            "model": "block/fake_dark_mixed_bricks"
-        },
-        "east=low,north=low,south=tall,up=true,west=tall": {
-            "model": "block/fake_deepslate_bricks"
-        },
-        "east=tall,north=low,south=tall,up=false,west=low": {
-            "model": "block/fake_dark_cobblestone"
-        },
-        "east=low,north=low,south=tall,up=false,west=tall": {
-            "model": "block/fake_nether_bricks"
-        }
+        "east=low,north=tall,south=tall,up=false,west=low": [
+          { "model": "block/fake_cracked_bricks" },
+          { "model": "block/fake_cracked_bricks_2" },
+          { "model": "block/fake_cracked_bricks_3" },
+          { "model": "block/fake_cracked_bricks_4" }
+        ],
+        "east=low,north=low,south=tall,up=false,west=low": [
+          { "model": "block/fake_mud_bricks" },
+          { "model": "block/fake_mud_bricks_2" },
+          { "model": "block/fake_mud_bricks_3" }
+        ],
+        "east=low,north=low,south=tall,up=true,west=low": [
+          { "model": "block/fake_dark_mixed_bricks" },
+          { "model": "block/fake_dark_mixed_bricks_2" },
+          { "model": "block/fake_dark_mixed_bricks_3" }
+        ],
+        "east=low,north=low,south=tall,up=true,west=tall": [
+          { "model": "block/fake_deepslate_bricks" },
+          { "model": "block/fake_deepslate_bricks_2" },
+          { "model": "block/fake_deepslate_bricks_3" },
+          { "model": "block/fake_deepslate_bricks_4" }
+        ],
+        "east=tall,north=low,south=tall,up=false,west=low": [
+          { "model": "block/fake_dark_cobblestone" },
+          { "model": "block/fake_dark_cobblestone_2" },
+          { "model": "block/fake_dark_cobblestone_3" },
+          { "model": "block/fake_dark_cobblestone_4" },
+          { "model": "block/fake_dark_cobblestone_5" }
+        ],
+        "east=low,north=low,south=tall,up=false,west=tall": [
+          { "model": "block/fake_nether_bricks" },
+          { "model": "block/fake_nether_bricks_2" },
+          { "model": "block/fake_nether_bricks_3" },
+          { "model": "block/fake_nether_bricks_4" }
+        ]
 
     }
 }

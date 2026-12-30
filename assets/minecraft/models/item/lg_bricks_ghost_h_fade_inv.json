@@ -1,0 +1,6 @@
+{
+  "parent": "block/lg_bricks_ghost_h_fade",
+  "textures": {
+    "ghost": "block/waxed_weathered_cut_copper_inv"
+  }
+}

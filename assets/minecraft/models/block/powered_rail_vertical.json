@@ -2,7 +2,7 @@
 	"credit": "Made with Blockbench",
 	"parent": "block/tinted_cross",
 	"textures": {
-		"cross": "block/powered_rail_model"
+		"cross": "block/powered_rail"
 	},
 	"elements": [
 		{

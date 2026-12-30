@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/tan_cobblestone"
+      },
+      {
+        "model": "minecraft:block/tan_cobblestone_2"
+      },
+      {
+        "model": "minecraft:block/tan_cobblestone_3"
+      },
+      {
+        "model": "minecraft:block/tan_cobblestone_4"
+      },
+      {
+        "model": "minecraft:block/tan_cobblestone_5"
+      }
+    ]
+  }
+}

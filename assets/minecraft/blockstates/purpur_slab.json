@@ -37,8 +37,6 @@
                 "model": "block/purpur_slab_top_5"
             }
         ],
-        "type=double": {
-            "model": "block/double_slab_purpur"
-        }
+        "type=double": {"model": "block/replace"}
     }
 }

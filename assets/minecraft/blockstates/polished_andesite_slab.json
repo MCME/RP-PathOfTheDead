@@ -1,8 +1,14 @@
 {
     "variants": {
-        "type=double": {
-			"model": "minecraft:block/polished_andesite"
-			},
+        "type=double": [
+          { "model": "minecraft:block/polished_andesite" },
+          { "model": "minecraft:block/polished_andesite_2" },
+          { "model": "minecraft:block/polished_andesite_3" },
+          { "model": "minecraft:block/polished_andesite_4" },
+          { "model": "minecraft:block/polished_andesite_5" },
+          { "model": "minecraft:block/polished_andesite_6" },
+          { "model": "minecraft:block/polished_andesite_7" }
+        ],
         "type=top": [
 			{ "model": "block/polished_andesite_slab", "x": 180 },
 			{ "model": "block/polished_andesite_slab_2", "x": 180 },

@@ -24,10 +24,12 @@
       "model": "minecraft:block/birch_door_bottom_right_open",
       "y": 180
     },
-    "facing=north,half=lower,hinge=right,open=false,powered=true": {
-      "model": "block/light_bricks_vertical_quarter",
-      "y": 180
-    },
+    "facing=north,half=lower,hinge=right,open=false,powered=true": [
+      { "model": "block/light_bricks_vertical_quarter", "y": 180 },
+      { "model": "block/light_bricks_vertical_quarter_2", "y": 180 },
+      { "model": "block/light_bricks_vertical_quarter_3", "y": 180 },
+      { "model": "block/light_bricks_vertical_quarter_4", "y": 180 }
+    ],
     "facing=north,half=lower,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/birch_door_bottom_right",
       "y": 270
@@ -84,9 +86,12 @@
     "facing=south,half=lower,hinge=right,open=true,powered=false": {
       "model": "minecraft:block/birch_door_bottom_right_open"
     },
-    "facing=south,half=lower,hinge=right,open=false,powered=true": {
-      "model": "block/light_bricks_vertical_quarter"
-    },
+    "facing=south,half=lower,hinge=right,open=false,powered=true": [
+      { "model": "block/light_bricks_vertical_quarter" },
+      { "model": "block/light_bricks_vertical_quarter_2" },
+      { "model": "block/light_bricks_vertical_quarter_3" },
+      { "model": "block/light_bricks_vertical_quarter_4" }
+    ],
     "facing=south,half=lower,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/birch_door_bottom_right",
       "y": 90
@@ -144,10 +149,12 @@
       "model": "minecraft:block/birch_door_bottom_right_open",
       "y": 270
     },
-    "facing=east,half=lower,hinge=right,open=false,powered=true": {
-      "model": "block/light_bricks_vertical_quarter",
-      "y": 270
-    },
+    "facing=east,half=lower,hinge=right,open=false,powered=true": [
+      { "model": "block/light_bricks_vertical_quarter", "y": 270 },
+      { "model": "block/light_bricks_vertical_quarter_2", "y": 270 },
+      { "model": "block/light_bricks_vertical_quarter_3", "y": 270 },
+      { "model": "block/light_bricks_vertical_quarter_4", "y": 270 }
+    ],
     "facing=east,half=lower,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/birch_door_bottom_right"
     },
@@ -204,10 +211,12 @@
       "model": "minecraft:block/birch_door_bottom_right_open",
       "y": 90
     },
-    "facing=west,half=lower,hinge=right,open=false,powered=true": {
-      "model": "block/light_bricks_vertical_quarter",
-      "y": 90
-    },
+    "facing=west,half=lower,hinge=right,open=false,powered=true": [
+      { "model": "block/light_bricks_vertical_quarter", "y": 90 },
+      { "model": "block/light_bricks_vertical_quarter_2", "y": 90 },
+      { "model": "block/light_bricks_vertical_quarter_3", "y": 90 },
+      { "model": "block/light_bricks_vertical_quarter_4", "y": 90 }
+    ],
     "facing=west,half=lower,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/birch_door_bottom_right",
       "y": 180

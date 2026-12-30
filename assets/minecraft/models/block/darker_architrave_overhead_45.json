@@ -1,0 +1,8 @@
+{
+  "parent": "block/dark_architrave_overhead_45",
+  "textures": {
+    "3": "block/mud_bricks_darker",
+    "4": "block/stripped_cherry_log",
+    "particle": "block/stripped_cherry_log"
+  }
+}

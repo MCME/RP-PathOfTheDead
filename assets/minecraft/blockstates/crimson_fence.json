@@ -7,6 +7,11 @@
   "north=true,east=false,south=false,west=true": { "model": "block/small_ghost_brick_vertical_quarter"},
   "north=true,east=true,south=false,west=false": { "model": "block/small_ghost_brick_vertical_quarter", "y":90, "uvlock": true},
   "north=false,east=true,south=true,west=false": { "model": "block/small_ghost_brick_vertical_quarter", "y":180, "uvlock": true},
-  "north=false,east=false,south=true,west=true": { "model": "block/small_ghost_brick_vertical_quarter", "y":270, "uvlock": true}
+  "north=false,east=false,south=true,west=true": { "model": "block/small_ghost_brick_vertical_quarter", "y":270, "uvlock": true},
+    "north=true,east=false,south=false,west=false": [{ "model": "block/bronze_door_shifted_vertical_quarter" }, { "model": "block/bronze_door_shifted_vertical_quarter_2" }, { "model": "block/bronze_door_shifted_vertical_quarter_3" }],
+    "north=false,east=true,south=false,west=false": [{ "model": "block/bronze_door_shifted_vertical_quarter", "y": 90 }, { "model": "block/bronze_door_shifted_vertical_quarter_2", "y": 90 }, { "model": "block/bronze_door_shifted_vertical_quarter_3", "y": 90 }],
+    "north=false,east=false,south=true,west=false": [{ "model": "block/bronze_door_shifted_vertical_quarter", "y": 180 }, { "model": "block/bronze_door_shifted_vertical_quarter_2", "y": 180 }, { "model": "block/bronze_door_shifted_vertical_quarter_3", "y": 180 }],
+    "north=false,east=false,south=false,west=true": [{ "model": "block/bronze_door_shifted_vertical_quarter", "y": 270 }, { "model": "block/bronze_door_shifted_vertical_quarter_2", "y": 270 }, { "model": "block/bronze_door_shifted_vertical_quarter_3", "y": 270 }],
+    "north=false,east=false,south=false,west=false,waterlogged=false": [{ "model": "block/bronze_door_shifted_corners" }, { "model": "block/bronze_door_shifted_corners_2" }, { "model": "block/bronze_door_shifted_corners_3" }]
   }
 }

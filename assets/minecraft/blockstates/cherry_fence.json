@@ -90,6 +90,11 @@
                 "model": "block/pillar_fancy_ruined_leaning",
                 "y": 270
             }
+        ],
+        "north=false,east=false,south=false,west=false,waterlogged=false": [
+          { "model": "block/bronze_door_corners", "y": 90 },
+          { "model": "block/bronze_door_corners_2", "y": 90 },
+          { "model": "block/bronze_door_corners_3", "y": 90 }
         ]
     }
 }

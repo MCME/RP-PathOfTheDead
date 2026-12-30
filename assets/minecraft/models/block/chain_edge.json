@@ -2,8 +2,8 @@
 	"format_version": "1.9.0",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"1": "block/powered_rail_model",
-		"particle": "block/powered_rail_model"
+		"1": "block/powered_rail",
+		"particle": "block/powered_rail"
 	},
 	"elements": [
 		{
@@ -27,7 +27,7 @@
 			"to": [1.5, 0.02, 16],
 			"rotation": {"angle": 0, "axis": "y", "origin": [0.03014, 0.03651, 8]},
 			"faces": {
-				"up": {"uv": [3, 0, 6, 16], "rotation": 180, "texture": "#1"}
+				"up": {"uv": [0, 0, 3, 16], "rotation": 180, "texture": "#1"}
 			}
 		},
 		{
@@ -35,7 +35,7 @@
 			"to": [1.5, -0.02, 16],
 			"rotation": {"angle": 0, "axis": "y", "origin": [0.03014, 0.03651, 8]},
 			"faces": {
-				"down": {"uv": [3, 0, 6, 16], "texture": "#1"}
+				"down": {"uv": [0, 0, 3, 16], "texture": "#1"}
 			}
 		}
 	],

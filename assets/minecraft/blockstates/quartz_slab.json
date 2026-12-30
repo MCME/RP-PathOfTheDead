@@ -1,0 +1,37 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "minecraft:block/mixed_charcoal_bricks_slab"
+      },
+      {
+        "model": "minecraft:block/mixed_charcoal_bricks_slab_2"
+      },
+      {
+        "model": "minecraft:block/mixed_charcoal_bricks_slab_3"
+      }
+    ],
+    "type=double": [
+      {
+        "model": "minecraft:block/red_mushroom_block_nsud"
+      },
+      {
+        "model": "minecraft:block/red_mushroom_block_nsud_2"
+      },
+      {
+        "model": "minecraft:block/red_mushroom_block_nsud_3"
+      }
+    ],
+    "type=top": [
+      {
+        "model": "minecraft:block/mixed_charcoal_bricks_slab_top"
+      },
+      {
+        "model": "minecraft:block/mixed_charcoal_bricks_slab_top_2"
+      },
+      {
+        "model": "minecraft:block/mixed_charcoal_bricks_slab_top_3"
+      }
+    ]
+  }
+}

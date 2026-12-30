@@ -480,21 +480,7 @@
                 "threshold": 95,
                 "model": {
                     "type": "model",
-                    "model": "block/double_slab_cobblestone"
-                }
-            },
-            {
-                "threshold": 96,
-                "model": {
-                    "type": "model",
-                    "model": "block/double_slab_purpur"
-                }
-            },
-            {
-                "threshold": 97,
-                "model": {
-                    "type": "model",
-                    "model": "block/infested_cobblestone"
+                    "model": "block/gray_cobblestone"
                 }
             },
             {
@@ -876,27 +862,6 @@
                 }
             },
             {
-                "threshold": 203,
-                "model": {
-                    "type": "model",
-                    "model": "block/powered_repeater_delay2_w"
-                }
-            },
-            {
-                "threshold": 204,
-                "model": {
-                    "type": "model",
-                    "model": "block/powered_repeater_delay2_n"
-                }
-            },
-            {
-                "threshold": 205,
-                "model": {
-                    "type": "model",
-                    "model": "block/powered_repeater_delay2_e"
-                }
-            },
-            {
                 "threshold": 206,
                 "model": {
                     "type": "model",
@@ -932,13 +897,6 @@
                 }
             },
             {
-                "threshold": 212,
-                "model": {
-                    "type": "model",
-                    "model": "block/powered_repeater_delay4_n"
-                }
-            },
-            {
                 "threshold": 213,
                 "model": {
                     "type": "model",
@@ -950,13 +908,6 @@
                 "model": {
                     "type": "model",
                     "model": "block/comparator_compare_s"
-                }
-            },
-            {
-                "threshold": 215,
-                "model": {
-                    "type": "model",
-                    "model": "block/comparator_compare_w"
                 }
             },
             {
@@ -1265,13 +1216,6 @@
                 "model": {
                     "type": "model",
                     "model": "block/spruce_fence_gate_open"
-                }
-            },
-            {
-                "threshold": 326,
-                "model": {
-                    "type": "model",
-                    "model": "block/acacia_fence_gate_open"
                 }
             },
             {
@@ -3228,13 +3172,6 @@
                 }
             },
             {
-                "threshold": 840,
-                "model": {
-                    "type": "model",
-                    "model": "block/cobblestone_quarter_block"
-                }
-            },
-            {
                 "threshold": 841,
                 "model": {
                     "type": "model",
@@ -3578,76 +3515,6 @@
                 }
             },
             {
-                "threshold": 1212,
-                "model": {
-                    "type": "model",
-                    "model": "block/vertical_slab_double_slab_cobblestone_mossy"
-                }
-            },
-            {
-                "threshold": 1213,
-                "model": {
-                    "type": "model",
-                    "model": "block/vertical_slab_monster_egg_cobblestone"
-                }
-            },
-            {
-                "threshold": 1214,
-                "model": {
-                    "type": "model",
-                    "model": "block/trapdoor_cobblestone_open"
-                }
-            },
-            {
-                "threshold": 1215,
-                "model": {
-                    "type": "model",
-                    "model": "block/trapdoor_cobblestone_bottom"
-                }
-            },
-            {
-                "threshold": 1216,
-                "model": {
-                    "type": "model",
-                    "model": "block/trapdoor_dark_cobblestone_open"
-                }
-            },
-            {
-                "threshold": 1217,
-                "model": {
-                    "type": "model",
-                    "model": "block/trapdoor_dark_cobblestone_bottom"
-                }
-            },
-            {
-                "threshold": 1218,
-                "model": {
-                    "type": "model",
-                    "model": "block/trapdoor_mixed_cobblestone_open"
-                }
-            },
-            {
-                "threshold": 1219,
-                "model": {
-                    "type": "model",
-                    "model": "block/trapdoor_mixed_cobblestone_bottom"
-                }
-            },
-            {
-                "threshold": 1220,
-                "model": {
-                    "type": "model",
-                    "model": "block/trapdoor_red_cobblestone_open"
-                }
-            },
-            {
-                "threshold": 1221,
-                "model": {
-                    "type": "model",
-                    "model": "block/trapdoor_red_cobblestone_bottom"
-                }
-            },
-            {
                 "threshold": 1222,
                 "model": {
                     "type": "model",
@@ -3764,13 +3631,6 @@
                 "model": {
                     "type": "model",
                     "model": "block/red_stained_glass_slab"
-                }
-            },
-            {
-                "threshold": 1249,
-                "model": {
-                    "type": "model",
-                    "model": "block/vertical_slab_double_slab_cobblestone"
                 }
             },
             {
@@ -5836,6 +5696,328 @@
                 "model": {
                     "type": "model",
                     "model": "minecraft:item/held_glow/block/trapdoor_ghost_pillar_open"
+                }
+            },
+            {
+                "threshold": 2647,
+                "model": {
+                    "type": "model",
+                    "model": "block/bronze_door"
+                }
+            },
+            {
+                "threshold": 2648,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_bronze_door"
+                }
+            },
+            {
+                "threshold": 2649,
+                "model": {
+                    "type": "model",
+                    "model": "block/bronze_door_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 2650,
+                "model": {
+                    "type": "model",
+                    "model": "block/bronze_door_shifted"
+                }
+            },
+            {
+                "threshold": 2651,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_bronze_door_shifted"
+                }
+            },
+            {
+                "threshold": 2652,
+                "model": {
+                    "type": "model",
+                    "model": "block/bronze_door_shifted_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 2653,
+                "model": {
+                    "type": "model",
+                    "model": "block/bronze_door_shifted_corners"
+                }
+            },
+            {
+                "threshold": 2654,
+                "model": {
+                    "type": "model",
+                    "model": "block/bronze_door_corners"
+                }
+            },
+            {
+                "threshold": 2655,
+                "model": {
+                    "type": "model",
+                    "model": "block/end_stone_bricks_framing_quarter"
+                }
+            },
+            {
+                "threshold": 2656,
+                "model": {
+                    "type": "model",
+                    "model": "block/sulfur_bricks_framing_quarter"
+                }
+            },
+            {
+                "threshold": 2657,
+                "model": {
+                    "type": "model",
+                    "model": "block/resin_bricks_framing_quarter"
+                }
+            },
+            {
+                "threshold": 2658,
+                "model": {
+                    "type": "model",
+                    "model": "block/red_nether_bricks_framing_quarter"
+                }
+            },
+            {
+                "threshold": 2659,
+                "model": {
+                    "type": "model",
+                    "model": "block/mud_bricks_framing_quarter"
+                }
+            },
+            {
+                "threshold": 2660,
+                "model": {
+                    "type": "model",
+                    "model": "block/tuff_bricks_framing_quarter"
+                }
+            },
+            {
+                "threshold": 2661,
+                "model": {
+                    "type": "model",
+                    "model": "block/blackstone_framing_quarter"
+                }
+            },
+            {
+                "threshold": 2662,
+                "model": {
+                    "type": "model",
+                    "model": "block/darker_architrave_overhead_45"
+                }
+            },
+            {
+                "threshold": 2663,
+                "model": {
+                    "type": "model",
+                    "model": "block/darkest_architrave_overhead_45"
+                }
+            },
+            {
+                "threshold": 2664,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_architrave_overhead_45"
+                }
+            },
+            {
+                "threshold": 2665,
+                "model": {
+                    "type": "model",
+                    "model": "minecraft:item/held_glow/block/ghost_architrave_overhead_45"
+                }
+            },
+            {
+                "threshold": 2666,
+                "model": {
+                    "type": "model",
+                    "model": "minecraft:item/held_glow/item/ghost_architrave_fade_overhead_45_inv"
+                }
+            },
+            {
+                "threshold": 2667,
+                "model": {
+                    "type": "model",
+                    "model": "block/spear_ground"
+                }
+            },
+            {
+                "threshold": 2668,
+                "model": {
+                    "type": "model",
+                    "model": "minecraft:item/held_glow/block/ghost_spear_ground"
+                }
+            },
+            {
+                "threshold": 2669,
+                "model": {
+                    "type": "model",
+                    "model": "minecraft:item/held_glow/block/ghost_chain_horizontal"
+                }
+            },
+            {
+                "threshold": 2670,
+                "model": {
+                    "type": "model",
+                    "model": "minecraft:item/held_glow/block/ghost_chain_diagonal"
+                }
+            },
+            {
+                "threshold": 2671,
+                "model": {
+                    "type": "model",
+                    "model": "minecraft:item/held_glow/block/ghost_chain_edge"
+                }
+            },
+            {
+                "threshold": 2672,
+                "model": {
+                    "type": "model",
+                    "model": "minecraft:item/held_glow/block/ghost_chain_corner"
+                }
+            },
+            {
+                "threshold": 2673,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_charcoal_cobblestone"
+                }
+            },
+            {
+                "threshold": 2674,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_dark_gray_cobblestone"
+                }
+            },
+            {
+                "threshold": 2675,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_gray_cobblestone"
+                }
+            },
+            {
+                "threshold": 2676,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_light_gray_cobblestone"
+                }
+            },
+            {
+                "threshold": 2677,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_pale_cobblestone"
+                }
+            },
+            {
+                "threshold": 2678,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_tan_cobblestone"
+                }
+            },
+            {
+                "threshold": 2679,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_orange_cobblestone"
+                }
+            },
+            {
+                "threshold": 2680,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_charcoal_cobblestone_bottom"
+                }
+            },
+            {
+                "threshold": 2681,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_dark_gray_cobblestone_bottom"
+                }
+            },
+            {
+                "threshold": 2682,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_gray_cobblestone_bottom"
+                }
+            },
+            {
+                "threshold": 2683,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_light_gray_cobblestone_bottom"
+                }
+            },
+            {
+                "threshold": 2684,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_pale_cobblestone_bottom"
+                }
+            },
+            {
+                "threshold": 2685,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_tan_cobblestone_bottom"
+                }
+            },
+            {
+                "threshold": 2686,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_orange_cobblestone_bottom"
+                }
+            },
+            {
+                "threshold": 2687,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_cobblestone_side_stairs"
+                }
+            },
+            {
+                "threshold": 2688,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_cobblestone_quarter"
+                }
+            },
+            {
+                "threshold": 2689,
+                "model": {
+                    "type": "model",
+                    "model": "minecraft:item/held_glow/item/lg_framing_ghost_fade_inv"
+                }
+            },
+            {
+                "threshold": 2690,
+                "model": {
+                    "type": "model",
+                    "model": "minecraft:item/held_glow/item/lg_framing_ghost_h_fade_inv"
+                }
+            },
+            {
+                "threshold": 2691,
+                "model": {
+                    "type": "model",
+                    "model": "minecraft:item/held_glow/item/lg_bricks_ghost_fade_inv"
+                }
+            },
+            {
+                "threshold": 2692,
+                "model": {
+                    "type": "model",
+                    "model": "minecraft:item/held_glow/item/lg_bricks_ghost_h_fade_inv"
                 }
             }
         ]

@@ -1,0 +1,7 @@
+{
+	"parent": "block/powered_rail",
+	"textures": {
+		"rail": "block/ghost_chain",
+		"particle": "block/ghost_chain"
+	}
+}

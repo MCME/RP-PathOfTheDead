@@ -1,0 +1,89 @@
+{
+	"parent": "minecraft:block/ghost_spear_ground",
+	"elements": [
+		{
+			"name": "shaft",
+			"from": [7.54108, 1.06513, 1.85892],
+			"to": [8.74108, 2.06513, 13.85892],
+			"rotation": {"x": 4.0, "y": -45.0, "z": 0.0, "origin": [8.14108, 1.56513, 7.85892]},
+			"faces": {
+				"east": {"uv": [12, 2, 0, 1], "texture": "#0"},
+				"west": {"uv": [0, 4, 12, 3], "texture": "#0"},
+				"up": {"uv": [0, 1, 12, 0], "rotation": 90, "texture": "#0"},
+				"down": {"uv": [12, 3, 0, 2], "rotation": 90, "texture": "#0"}
+			},
+			"light_emission": 15
+		},
+		{
+			"name": "shaft",
+			"from": [0.13454, 0.33269, 10.76546],
+			"to": [1.33454, 1.33269, 19.76546],
+			"rotation": {"x": 4.0, "y": -45.0, "z": 0.0, "origin": [0.73454, 0.83269, 15.26546]},
+			"faces": {
+				"south": {"uv": [0, 6, 1, 5], "texture": "#0"},
+				"east": {"uv": [9, 7, 0, 6], "texture": "#0"},
+				"west": {"uv": [0, 9, 9, 8], "texture": "#0"},
+				"up": {"uv": [0, 6, 9, 5], "rotation": 90, "texture": "#0"},
+				"down": {"uv": [9, 8, 0, 7], "rotation": 90, "texture": "#0"}
+			},
+			"light_emission": 15
+		},
+		{
+			"name": "lugs",
+			"from": [11.55554, 1.46157, 2.94446],
+			"to": [13.75554, 2.56157, 3.74446],
+			"rotation": {"x": 4.0, "y": -45.0, "z": 0.0, "origin": [12.65554, 2.01157, 3.34446]},
+			"faces": {
+				"north": {"uv": [10, 7, 8, 6], "texture": "#1"},
+				"south": {"uv": [8, 7, 10, 6], "texture": "#1"},
+				"east": {"uv": [9, 9, 8, 8], "texture": "#1"},
+				"west": {"uv": [8, 12, 9, 11], "texture": "#1"},
+				"up": {"uv": [8, 8, 9, 6], "rotation": 90, "texture": "#1"},
+				"down": {"uv": [9, 11, 8, 9], "rotation": 90, "texture": "#1"}
+			},
+			"light_emission": 15
+		},
+		{
+			"name": "socket",
+			"from": [12.64038, 1.52435, 2.20962],
+			"to": [13.94038, 2.62435, 3.20962],
+			"rotation": {"x": 4.0, "y": -45.0, "z": 0.0, "origin": [13.29038, 2.07435, 2.70962]},
+			"faces": {
+				"north": {"uv": [13, 10, 12, 9], "texture": "#1"},
+				"east": {"uv": [13, 11, 12, 10], "texture": "#1"},
+				"west": {"uv": [12, 13, 13, 12], "texture": "#1"},
+				"up": {"uv": [12, 10, 13, 9], "rotation": 90, "texture": "#1"},
+				"down": {"uv": [13, 12, 12, 11], "rotation": 90, "texture": "#1"}
+			},
+			"light_emission": 15
+		},
+		{
+			"name": "blade",
+			"from": [14.50654, 1.93362, -1.90654],
+			"to": [16.30654, 2.63362, 3.09346],
+			"rotation": {"x": 4.0, "y": -45.0, "z": 0.0, "origin": [15.40654, 2.28362, 0.59346]},
+			"faces": {
+				"north": {"uv": [2, 8, 0, 7], "texture": "#1"},
+				"south": {"uv": [0, 8, 2, 7], "texture": "#1"},
+				"east": {"uv": [5, 10, 0, 9], "texture": "#1"},
+				"west": {"uv": [0, 13, 5, 12], "texture": "#1"},
+				"up": {"uv": [0, 9, 5, 7], "rotation": 90, "texture": "#1"},
+				"down": {"uv": [5, 12, 0, 10], "rotation": 90, "texture": "#1"}
+			},
+			"light_emission": 15
+		},
+		{
+			"name": "point",
+			"from": [16.5336, 2.13801, -1.8064],
+			"to": [17.8064, 2.77801, -0.5336],
+			"rotation": {"x": 2.82728, "y": -0.06978, "z": 2.82728, "origin": [17.17, 2.45801, -1.17]},
+			"faces": {
+				"north": {"uv": [14, 7, 13, 6], "texture": "#1"},
+				"east": {"uv": [14, 8, 13, 7], "texture": "#1"},
+				"up": {"uv": [13, 7, 14, 6], "rotation": 90, "texture": "#1"},
+				"down": {"uv": [14, 9, 13, 8], "rotation": 90, "texture": "#1"}
+			},
+			"light_emission": 15
+		}
+	]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "block/vertical_quarter_corners",
+  "textures": {
+    "slab": "block/bronze_block_2"
+  }
+}

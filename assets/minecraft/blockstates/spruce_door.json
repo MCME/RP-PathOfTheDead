@@ -1,9 +1,11 @@
 {
   "variants": {
-    "facing=north,half=lower,hinge=left,open=true,powered=true": {
-      "model": "block/light_bricks_quarter_top",
-      "y": 0
-    },
+    "facing=north,half=lower,hinge=left,open=true,powered=true": [
+      { "model": "block/light_bricks_quarter_top", "y": 0 },
+      { "model": "block/light_bricks_quarter_top_2", "y": 0 },
+      { "model": "block/light_bricks_quarter_top_3", "y": 0 },
+      { "model": "block/light_bricks_quarter_top_4", "y": 0 }
+    ],
     "facing=north,half=lower,hinge=left,open=true,powered=false": {
       "model": "minecraft:block/spruce_door_bottom_left_open"
     },
@@ -14,17 +16,22 @@
       "model": "minecraft:block/spruce_door_bottom_left",
       "y": 270
     },
-    "facing=north,half=lower,hinge=right,open=true,powered=true": {
-      "model": "block/light_bricks_quarter_bottom",
-      "y": 180
-    },
+    "facing=north,half=lower,hinge=right,open=true,powered=true": [
+      { "model": "block/light_bricks_quarter_bottom", "y": 180 },
+      { "model": "block/light_bricks_quarter_bottom_2", "y": 180 },
+      { "model": "block/light_bricks_quarter_bottom_3", "y": 180 },
+      { "model": "block/light_bricks_quarter_bottom_4", "y": 180 }
+    ],
     "facing=north,half=lower,hinge=right,open=true,powered=false": {
       "model": "minecraft:block/spruce_door_bottom_right_open",
       "y": 180
     },
-    "facing=north,half=lower,hinge=right,open=false,powered=true": {
-      "model": "block/light_brick_vertical_thin_slab"
-    },
+    "facing=north,half=lower,hinge=right,open=false,powered=true": [
+      { "model": "block/light_brick_vertical_thin_slab" },
+      { "model": "block/light_brick_vertical_thin_slab_2" },
+      { "model": "block/light_brick_vertical_thin_slab_3" },
+      { "model": "block/light_brick_vertical_thin_slab_4" }
+    ],
     "facing=north,half=lower,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/spruce_door_bottom_right",
       "y": 270
@@ -59,10 +66,12 @@
       "model": "minecraft:block/spruce_door_top_right",
       "y": 270
     },
-    "facing=south,half=lower,hinge=left,open=true,powered=true": {
-      "model": "block/light_bricks_quarter_top",
-      "y": 180
-    },
+    "facing=south,half=lower,hinge=left,open=true,powered=true": [
+      { "model": "block/light_bricks_quarter_top", "y": 180 },
+      { "model": "block/light_bricks_quarter_top_2", "y": 180 },
+      { "model": "block/light_bricks_quarter_top_3", "y": 180 },
+      { "model": "block/light_bricks_quarter_top_4", "y": 180 }
+    ],
     "facing=south,half=lower,hinge=left,open=true,powered=false": {
       "model": "minecraft:block/spruce_door_bottom_left_open",
       "y": 180
@@ -75,16 +84,21 @@
       "model": "minecraft:block/spruce_door_bottom_left",
       "y": 90
     },
-    "facing=south,half=lower,hinge=right,open=true,powered=true": {
-      "model": "block/light_bricks_quarter_bottom"
-    },
+    "facing=south,half=lower,hinge=right,open=true,powered=true": [
+      { "model": "block/light_bricks_quarter_bottom" },
+      { "model": "block/light_bricks_quarter_bottom_2" },
+      { "model": "block/light_bricks_quarter_bottom_3" },
+      { "model": "block/light_bricks_quarter_bottom_4" }
+    ],
     "facing=south,half=lower,hinge=right,open=true,powered=false": {
       "model": "minecraft:block/spruce_door_bottom_right_open"
     },
-    "facing=south,half=lower,hinge=right,open=false,powered=true": {
-      "model": "block/light_brick_vertical_thin_slab",
-      "y": 180
-    },
+    "facing=south,half=lower,hinge=right,open=false,powered=true": [
+      { "model": "block/light_brick_vertical_thin_slab", "y": 180 },
+      { "model": "block/light_brick_vertical_thin_slab_2", "y": 180 },
+      { "model": "block/light_brick_vertical_thin_slab_3", "y": 180 },
+      { "model": "block/light_brick_vertical_thin_slab_4", "y": 180 }
+    ],
     "facing=south,half=lower,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/spruce_door_bottom_right",
       "y": 90
@@ -119,10 +133,12 @@
       "model": "minecraft:block/spruce_door_top_right",
       "y": 90
     },
-    "facing=east,half=lower,hinge=left,open=true,powered=true": {
-      "model": "block/light_bricks_quarter_top",
-      "y": 90
-    },
+    "facing=east,half=lower,hinge=left,open=true,powered=true": [
+      { "model": "block/light_bricks_quarter_top", "y": 90 },
+      { "model": "block/light_bricks_quarter_top_2", "y": 90 },
+      { "model": "block/light_bricks_quarter_top_3", "y": 90 },
+      { "model": "block/light_bricks_quarter_top_4", "y": 90 }
+    ],
     "facing=east,half=lower,hinge=left,open=true,powered=false": {
       "model": "minecraft:block/spruce_door_bottom_left_open",
       "y": 90
@@ -134,18 +150,22 @@
     "facing=east,half=lower,hinge=left,open=false,powered=false": {
       "model": "minecraft:block/spruce_door_bottom_left"
     },
-    "facing=east,half=lower,hinge=right,open=true,powered=true": {
-      "model": "block/light_bricks_quarter_bottom",
-      "y": 270
-    },
+    "facing=east,half=lower,hinge=right,open=true,powered=true": [
+      { "model": "block/light_bricks_quarter_bottom", "y": 270 },
+      { "model": "block/light_bricks_quarter_bottom_2", "y": 270 },
+      { "model": "block/light_bricks_quarter_bottom_3", "y": 270 },
+      { "model": "block/light_bricks_quarter_bottom_4", "y": 270 }
+    ],
     "facing=east,half=lower,hinge=right,open=true,powered=false": {
       "model": "minecraft:block/spruce_door_bottom_right_open",
       "y": 270
     },
-    "facing=east,half=lower,hinge=right,open=false,powered=true": {
-      "model": "block/light_brick_vertical_thin_slab",
-      "y": 90
-    },
+    "facing=east,half=lower,hinge=right,open=false,powered=true": [
+      { "model": "block/light_brick_vertical_thin_slab", "y": 90 },
+      { "model": "block/light_brick_vertical_thin_slab_2", "y": 90 },
+      { "model": "block/light_brick_vertical_thin_slab_3", "y": 90 },
+      { "model": "block/light_brick_vertical_thin_slab_4", "y": 90 }
+    ],
     "facing=east,half=lower,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/spruce_door_bottom_right"
     },
@@ -177,10 +197,12 @@
     "facing=east,half=upper,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/spruce_door_top_right"
     },
-    "facing=west,half=lower,hinge=left,open=true,powered=true": {
-      "model": "block/light_bricks_quarter_top",
-      "y": 270
-    },
+    "facing=west,half=lower,hinge=left,open=true,powered=true": [
+      { "model": "block/light_bricks_quarter_top", "y": 270 },
+      { "model": "block/light_bricks_quarter_top_2", "y": 270 },
+      { "model": "block/light_bricks_quarter_top_3", "y": 270 },
+      { "model": "block/light_bricks_quarter_top_4", "y": 270 }
+    ],
     "facing=west,half=lower,hinge=left,open=true,powered=false": {
       "model": "minecraft:block/spruce_door_bottom_left_open",
       "y": 270
@@ -193,18 +215,22 @@
       "model": "minecraft:block/spruce_door_bottom_left",
       "y": 180
     },
-    "facing=west,half=lower,hinge=right,open=true,powered=true": {
-      "model": "block/light_bricks_quarter_bottom",
-      "y": 90
-    },
+    "facing=west,half=lower,hinge=right,open=true,powered=true": [
+      { "model": "block/light_bricks_quarter_bottom", "y": 90 },
+      { "model": "block/light_bricks_quarter_bottom_2", "y": 90 },
+      { "model": "block/light_bricks_quarter_bottom_3", "y": 90 },
+      { "model": "block/light_bricks_quarter_bottom_4", "y": 90 }
+    ],
     "facing=west,half=lower,hinge=right,open=true,powered=false": {
       "model": "minecraft:block/spruce_door_bottom_right_open",
       "y": 90
     },
-    "facing=west,half=lower,hinge=right,open=false,powered=true": {
-      "model": "block/light_brick_vertical_thin_slab",
-      "y": 270
-    },
+    "facing=west,half=lower,hinge=right,open=false,powered=true": [
+      { "model": "block/light_brick_vertical_thin_slab", "y": 270 },
+      { "model": "block/light_brick_vertical_thin_slab_2", "y": 270 },
+      { "model": "block/light_brick_vertical_thin_slab_3", "y": 270 },
+      { "model": "block/light_brick_vertical_thin_slab_4", "y": 270 }
+    ],
     "facing=west,half=lower,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/spruce_door_bottom_right",
       "y": 180

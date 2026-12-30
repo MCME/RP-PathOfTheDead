@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/inner_stairs",
-  "textures": {
-    "bottom": "minecraft:block/double_slab_cobblestone",
-    "top": "minecraft:block/double_slab_cobblestone",
-    "side": "minecraft:block/double_slab_cobblestone"
-  }
-}

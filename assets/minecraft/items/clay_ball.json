@@ -5991,6 +5991,34 @@
                     "type": "model",
                     "model": "block/light_gray_cobblestone_quarter"
                 }
+            },
+            {
+                "threshold": 2689,
+                "model": {
+                    "type": "model",
+                    "model": "minecraft:item/held_glow/item/lg_framing_ghost_fade_inv"
+                }
+            },
+            {
+                "threshold": 2690,
+                "model": {
+                    "type": "model",
+                    "model": "minecraft:item/held_glow/item/lg_framing_ghost_h_fade_inv"
+                }
+            },
+            {
+                "threshold": 2691,
+                "model": {
+                    "type": "model",
+                    "model": "minecraft:item/held_glow/item/lg_bricks_ghost_fade_inv"
+                }
+            },
+            {
+                "threshold": 2692,
+                "model": {
+                    "type": "model",
+                    "model": "minecraft:item/held_glow/item/lg_bricks_ghost_h_fade_inv"
+                }
             }
         ]
     }

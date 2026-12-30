@@ -24,14 +24,16 @@ vec2 stoneScreenDv = dFdy(MCME_TEXCOORD);
 // "Transparent" ones (kind 6) are the same but for their light in the dark
 // (STONE_SCREEN_FADE_LIGHT, not STONE_SCREEN_LIGHT). Both glow by the light
 // other blocks cast on them (ghostLight). The "Transparent" ones fade away where it is
-// dark (stoneDarkOpacity).
+// dark (stoneDarkOpacity). They do with night vision too, and glow
+// by it as the others do only where there is light (stoneNightGlow).
 if ((fluid == STONE_SHIMMER && MCME_PASS_HAS(STONE_SHIMMER)) || (fluid == GHOST_SHIMMER && MCME_PASS_HAS(GHOST_SHIMMER))) {
     float shimmer = stoneScreenShimmer(fluidHere, MCME_SECONDS);
     float light = fluid == GHOST_SHIMMER ? STONE_SCREEN_FADE_LIGHT : STONE_SCREEN_LIGHT;
-    color.rgb = stoneScreenGlow(color.rgb, Sampler0, MCME_TEXCOORD, stoneScreenDu, stoneScreenDv, shimmer, light, ghostLight.x, fogLight.a);
+    float nightGlow = fluid == GHOST_SHIMMER ? stoneNightGlow(ghostLight.y, fogLight.a) : fogLight.a;
+    color.rgb = stoneScreenGlow(color.rgb, Sampler0, MCME_TEXCOORD, stoneScreenDu, stoneScreenDv, shimmer, light, ghostLight.x, fogLight.a, nightGlow);
     float blob = (1.0 - shimmer) / (1.0 - STONE_SCREEN_CLEAR);
     color.a = min(color.a * STONE_SCREEN_OPACITY, 1.0) * mix(1.0, min(STONE_SCREEN_CLEAR * STONE_SCREEN_BLOB_OPACITY, 1.0), blob);
-    if (fluid == GHOST_SHIMMER) color.a *= stoneDarkOpacity(ghostLight.y, fogLight.a);
+    if (fluid == GHOST_SHIMMER) color.a *= stoneDarkOpacity(ghostLight.y);
 }
 // the fog blocks are kept down to 1% opacity, as Sodium keeps every translucent face: vanilla
 // drops translucent terrain under 10% (its translucent_terrain pipeline's

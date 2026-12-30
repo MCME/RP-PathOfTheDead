@@ -1,5 +1,31 @@
 {
   "variants": {
+    "east=low,north=tall,south=low,up=false,west=low": {
+      "model": "block/lg_framing_ghost_fade"
+    },
+    "east=tall,north=low,south=low,up=false,west=low": {
+      "model": "block/lg_framing_ghost_fade",
+      "y": 90,
+      "uvlock": true
+    },
+    "east=low,north=low,south=tall,up=false,west=low": {
+      "model": "block/lg_framing_ghost_fade",
+      "y": 180,
+      "uvlock": true
+    },
+    "east=low,north=low,south=low,up=false,west=tall": {
+      "model": "block/lg_framing_ghost_fade",
+      "y": 270,
+      "uvlock": true
+    },
+    "east=low,north=tall,south=tall,up=false,west=low": {
+      "model": "block/lg_framing_ghost_h_fade"
+    },
+    "east=tall,north=low,south=low,up=false,west=tall": {
+      "model": "block/lg_framing_ghost_h_fade",
+      "x": 180,
+      "uvlock": true
+    },
     "east=tall,north=tall,south=tall,up=false,west=tall": {
       "model": "block/waxed_oxidized_cut_copper"
     },

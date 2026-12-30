@@ -1,0 +1,7 @@
+{
+  "parent": "block/half_pillar_ghost_parent",
+  "textures": {
+    "ghost": "block/waxed_weathered_cut_copper",
+    "pillar": "block/light_bricks_4"
+  }
+}

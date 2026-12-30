@@ -20,9 +20,13 @@
 #define STONE_SCREEN_PIXELS false    // whether its pixels grow with STONE_SCREEN_SCALE, as its blobs do (false: always a 16px texture's)
 #define STONE_SCREEN_GLOW_MOST 0.7   // how much its most opaque parts glow at full light: how far towards STONE_SCREEN_GLOW_BRIGHT, whatever the light, 0 to 1
 #define STONE_SCREEN_GLOW_LEAST 0.45 // ...and its clearest parts
-#define STONE_SCREEN_LIGHT 0.8       // how much of that glow the ghost blocks (kind 7) give, 0 to 1
-#define STONE_SCREEN_FADE_LIGHT 0.2  // ...and the "Transparent" ones (kind 6), which are otherwise the same
+#define STONE_SCREEN_LIGHT 0.8       // how much of that glow the ghost blocks (kind 7) give in the dark, 0 to 1 - where the light makes the dark ones brighter than this, both look the same
+#define STONE_SCREEN_FADE_LIGHT 0.0  // ...and the "Transparent" ones (kind 6), which are otherwise the same (0: none in the dark)
+#define STONE_SCREEN_LIT_LIGHT 1.0   // how much of that glow the light of other blocks gives them at level 15, both kinds - in step with the level: level 1 a 15th of it (0: none)
 #define STONE_SCREEN_GLOW_BRIGHT 1.1 // how bright the glow is: 1 its texture as in full daylight, more brighter still
+// How much of their opacity the "Transparent" ones (kind 6) keep at light levels 0, 1,
+// 2 and 3, block's or sky's, whichever is brighter - all of it from 4 up
+#define STONE_DARK_OPACITY vec4(0.15, 0.30, 0.45, 0.60)
 // ...and while the player has night vision (mcme_hook_vertex_end.glsl tells):
 #define STONE_NIGHT_LIGHT 1.0        // as STONE_SCREEN_LIGHT, for both kinds
 #define STONE_NIGHT_SATURATION 1.35  // how much stronger their colours are than their textures' (1.35: the textures before they were made paler)
@@ -84,6 +88,19 @@ float stoneScreenShimmer(FluidFrame f, float time) {
     return mix(1.0, STONE_SCREEN_CLEAR, clear);
 }
 
+// How much of its opacity a "Transparent" ghost block keeps at a light level (over 15,
+// 0 to 1): STONE_DARK_OPACITY's, and evenly between two levels, as smooth
+// lighting makes them. All of it with night vision (night, 0 to 1).
+float stoneDarkOpacity(float level, float night) {
+    float l = level * 15.0;
+    vec4 o = STONE_DARK_OPACITY;
+    float keep = mix(o.x, o.y, clamp(l, 0.0, 1.0));
+    keep = mix(keep, o.z, clamp(l - 1.0, 0.0, 1.0));
+    keep = mix(keep, o.w, clamp(l - 2.0, 0.0, 1.0));
+    keep = mix(keep, 1.0, clamp(l - 3.0, 0.0, 1.0));
+    return mix(keep, 1.0, night);
+}
+
 // A ghost block's colour with night vision, night 0 (none) to 1: stronger.
 vec3 stoneNightColor(vec3 color, float night) {
     float grey = dot(color, vec3(0.299, 0.587, 0.114));
@@ -96,17 +113,23 @@ vec3 stoneNightColor(vec3 color, float night) {
 // clear: its texture, unlit, mixed in - read pixel-sharp, as the terrain
 // shaders' sampleNearest reads it, with uv's derivatives (du, dv) taken before
 // branching. (A plain texture() read of the atlas is filtered: blurry.)
-// It gives light (0 to 1) of the full glow; with night vision (night, 0 to 1)
-// STONE_NIGHT_LIGHT of it, in stronger colours.
-vec3 stoneScreenGlow(vec3 lit, sampler2D atlas, vec2 uv, vec2 du, vec2 dv, float shimmer, float light, float night) {
+// Every ghost block glows by the light other blocks cast on it (level: the
+// block light's over 15, 0 to 1), STONE_SCREEN_LIT_LIGHT of the full glow at
+// level 15, and is never darker than light (0 to 1) of it: so the ones with
+// more light shine in the dark, but match the others where it is light. With
+// night vision (night, 0 to 1) all glow by STONE_NIGHT_LIGHT, in stronger
+// colours.
+vec3 stoneScreenGlow(vec3 lit, sampler2D atlas, vec2 uv, vec2 du, vec2 dv, float shimmer, float light, float level, float night) {
     vec2 pixel = 1.0 / vec2(textureSize(atlas, 0));
     vec2 texels = uv / pixel;
     vec2 centre = round(texels) - 0.5;
     vec2 offset = clamp((texels - centre - 0.5) * pixel / max(sqrt(du * du + dv * dv), vec2(1e-9)) + 0.5, 0.0, 1.0);
     vec3 own = textureGrad(atlas, (centre + offset) * pixel, du, dv).rgb * STONE_SCREEN_GLOW_BRIGHT;
     float opaque = clamp((shimmer - STONE_SCREEN_CLEAR) / (1.0 - STONE_SCREEN_CLEAR), 0.0, 1.0);
-    float glow = mix(STONE_SCREEN_GLOW_LEAST, STONE_SCREEN_GLOW_MOST, opaque) * mix(light, STONE_NIGHT_LIGHT, night);
+    float full = mix(STONE_SCREEN_GLOW_LEAST, STONE_SCREEN_GLOW_MOST, opaque);
+    float glow = full * mix(max(level * STONE_SCREEN_LIT_LIGHT, STONE_SCREEN_FADE_LIGHT), STONE_NIGHT_LIGHT, night);
+    float least = full * mix(light, STONE_NIGHT_LIGHT, night);
     lit = stoneNightColor(lit, night);
     own = stoneNightColor(own, night);
-    return mix(lit, max(lit, own), glow);
+    return max(mix(lit, max(lit, own), glow), own * least);
 }

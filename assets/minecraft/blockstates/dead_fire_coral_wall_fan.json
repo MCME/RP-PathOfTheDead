@@ -1,8 +1,32 @@
 {
   "variants": {
-    "facing\u003deast": {"model": "block/replace"},
-    "facing\u003dnorth": {"model": "block/replace"},
-    "facing\u003dsouth": {"model": "block/replace"},
-    "facing\u003dwest": {"model": "block/replace"}
+    "facing=east": [
+      {"model": "minecraft:block/light_gray_cobblestone_quarter", "y": 270, "uvlock": true},
+      {"model": "minecraft:block/light_gray_cobblestone_quarter_2", "y": 270, "uvlock": true},
+      {"model": "minecraft:block/light_gray_cobblestone_quarter_3", "y": 270, "uvlock": true},
+      {"model": "minecraft:block/light_gray_cobblestone_quarter_4", "y": 270, "uvlock": true},
+      {"model": "minecraft:block/light_gray_cobblestone_quarter_5", "y": 270, "uvlock": true}
+    ],
+    "facing=north": [
+      {"model": "minecraft:block/light_gray_cobblestone_quarter", "y": 180, "uvlock": true},
+      {"model": "minecraft:block/light_gray_cobblestone_quarter_2", "y": 180, "uvlock": true},
+      {"model": "minecraft:block/light_gray_cobblestone_quarter_3", "y": 180, "uvlock": true},
+      {"model": "minecraft:block/light_gray_cobblestone_quarter_4", "y": 180, "uvlock": true},
+      {"model": "minecraft:block/light_gray_cobblestone_quarter_5", "y": 180, "uvlock": true}
+    ],
+    "facing=south": [
+      {"model": "minecraft:block/light_gray_cobblestone_quarter"},
+      {"model": "minecraft:block/light_gray_cobblestone_quarter_2"},
+      {"model": "minecraft:block/light_gray_cobblestone_quarter_3"},
+      {"model": "minecraft:block/light_gray_cobblestone_quarter_4"},
+      {"model": "minecraft:block/light_gray_cobblestone_quarter_5"}
+    ],
+    "facing=west": [
+      {"model": "minecraft:block/light_gray_cobblestone_quarter", "y": 90, "uvlock": true},
+      {"model": "minecraft:block/light_gray_cobblestone_quarter_2", "y": 90, "uvlock": true},
+      {"model": "minecraft:block/light_gray_cobblestone_quarter_3", "y": 90, "uvlock": true},
+      {"model": "minecraft:block/light_gray_cobblestone_quarter_4", "y": 90, "uvlock": true},
+      {"model": "minecraft:block/light_gray_cobblestone_quarter_5", "y": 90, "uvlock": true}
+    ]
   }
 }

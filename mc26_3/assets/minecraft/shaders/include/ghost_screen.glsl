@@ -49,7 +49,7 @@ float ghostScreenShimmer(FluidFrame f, float time) {
 
 // Its colour: as the other ghost blocks' (stoneScreenGlow), its glow going by
 // the first layer alone, so the second's blobs are clear, not dark.
-vec3 ghostScreenGlow(vec3 lit, sampler2D atlas, vec2 uv, vec2 du, vec2 dv, float shimmer, float light, float night) {
-    return stoneScreenGlow(lit, atlas, uv, du, dv, max(shimmer, STONE_SCREEN_CLEAR), light, night);
+vec3 ghostScreenGlow(vec3 lit, sampler2D atlas, vec2 uv, vec2 du, vec2 dv, float shimmer, float light, float level, float night) {
+    return stoneScreenGlow(lit, atlas, uv, du, dv, max(shimmer, STONE_SCREEN_CLEAR), light, level, night);
 }
 #endif

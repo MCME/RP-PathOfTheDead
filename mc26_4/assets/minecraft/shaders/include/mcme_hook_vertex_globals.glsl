@@ -25,6 +25,12 @@ layout(location = 21) flat out vec3 fogEye;
 // its faces would, each lit by the block beside it (FOG_OPEN).
 layout(location = 22) out vec4 fogLight;
 
+// The light on it, its level over 15 (0 to 1), for the ghost blocks
+// (stone_screen.glsl): x what the blocks around it cast, not the sky, which
+// they glow by; y the brighter of that and the sky's, which the "Transparent" ones
+// fade by.
+layout(location = 23) out vec2 ghostLight;
+
 vec3 fogEyeOf(mat4 m) {
     vec4 r0 = vec4(m[0][0], m[1][0], m[2][0], m[3][0]);
     vec4 r1 = vec4(m[0][1], m[1][1], m[2][1], m[3][1]);

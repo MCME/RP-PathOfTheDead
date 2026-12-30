@@ -1,0 +1,8 @@
+{
+    "parent": "minecraft:block/cube_column",
+    "textures": {
+        "side": "minecraft:block/gilded_blackstone_3",
+        "up": "minecraft:block/gilded_blackstone_3",
+        "down": "minecraft:block/gilded_blackstone_3"
+    }
+}

@@ -30,6 +30,13 @@ vec3 darkest = minecraft_sample_lightmap(Sampler2, ivec2(0)).rgb;
 float darkestLeast = min(darkest.r, min(darkest.g, darkest.b));
 float darkestMost = max(darkest.r, max(darkest.g, darkest.b));
 fogLight.a = smoothstep(0.3, 0.5, darkestLeast) * smoothstep(0.92, 0.97, darkestLeast / max(darkestMost, 1.0e-3));
+// the block and sky light's levels over 15: 16 a level (Sodium: 8 more)
+#ifdef MCME_SODIUM
+ghostLight = clamp((_vert_tex_light_coord * 256.0 - 8.0) / 240.0, 0.0, 1.0);
+#else
+ghostLight = clamp(vec2(UV2) / 240.0, 0.0, 1.0);
+#endif
+ghostLight.y = max(ghostLight.x, ghostLight.y);
 // ...and a fog cloud's faces pushed back (see there)
 float fogPush = fogCloudPush(Sampler0, texCoord2);
 if (fogPush > 0.0) {

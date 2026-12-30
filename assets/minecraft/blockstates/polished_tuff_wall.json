@@ -1,5 +1,8 @@
 {
   "variants": {
+    "east=tall,north=tall,south=tall,up=false,west=tall": {
+      "model": "block/waxed_oxidized_cut_copper"
+    },
     "east=none,north=low,south=none,up=true,waterlogged=false,west=none": [
       {
         "model": "minecraft:block/vertical_slab_pale_cobblestone",
@@ -311,184 +314,98 @@
     ],
     "east=tall,north=none,south=tall,up=false,waterlogged=false,west=none": [
       {
-        "model": "minecraft:block/pale_cobblestone_side_stairs",
+        "model": "minecraft:block/light_gray_cobblestone_side_stairs",
         "y": 270
       },
       {
-        "model": "minecraft:block/pale_cobblestone_side_stairs_2",
+        "model": "minecraft:block/light_gray_cobblestone_side_stairs_2",
         "y": 270
       },
       {
-        "model": "minecraft:block/pale_cobblestone_side_stairs_3",
+        "model": "minecraft:block/light_gray_cobblestone_side_stairs_3",
         "y": 270
       },
       {
-        "model": "minecraft:block/pale_cobblestone_side_stairs_4",
+        "model": "minecraft:block/light_gray_cobblestone_side_stairs_4",
         "y": 270
       },
       {
-        "model": "minecraft:block/pale_cobblestone_side_stairs_5",
+        "model": "minecraft:block/light_gray_cobblestone_side_stairs_5",
         "y": 270
       }
     ],
     "east=none,north=none,south=tall,up=false,waterlogged=false,west=tall": [
       {
-        "model": "minecraft:block/pale_cobblestone_side_stairs"
+        "model": "minecraft:block/light_gray_cobblestone_side_stairs"
       },
       {
-        "model": "minecraft:block/pale_cobblestone_side_stairs_2"
+        "model": "minecraft:block/light_gray_cobblestone_side_stairs_2"
       },
       {
-        "model": "minecraft:block/pale_cobblestone_side_stairs_3"
+        "model": "minecraft:block/light_gray_cobblestone_side_stairs_3"
       },
       {
-        "model": "minecraft:block/pale_cobblestone_side_stairs_4"
+        "model": "minecraft:block/light_gray_cobblestone_side_stairs_4"
       },
       {
-        "model": "minecraft:block/pale_cobblestone_side_stairs_5"
+        "model": "minecraft:block/light_gray_cobblestone_side_stairs_5"
       }
     ],
     "east=none,north=tall,south=none,up=false,waterlogged=false,west=tall": [
       {
-        "model": "minecraft:block/pale_cobblestone_side_stairs",
+        "model": "minecraft:block/light_gray_cobblestone_side_stairs",
         "y": 90
       },
       {
-        "model": "minecraft:block/pale_cobblestone_side_stairs_2",
+        "model": "minecraft:block/light_gray_cobblestone_side_stairs_2",
         "y": 90
       },
       {
-        "model": "minecraft:block/pale_cobblestone_side_stairs_3",
+        "model": "minecraft:block/light_gray_cobblestone_side_stairs_3",
         "y": 90
       },
       {
-        "model": "minecraft:block/pale_cobblestone_side_stairs_4",
+        "model": "minecraft:block/light_gray_cobblestone_side_stairs_4",
         "y": 90
       },
       {
-        "model": "minecraft:block/pale_cobblestone_side_stairs_5",
+        "model": "minecraft:block/light_gray_cobblestone_side_stairs_5",
         "y": 90
       }
     ],
     "east=tall,north=tall,south=none,up=false,waterlogged=false,west=none": [
       {
-        "model": "minecraft:block/pale_cobblestone_side_stairs",
+        "model": "minecraft:block/light_gray_cobblestone_side_stairs",
         "y": 180
       },
       {
-        "model": "minecraft:block/pale_cobblestone_side_stairs_2",
+        "model": "minecraft:block/light_gray_cobblestone_side_stairs_2",
         "y": 180
       },
       {
-        "model": "minecraft:block/pale_cobblestone_side_stairs_3",
+        "model": "minecraft:block/light_gray_cobblestone_side_stairs_3",
         "y": 180
       },
       {
-        "model": "minecraft:block/pale_cobblestone_side_stairs_4",
+        "model": "minecraft:block/light_gray_cobblestone_side_stairs_4",
         "y": 180
       },
       {
-        "model": "minecraft:block/pale_cobblestone_side_stairs_5",
+        "model": "minecraft:block/light_gray_cobblestone_side_stairs_5",
         "y": 180
       }
     ],
-    "east=low,north=none,south=low,up=false,waterlogged=false,west=none": [
-      {
-        "model": "minecraft:block/pale_cobblestone_quarter"
-      },
-      {
-        "model": "minecraft:block/pale_cobblestone_quarter_2"
-      },
-      {
-        "model": "minecraft:block/pale_cobblestone_quarter_3"
-      },
-      {
-        "model": "minecraft:block/pale_cobblestone_quarter_4"
-      },
-      {
-        "model": "minecraft:block/pale_cobblestone_quarter_5"
-      }
-    ],
-    "east=none,north=none,south=low,up=false,waterlogged=false,west=low": [
-      {
-        "model": "minecraft:block/pale_cobblestone_quarter",
-        "y": 90,
-        "uvlock": true
-      },
-      {
-        "model": "minecraft:block/pale_cobblestone_quarter_2",
-        "y": 90,
-        "uvlock": true
-      },
-      {
-        "model": "minecraft:block/pale_cobblestone_quarter_3",
-        "y": 90,
-        "uvlock": true
-      },
-      {
-        "model": "minecraft:block/pale_cobblestone_quarter_4",
-        "y": 90,
-        "uvlock": true
-      },
-      {
-        "model": "minecraft:block/pale_cobblestone_quarter_5",
-        "y": 90,
-        "uvlock": true
-      }
-    ],
-    "east=none,north=low,south=none,up=false,waterlogged=false,west=low": [
-      {
-        "model": "minecraft:block/pale_cobblestone_quarter",
-        "y": 180,
-        "uvlock": true
-      },
-      {
-        "model": "minecraft:block/pale_cobblestone_quarter_2",
-        "y": 180,
-        "uvlock": true
-      },
-      {
-        "model": "minecraft:block/pale_cobblestone_quarter_3",
-        "y": 180,
-        "uvlock": true
-      },
-      {
-        "model": "minecraft:block/pale_cobblestone_quarter_4",
-        "y": 180,
-        "uvlock": true
-      },
-      {
-        "model": "minecraft:block/pale_cobblestone_quarter_5",
-        "y": 180,
-        "uvlock": true
-      }
-    ],
-    "east=low,north=low,south=none,up=false,waterlogged=false,west=none": [
-      {
-        "model": "minecraft:block/pale_cobblestone_quarter",
-        "y": 270,
-        "uvlock": true
-      },
-      {
-        "model": "minecraft:block/pale_cobblestone_quarter_2",
-        "y": 270,
-        "uvlock": true
-      },
-      {
-        "model": "minecraft:block/pale_cobblestone_quarter_3",
-        "y": 270,
-        "uvlock": true
-      },
-      {
-        "model": "minecraft:block/pale_cobblestone_quarter_4",
-        "y": 270,
-        "uvlock": true
-      },
-      {
-        "model": "minecraft:block/pale_cobblestone_quarter_5",
-        "y": 270,
-        "uvlock": true
-      }
-    ]
+    "east=low,north=none,south=low,up=false,waterlogged=false,west=none": {
+      "model": "block/replace"
+    },
+    "east=none,north=none,south=low,up=false,waterlogged=false,west=low": {
+      "model": "block/replace"
+    },
+    "east=none,north=low,south=none,up=false,waterlogged=false,west=low": {
+      "model": "block/replace"
+    },
+    "east=low,north=low,south=none,up=false,waterlogged=false,west=none": {
+      "model": "block/replace"
+    }
   }
 }

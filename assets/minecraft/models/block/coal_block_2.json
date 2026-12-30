@@ -1,8 +1,6 @@
 {
-    "parent": "minecraft:block/cube_column",
+    "parent": "minecraft:block/cube_all",
     "textures": {
-        "side": "minecraft:block/coal_block_2",
-        "up": "minecraft:block/coal_block_2",
-        "down": "minecraft:block/coal_block_2"
+        "all": "minecraft:block/coal_block_2"
     }
 }

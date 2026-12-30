@@ -1,6 +1,6 @@
 {
   "parent": "block/half_slab",
   "textures": {
-    "slab": "block/pale_cobblestone_5"
+    "slab": "block/cobblestone_2"
   }
 }

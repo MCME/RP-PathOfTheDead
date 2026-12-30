@@ -1,6 +1,6 @@
 {
   "parent": "block/side_stairs",
   "textures": {
-    "side": "block/pale_cobblestone"
+    "side": "block/cobblestone_4"
   }
 }

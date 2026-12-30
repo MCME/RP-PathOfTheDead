@@ -5982,14 +5982,14 @@
                 "threshold": 2687,
                 "model": {
                     "type": "model",
-                    "model": "block/pale_cobblestone_side_stairs"
+                    "model": "block/light_gray_cobblestone_side_stairs"
                 }
             },
             {
                 "threshold": 2688,
                 "model": {
                     "type": "model",
-                    "model": "block/pale_cobblestone_quarter"
+                    "model": "block/light_gray_cobblestone_quarter"
                 }
             }
         ]

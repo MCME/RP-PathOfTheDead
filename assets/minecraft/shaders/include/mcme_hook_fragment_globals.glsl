@@ -6,6 +6,8 @@
 // the fog blocks and clouds, traced from the eye (mcme_hook_vertex_globals.glsl)
 flat in vec3 fogEye;
 in vec4 fogLight;
+// ...and the light levels, for the ghost blocks' glow and fading
+in vec2 ghostLight;
 #moj_import <minecraft:fog_block_config.glsl>
 #moj_import <minecraft:fog_block.glsl>
 // the ghost blocks' shimmer: clearer patches churning through them, built on

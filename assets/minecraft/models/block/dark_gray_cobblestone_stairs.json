@@ -1,0 +1,8 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "bottom": "block/dark_gray_cobblestone",
+    "top": "block/dark_gray_cobblestone",
+    "side": "block/dark_gray_cobblestone"
+  }
+}

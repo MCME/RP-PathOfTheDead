@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_rh",
+  "textures": {
+    "top": "block/dripstone_block_3",
+    "bottom": "block/dripstone_block_3"
+  }
+}

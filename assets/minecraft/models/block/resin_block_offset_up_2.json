@@ -1,0 +1,7 @@
+{
+  "parent": "block/resin_block_offset_up",
+  "textures": {
+    "0": "block/resin_block_2",
+    "particle": "block/resin_block_2"
+  }
+}

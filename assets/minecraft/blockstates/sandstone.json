@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/pale_cobblestone"
+      },
+      {
+        "model": "minecraft:block/pale_cobblestone_2"
+      },
+      {
+        "model": "minecraft:block/pale_cobblestone_3"
+      },
+      {
+        "model": "minecraft:block/pale_cobblestone_4"
+      },
+      {
+        "model": "minecraft:block/pale_cobblestone_5"
+      }
+    ]
+  }
+}

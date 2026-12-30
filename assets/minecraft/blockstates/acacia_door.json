@@ -6,9 +6,11 @@
     "facing=north,half=lower,hinge=left,open=true,powered=false": {
       "model": "minecraft:block/acacia_door_bottom_left_open"
     },
-    "facing=north,half=lower,hinge=left,open=false,powered=true": {
-      "model": "block/red_nether_bricks_framing_rim"
-    },
+    "facing=north,half=lower,hinge=left,open=false,powered=true": [
+      { "model": "block/red_nether_bricks_framing_rim" },
+      { "model": "block/red_nether_bricks_framing_rim_2" },
+      { "model": "block/red_nether_bricks_framing_rim_3" }
+    ],
     "facing=north,half=lower,hinge=left,open=false,powered=false": {
       "model": "minecraft:block/acacia_door_bottom_left",
       "y": 270
@@ -21,9 +23,11 @@
       "model": "minecraft:block/acacia_door_bottom_right_open",
       "y": 180
     },
-    "facing=north,half=lower,hinge=right,open=false,powered=true": {
-      "model": "block/mud_bricks_framing_rim"
-    },
+    "facing=north,half=lower,hinge=right,open=false,powered=true": [
+      { "model": "block/mud_bricks_framing_rim" },
+      { "model": "block/mud_bricks_framing_rim_2" },
+      { "model": "block/mud_bricks_framing_rim_3" }
+    ],
     "facing=north,half=lower,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/acacia_door_bottom_right",
       "y": 270
@@ -34,9 +38,11 @@
     "facing=north,half=upper,hinge=left,open=true,powered=false": {
       "model": "minecraft:block/acacia_door_top_left_open"
     },
-    "facing=north,half=upper,hinge=left,open=false,powered=true": {
-      "model": "block/tuff_bricks_framing_rim"
-    },
+    "facing=north,half=upper,hinge=left,open=false,powered=true": [
+      { "model": "block/tuff_bricks_framing_rim" },
+      { "model": "block/tuff_bricks_framing_rim_2" },
+      { "model": "block/tuff_bricks_framing_rim_3" }
+    ],
     "facing=north,half=upper,hinge=left,open=false,powered=false": {
       "model": "minecraft:block/acacia_door_top_left",
       "y": 270
@@ -49,9 +55,14 @@
       "model": "minecraft:block/acacia_door_top_right_open",
       "y": 180
     },
-    "facing=north,half=upper,hinge=right,open=false,powered=true": {
-      "model": "block/blackstone_framing_rim"
-    },
+    "facing=north,half=upper,hinge=right,open=false,powered=true": [
+      { "model": "block/blackstone_framing_rim" },
+      { "model": "block/blackstone_framing_rim_2" },
+      { "model": "block/blackstone_framing_rim_3" },
+      { "model": "block/blackstone_framing_rim_4" },
+      { "model": "block/blackstone_framing_rim_5" },
+      { "model": "block/blackstone_framing_rim_6" }
+    ],
     "facing=north,half=upper,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/acacia_door_top_right",
       "y": 270
@@ -64,10 +75,11 @@
       "model": "minecraft:block/acacia_door_bottom_left_open",
       "y": 180
     },
-    "facing=south,half=lower,hinge=left,open=false,powered=true": {
-      "model": "block/red_nether_bricks_framing_rim",
-      "y": 180
-    },
+    "facing=south,half=lower,hinge=left,open=false,powered=true": [
+      { "model": "block/red_nether_bricks_framing_rim", "y": 180 },
+      { "model": "block/red_nether_bricks_framing_rim_2", "y": 180 },
+      { "model": "block/red_nether_bricks_framing_rim_3", "y": 180 }
+    ],
     "facing=south,half=lower,hinge=left,open=false,powered=false": {
       "model": "minecraft:block/acacia_door_bottom_left",
       "y": 90
@@ -78,10 +90,11 @@
     "facing=south,half=lower,hinge=right,open=true,powered=false": {
       "model": "minecraft:block/acacia_door_bottom_right_open"
     },
-    "facing=south,half=lower,hinge=right,open=false,powered=true": {
-      "model": "block/mud_bricks_framing_rim",
-      "y": 180
-    },
+    "facing=south,half=lower,hinge=right,open=false,powered=true": [
+      { "model": "block/mud_bricks_framing_rim", "y": 180 },
+      { "model": "block/mud_bricks_framing_rim_2", "y": 180 },
+      { "model": "block/mud_bricks_framing_rim_3", "y": 180 }
+    ],
     "facing=south,half=lower,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/acacia_door_bottom_right",
       "y": 90
@@ -94,10 +107,11 @@
       "model": "minecraft:block/acacia_door_top_left_open",
       "y": 180
     },
-    "facing=south,half=upper,hinge=left,open=false,powered=true": {
-      "model": "block/tuff_bricks_framing_rim",
-      "y": 180
-    },
+    "facing=south,half=upper,hinge=left,open=false,powered=true": [
+      { "model": "block/tuff_bricks_framing_rim", "y": 180 },
+      { "model": "block/tuff_bricks_framing_rim_2", "y": 180 },
+      { "model": "block/tuff_bricks_framing_rim_3", "y": 180 }
+    ],
     "facing=south,half=upper,hinge=left,open=false,powered=false": {
       "model": "minecraft:block/acacia_door_top_left",
       "y": 90
@@ -108,10 +122,14 @@
     "facing=south,half=upper,hinge=right,open=true,powered=false": {
       "model": "minecraft:block/acacia_door_top_right_open"
     },
-    "facing=south,half=upper,hinge=right,open=false,powered=true": {
-      "model": "block/blackstone_framing_rim",
-      "y": 180
-    },
+    "facing=south,half=upper,hinge=right,open=false,powered=true": [
+      { "model": "block/blackstone_framing_rim", "y": 180 },
+      { "model": "block/blackstone_framing_rim_2", "y": 180 },
+      { "model": "block/blackstone_framing_rim_3", "y": 180 },
+      { "model": "block/blackstone_framing_rim_4", "y": 180 },
+      { "model": "block/blackstone_framing_rim_5", "y": 180 },
+      { "model": "block/blackstone_framing_rim_6", "y": 180 }
+    ],
     "facing=south,half=upper,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/acacia_door_top_right",
       "y": 90
@@ -124,10 +142,11 @@
       "model": "minecraft:block/acacia_door_bottom_left_open",
       "y": 90
     },
-    "facing=east,half=lower,hinge=left,open=false,powered=true": {
-      "model": "block/red_nether_bricks_framing_rim",
-      "y": 90
-    },
+    "facing=east,half=lower,hinge=left,open=false,powered=true": [
+      { "model": "block/red_nether_bricks_framing_rim", "y": 90 },
+      { "model": "block/red_nether_bricks_framing_rim_2", "y": 90 },
+      { "model": "block/red_nether_bricks_framing_rim_3", "y": 90 }
+    ],
     "facing=east,half=lower,hinge=left,open=false,powered=false": {
       "model": "minecraft:block/acacia_door_bottom_left"
     },
@@ -139,10 +158,11 @@
       "model": "minecraft:block/acacia_door_bottom_right_open",
       "y": 270
     },
-    "facing=east,half=lower,hinge=right,open=false,powered=true": {
-      "model": "block/mud_bricks_framing_rim",
-      "y": 90
-    },
+    "facing=east,half=lower,hinge=right,open=false,powered=true": [
+      { "model": "block/mud_bricks_framing_rim", "y": 90 },
+      { "model": "block/mud_bricks_framing_rim_2", "y": 90 },
+      { "model": "block/mud_bricks_framing_rim_3", "y": 90 }
+    ],
     "facing=east,half=lower,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/acacia_door_bottom_right"
     },
@@ -154,10 +174,11 @@
       "model": "minecraft:block/acacia_door_top_left_open",
       "y": 90
     },
-    "facing=east,half=upper,hinge=left,open=false,powered=true": {
-      "model": "block/tuff_bricks_framing_rim",
-      "y": 90
-    },
+    "facing=east,half=upper,hinge=left,open=false,powered=true": [
+      { "model": "block/tuff_bricks_framing_rim", "y": 90 },
+      { "model": "block/tuff_bricks_framing_rim_2", "y": 90 },
+      { "model": "block/tuff_bricks_framing_rim_3", "y": 90 }
+    ],
     "facing=east,half=upper,hinge=left,open=false,powered=false": {
       "model": "minecraft:block/acacia_door_top_left"
     },
@@ -169,10 +190,14 @@
       "model": "minecraft:block/acacia_door_top_right_open",
       "y": 270
     },
-    "facing=east,half=upper,hinge=right,open=false,powered=true": {
-      "model": "block/blackstone_framing_rim",
-      "y": 90
-    },
+    "facing=east,half=upper,hinge=right,open=false,powered=true": [
+      { "model": "block/blackstone_framing_rim", "y": 90 },
+      { "model": "block/blackstone_framing_rim_2", "y": 90 },
+      { "model": "block/blackstone_framing_rim_3", "y": 90 },
+      { "model": "block/blackstone_framing_rim_4", "y": 90 },
+      { "model": "block/blackstone_framing_rim_5", "y": 90 },
+      { "model": "block/blackstone_framing_rim_6", "y": 90 }
+    ],
     "facing=east,half=upper,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/acacia_door_top_right"
     },
@@ -184,10 +209,11 @@
       "model": "minecraft:block/acacia_door_bottom_left_open",
       "y": 270
     },
-    "facing=west,half=lower,hinge=left,open=false,powered=true": {
-      "model": "block/red_nether_bricks_framing_rim",
-      "y": 270
-    },
+    "facing=west,half=lower,hinge=left,open=false,powered=true": [
+      { "model": "block/red_nether_bricks_framing_rim", "y": 270 },
+      { "model": "block/red_nether_bricks_framing_rim_2", "y": 270 },
+      { "model": "block/red_nether_bricks_framing_rim_3", "y": 270 }
+    ],
     "facing=west,half=lower,hinge=left,open=false,powered=false": {
       "model": "minecraft:block/acacia_door_bottom_left",
       "y": 180
@@ -200,10 +226,11 @@
       "model": "minecraft:block/acacia_door_bottom_right_open",
       "y": 90
     },
-    "facing=west,half=lower,hinge=right,open=false,powered=true": {
-      "model": "block/mud_bricks_framing_rim",
-      "y": 270
-    },
+    "facing=west,half=lower,hinge=right,open=false,powered=true": [
+      { "model": "block/mud_bricks_framing_rim", "y": 270 },
+      { "model": "block/mud_bricks_framing_rim_2", "y": 270 },
+      { "model": "block/mud_bricks_framing_rim_3", "y": 270 }
+    ],
     "facing=west,half=lower,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/acacia_door_bottom_right",
       "y": 180
@@ -216,10 +243,11 @@
       "model": "minecraft:block/acacia_door_top_left_open",
       "y": 270
     },
-    "facing=west,half=upper,hinge=left,open=false,powered=true": {
-      "model": "block/tuff_bricks_framing_rim",
-      "y": 270
-    },
+    "facing=west,half=upper,hinge=left,open=false,powered=true": [
+      { "model": "block/tuff_bricks_framing_rim", "y": 270 },
+      { "model": "block/tuff_bricks_framing_rim_2", "y": 270 },
+      { "model": "block/tuff_bricks_framing_rim_3", "y": 270 }
+    ],
     "facing=west,half=upper,hinge=left,open=false,powered=false": {
       "model": "minecraft:block/acacia_door_top_left",
       "y": 180
@@ -232,10 +260,14 @@
       "model": "minecraft:block/acacia_door_top_right_open",
       "y": 90
     },
-    "facing=west,half=upper,hinge=right,open=false,powered=true": {
-      "model": "block/blackstone_framing_rim",
-      "y": 270
-    },
+    "facing=west,half=upper,hinge=right,open=false,powered=true": [
+      { "model": "block/blackstone_framing_rim", "y": 270 },
+      { "model": "block/blackstone_framing_rim_2", "y": 270 },
+      { "model": "block/blackstone_framing_rim_3", "y": 270 },
+      { "model": "block/blackstone_framing_rim_4", "y": 270 },
+      { "model": "block/blackstone_framing_rim_5", "y": 270 },
+      { "model": "block/blackstone_framing_rim_6", "y": 270 }
+    ],
     "facing=west,half=upper,hinge=right,open=false,powered=false": {
       "model": "minecraft:block/acacia_door_top_right",
       "y": 180

@@ -1,0 +1,6 @@
+{
+  "parent": "block/mud_brick_wall_ns_west",
+  "textures": {
+    "side": "block/mud_bricks_2"
+  }
+}

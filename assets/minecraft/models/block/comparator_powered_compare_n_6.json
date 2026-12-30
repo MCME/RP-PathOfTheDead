@@ -1,0 +1,8 @@
+{
+  "parent": "block/fake_slab",
+  "textures": {
+    "bottom": "block/gravel_6",
+    "top": "block/gravel_6",
+    "side": "block/gravel_6"
+  }
+}

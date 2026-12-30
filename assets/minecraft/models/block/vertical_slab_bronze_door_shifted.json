@@ -1,0 +1,8 @@
+{
+  "parent": "block/vertical_slab_aligned",
+  "textures": {
+    "bottom": "block/bronze_block_shifted",
+    "top": "block/bronze_block_shifted",
+    "side": "block/bronze_block_shifted"
+  }
+}

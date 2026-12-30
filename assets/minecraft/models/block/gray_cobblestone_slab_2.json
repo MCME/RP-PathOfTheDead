@@ -1,0 +1,8 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "bottom": "block/gray_cobblestone_2",
+    "top": "block/gray_cobblestone_2",
+    "side": "block/gray_cobblestone_2"
+  }
+}

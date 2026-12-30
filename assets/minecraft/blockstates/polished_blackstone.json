@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/charcoal_cobblestone"
+      },
+      {
+        "model": "minecraft:block/charcoal_cobblestone_2"
+      },
+      {
+        "model": "minecraft:block/charcoal_cobblestone_3"
+      },
+      {
+        "model": "minecraft:block/charcoal_cobblestone_4"
+      },
+      {
+        "model": "minecraft:block/charcoal_cobblestone_5"
+      }
+    ]
+  }
+}

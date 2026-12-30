@@ -1,0 +1,6 @@
+{
+  "parent": "block/trapdoor_open",
+  "textures": {
+    "texture": "block/charcoal_cobblestone_4"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "minecraft:block/gray_stonebrick_mixed_slab"
+      },
+      {
+        "model": "minecraft:block/gray_stonebrick_mixed_slab_2"
+      },
+      {
+        "model": "minecraft:block/gray_stonebrick_mixed_slab_3"
+      }
+    ],
+    "type=double": [
+      {
+        "model": "minecraft:block/red_mushroom_block_ns"
+      },
+      {
+        "model": "minecraft:block/red_mushroom_block_ns_2"
+      },
+      {
+        "model": "minecraft:block/red_mushroom_block_ns_3"
+      }
+    ],
+    "type=top": [
+      {
+        "model": "minecraft:block/gray_stonebrick_mixed_slab_top"
+      },
+      {
+        "model": "minecraft:block/gray_stonebrick_mixed_slab_top_2"
+      },
+      {
+        "model": "minecraft:block/gray_stonebrick_mixed_slab_top_3"
+      }
+    ]
+  }
+}

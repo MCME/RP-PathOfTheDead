@@ -1,0 +1,37 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "minecraft:block/mixed_light_bricks_slab"
+      },
+      {
+        "model": "minecraft:block/mixed_light_bricks_slab_2"
+      },
+      {
+        "model": "minecraft:block/mixed_light_bricks_slab_3"
+      }
+    ],
+    "type=double": [
+      {
+        "model": "minecraft:block/mixed_light_bricks"
+      },
+      {
+        "model": "minecraft:block/mixed_light_bricks_2"
+      },
+      {
+        "model": "minecraft:block/mixed_light_bricks_3"
+      }
+    ],
+    "type=top": [
+      {
+        "model": "minecraft:block/mixed_light_bricks_slab_top"
+      },
+      {
+        "model": "minecraft:block/mixed_light_bricks_slab_top_2"
+      },
+      {
+        "model": "minecraft:block/mixed_light_bricks_slab_top_3"
+      }
+    ]
+  }
+}

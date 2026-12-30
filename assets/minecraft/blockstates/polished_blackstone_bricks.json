@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/dark_gray_cobblestone"
+      },
+      {
+        "model": "minecraft:block/dark_gray_cobblestone_2"
+      },
+      {
+        "model": "minecraft:block/dark_gray_cobblestone_3"
+      },
+      {
+        "model": "minecraft:block/dark_gray_cobblestone_4"
+      },
+      {
+        "model": "minecraft:block/dark_gray_cobblestone_5"
+      }
+    ]
+  }
+}

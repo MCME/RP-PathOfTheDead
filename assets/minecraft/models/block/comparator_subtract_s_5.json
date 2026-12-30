@@ -1,0 +1,8 @@
+{
+  "parent": "block/fake_slab",
+  "textures": {
+    "bottom": "block/terracotta_5",
+    "top": "block/terracotta_5",
+    "side": "block/terracotta_5"
+  }
+}

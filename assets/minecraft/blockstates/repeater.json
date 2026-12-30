@@ -57,9 +57,11 @@
       { "model": "block/orange_concrete_powder_slab_4", "y": 180 },
       { "model": "block/orange_concrete_powder_slab_4", "y": 270 }
     ],
-    "delay=3,facing=east,locked=false,powered=false": {
-      "model": "block/repeater_delay3_e"
-    },
+    "delay=3,facing=east,locked=false,powered=false": [
+      { "model": "block/repeater_delay3_e" },
+      { "model": "block/repeater_delay3_e_2" },
+      { "model": "block/repeater_delay3_e_3" }
+    ],
     "delay=4,facing=south,locked=false,powered=false": {
       "model": "minecraft:block/repeater_4tick"
     },
@@ -89,15 +91,9 @@
     "delay=2,facing=south,locked=false,powered=true": {
       "model": "block/unused_cross_0"
     },
-    "delay=2,facing=west,locked=false,powered=true": {
-      "model": "block/powered_repeater_delay2_w"
-    },
-    "delay=2,facing=north,locked=false,powered=true": {
-      "model": "block/powered_repeater_delay2_n"
-    },
-    "delay=2,facing=east,locked=false,powered=true": {
-      "model": "block/powered_repeater_delay2_e"
-    },
+    "delay=2,facing=west,locked=false,powered=true": {"model": "block/replace"},
+    "delay=2,facing=north,locked=false,powered=true": {"model": "block/replace"},
+    "delay=2,facing=east,locked=false,powered=true": {"model": "block/replace"},
     "delay=3,facing=south,locked=false,powered=true": {
       "model": "minecraft:block/repeater_3tick_on"
     },
@@ -142,9 +138,15 @@
     "delay=1,facing=south,locked=true,powered=false": {
       "model": "minecraft:block/repeater_1tick_locked"
     },
-    "delay=1,facing=east,locked=true,powered=false": {
-      "model": "block/stone_thin_slab"
-    },
+    "delay=1,facing=east,locked=true,powered=false": [
+      { "model": "block/stone_thin_slab" },
+      { "model": "block/stone_thin_slab_2" },
+      { "model": "block/stone_thin_slab_3" },
+      { "model": "block/stone_thin_slab_4" },
+      { "model": "block/stone_thin_slab_5" },
+      { "model": "block/stone_thin_slab_6" },
+      { "model": "block/stone_thin_slab_7" }
+    ],
     "delay=1,facing=west,locked=true,powered=false": {
       "model": "minecraft:block/repeater_1tick_locked",
       "y": 90
@@ -153,26 +155,63 @@
       "model": "minecraft:block/repeater_1tick_on_locked",
       "y": 180
     },
-    "delay=1,facing=east,locked=true,powered=true": {
-      "model": "block/polished_tuff_thin_slab"
-    },
+    "delay=1,facing=east,locked=true,powered=true": [
+      { "model": "block/polished_tuff_thin_slab" },
+      { "model": "block/polished_tuff_thin_slab_2" },
+      { "model": "block/polished_tuff_thin_slab_3" },
+      { "model": "block/polished_tuff_thin_slab_4" },
+      { "model": "block/polished_tuff_thin_slab_5" },
+      { "model": "block/polished_tuff_thin_slab_6" },
+      { "model": "block/polished_tuff_thin_slab_7" },
+      { "model": "block/polished_tuff_thin_slab_8" }
+    ],
     "delay=1,facing=south,locked=true,powered=true": {
       "model": "minecraft:block/repeater_1tick_on_locked"
     },
-    "delay=2,facing=east,locked=true,powered=false": {
-      "model": "block/polished_diorite_thin_slab"
-    },
-    "delay=3,facing=east,locked=true,powered=false": {
-      "model": "block/polished_andesite_thin_slab"
-    },
-    "delay=4,facing=east,locked=true,powered=false": {
-      "model": "block/tuff_thin_slab"
-    },
-	"delay=2,facing=east,locked=true,powered=true": {
-	  "model": "block/polished_granite_thin_slab"
-	},
-	"delay=3,facing=east,locked=true,powered=true": {
-	  "model": "block/granite_thin_slab"
-	}
+    "delay=2,facing=east,locked=true,powered=false": [
+      { "model": "block/polished_diorite_thin_slab" },
+      { "model": "block/polished_diorite_thin_slab_2" },
+      { "model": "block/polished_diorite_thin_slab_3" },
+      { "model": "block/polished_diorite_thin_slab_4" },
+      { "model": "block/polished_diorite_thin_slab_5" },
+      { "model": "block/polished_diorite_thin_slab_6" },
+      { "model": "block/polished_diorite_thin_slab_7" }
+    ],
+    "delay=3,facing=east,locked=true,powered=false": [
+      { "model": "block/polished_andesite_thin_slab" },
+      { "model": "block/polished_andesite_thin_slab_2" },
+      { "model": "block/polished_andesite_thin_slab_3" },
+      { "model": "block/polished_andesite_thin_slab_4" },
+      { "model": "block/polished_andesite_thin_slab_5" },
+      { "model": "block/polished_andesite_thin_slab_6" },
+      { "model": "block/polished_andesite_thin_slab_7" }
+    ],
+    "delay=4,facing=east,locked=true,powered=false": [
+      { "model": "block/tuff_thin_slab" },
+      { "model": "block/tuff_thin_slab_2" },
+      { "model": "block/tuff_thin_slab_3" },
+      { "model": "block/tuff_thin_slab_4" },
+      { "model": "block/tuff_thin_slab_5" },
+      { "model": "block/tuff_thin_slab_6" },
+      { "model": "block/tuff_thin_slab_7" },
+      { "model": "block/tuff_thin_slab_8" }
+    ],
+	"delay=2,facing=east,locked=true,powered=true": [
+	  { "model": "block/polished_granite_thin_slab" },
+	  { "model": "block/polished_granite_thin_slab_2" },
+	  { "model": "block/polished_granite_thin_slab_3" },
+	  { "model": "block/polished_granite_thin_slab_4" },
+	  { "model": "block/polished_granite_thin_slab_5" },
+	  { "model": "block/polished_granite_thin_slab_6" },
+	  { "model": "block/polished_granite_thin_slab_7" },
+	  { "model": "block/polished_granite_thin_slab_8" }
+	],
+	"delay=3,facing=east,locked=true,powered=true": [
+	  { "model": "block/granite_thin_slab" },
+	  { "model": "block/granite_thin_slab_2" },
+	  { "model": "block/granite_thin_slab_3" },
+	  { "model": "block/granite_thin_slab_4" },
+	  { "model": "block/granite_thin_slab_5" }
+	]
   }
 }

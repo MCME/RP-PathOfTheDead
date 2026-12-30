@@ -1,0 +1,416 @@
+{
+  "variants": {
+    "east=none,north=low,south=none,up=true,waterlogged=false,west=none": [
+      {
+        "model": "minecraft:block/vertical_slab_charcoal_cobblestone",
+        "y": 180,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_charcoal_cobblestone_2",
+        "y": 180,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_charcoal_cobblestone_3",
+        "y": 180,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_charcoal_cobblestone_4",
+        "y": 180,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_charcoal_cobblestone_5",
+        "y": 180,
+        "uvlock": true
+      }
+    ],
+    "east=low,north=none,south=none,up=true,waterlogged=false,west=none": [
+      {
+        "model": "minecraft:block/vertical_slab_charcoal_cobblestone",
+        "y": 270,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_charcoal_cobblestone_2",
+        "y": 270,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_charcoal_cobblestone_3",
+        "y": 270,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_charcoal_cobblestone_4",
+        "y": 270,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_charcoal_cobblestone_5",
+        "y": 270,
+        "uvlock": true
+      }
+    ],
+    "east=none,north=none,south=low,up=true,waterlogged=false,west=none": [
+      {
+        "model": "minecraft:block/vertical_slab_charcoal_cobblestone",
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_charcoal_cobblestone_2",
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_charcoal_cobblestone_3",
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_charcoal_cobblestone_4",
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_charcoal_cobblestone_5",
+        "uvlock": true
+      }
+    ],
+    "east=none,north=none,south=none,up=true,waterlogged=false,west=low": [
+      {
+        "model": "minecraft:block/vertical_slab_charcoal_cobblestone",
+        "y": 90,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_charcoal_cobblestone_2",
+        "y": 90,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_charcoal_cobblestone_3",
+        "y": 90,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_charcoal_cobblestone_4",
+        "y": 90,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_charcoal_cobblestone_5",
+        "y": 90,
+        "uvlock": true
+      }
+    ],
+    "east=none,north=tall,south=none,up=true,waterlogged=false,west=none": [
+      {
+        "model": "minecraft:block/vertical_slab_dark_gray_cobblestone",
+        "y": 180,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_dark_gray_cobblestone_2",
+        "y": 180,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_dark_gray_cobblestone_3",
+        "y": 180,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_dark_gray_cobblestone_4",
+        "y": 180,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_dark_gray_cobblestone_5",
+        "y": 180,
+        "uvlock": true
+      }
+    ],
+    "east=tall,north=none,south=none,up=true,waterlogged=false,west=none": [
+      {
+        "model": "minecraft:block/vertical_slab_dark_gray_cobblestone",
+        "y": 270,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_dark_gray_cobblestone_2",
+        "y": 270,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_dark_gray_cobblestone_3",
+        "y": 270,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_dark_gray_cobblestone_4",
+        "y": 270,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_dark_gray_cobblestone_5",
+        "y": 270,
+        "uvlock": true
+      }
+    ],
+    "east=none,north=none,south=tall,up=true,waterlogged=false,west=none": [
+      {
+        "model": "minecraft:block/vertical_slab_dark_gray_cobblestone",
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_dark_gray_cobblestone_2",
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_dark_gray_cobblestone_3",
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_dark_gray_cobblestone_4",
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_dark_gray_cobblestone_5",
+        "uvlock": true
+      }
+    ],
+    "east=none,north=none,south=none,up=true,waterlogged=false,west=tall": [
+      {
+        "model": "minecraft:block/vertical_slab_dark_gray_cobblestone",
+        "y": 90,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_dark_gray_cobblestone_2",
+        "y": 90,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_dark_gray_cobblestone_3",
+        "y": 90,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_dark_gray_cobblestone_4",
+        "y": 90,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_dark_gray_cobblestone_5",
+        "y": 90,
+        "uvlock": true
+      }
+    ],
+    "east=none,north=low,south=none,up=false,waterlogged=false,west=none": [
+      {
+        "model": "minecraft:block/vertical_slab_gray_cobblestone",
+        "y": 180,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_gray_cobblestone_2",
+        "y": 180,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_gray_cobblestone_3",
+        "y": 180,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_gray_cobblestone_4",
+        "y": 180,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_gray_cobblestone_5",
+        "y": 180,
+        "uvlock": true
+      }
+    ],
+    "east=low,north=none,south=none,up=false,waterlogged=false,west=none": [
+      {
+        "model": "minecraft:block/vertical_slab_gray_cobblestone",
+        "y": 270,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_gray_cobblestone_2",
+        "y": 270,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_gray_cobblestone_3",
+        "y": 270,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_gray_cobblestone_4",
+        "y": 270,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_gray_cobblestone_5",
+        "y": 270,
+        "uvlock": true
+      }
+    ],
+    "east=none,north=none,south=low,up=false,waterlogged=false,west=none": [
+      {
+        "model": "minecraft:block/vertical_slab_gray_cobblestone",
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_gray_cobblestone_2",
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_gray_cobblestone_3",
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_gray_cobblestone_4",
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_gray_cobblestone_5",
+        "uvlock": true
+      }
+    ],
+    "east=none,north=none,south=none,up=false,waterlogged=false,west=low": [
+      {
+        "model": "minecraft:block/vertical_slab_gray_cobblestone",
+        "y": 90,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_gray_cobblestone_2",
+        "y": 90,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_gray_cobblestone_3",
+        "y": 90,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_gray_cobblestone_4",
+        "y": 90,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_gray_cobblestone_5",
+        "y": 90,
+        "uvlock": true
+      }
+    ],
+    "east=none,north=tall,south=none,up=false,waterlogged=false,west=none": [
+      {
+        "model": "minecraft:block/vertical_slab_light_gray_cobblestone",
+        "y": 180,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_light_gray_cobblestone_2",
+        "y": 180,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_light_gray_cobblestone_3",
+        "y": 180,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_light_gray_cobblestone_4",
+        "y": 180,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_light_gray_cobblestone_5",
+        "y": 180,
+        "uvlock": true
+      }
+    ],
+    "east=tall,north=none,south=none,up=false,waterlogged=false,west=none": [
+      {
+        "model": "minecraft:block/vertical_slab_light_gray_cobblestone",
+        "y": 270,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_light_gray_cobblestone_2",
+        "y": 270,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_light_gray_cobblestone_3",
+        "y": 270,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_light_gray_cobblestone_4",
+        "y": 270,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_light_gray_cobblestone_5",
+        "y": 270,
+        "uvlock": true
+      }
+    ],
+    "east=none,north=none,south=tall,up=false,waterlogged=false,west=none": [
+      {
+        "model": "minecraft:block/vertical_slab_light_gray_cobblestone",
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_light_gray_cobblestone_2",
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_light_gray_cobblestone_3",
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_light_gray_cobblestone_4",
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_light_gray_cobblestone_5",
+        "uvlock": true
+      }
+    ],
+    "east=none,north=none,south=none,up=false,waterlogged=false,west=tall": [
+      {
+        "model": "minecraft:block/vertical_slab_light_gray_cobblestone",
+        "y": 90,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_light_gray_cobblestone_2",
+        "y": 90,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_light_gray_cobblestone_3",
+        "y": 90,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_light_gray_cobblestone_4",
+        "y": 90,
+        "uvlock": true
+      },
+      {
+        "model": "minecraft:block/vertical_slab_light_gray_cobblestone_5",
+        "y": 90,
+        "uvlock": true
+      }
+    ]
+  }
+}

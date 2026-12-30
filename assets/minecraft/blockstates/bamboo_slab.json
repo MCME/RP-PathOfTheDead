@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "type=bottom": [
+      { "model": "minecraft:block/bamboo_slab" },
+      { "model": "minecraft:block/bamboo_slab_2" },
+      { "model": "minecraft:block/bamboo_slab_3" }
+    ],
+    "type=double": [
+      { "model": "minecraft:block/bamboo_planks" },
+      { "model": "minecraft:block/bamboo_planks_2" },
+      { "model": "minecraft:block/bamboo_planks_3" }
+    ],
+    "type=top": [
+      { "model": "minecraft:block/bamboo_slab_top" },
+      { "model": "minecraft:block/bamboo_slab_top_2" },
+      { "model": "minecraft:block/bamboo_slab_top_3" }
+    ]
+  }
+}

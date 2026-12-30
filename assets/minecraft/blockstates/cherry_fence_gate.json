@@ -4,10 +4,30 @@
     "facing=south,in_wall=true,open=true,powered=false": { "model": "block/darker_architrave_half", "y":0},
     "facing=west,in_wall=true,open=true,powered=false": { "model": "block/darker_architrave_half", "y":90},
     "facing=north,in_wall=true,open=true,powered=false": { "model": "block/darker_architrave_half", "y":180},
-	  "facing=east,in_wall=true,open=false,powered=false": { "model": "block/vertical_slab_nether_bricks", "y":270},
-    "facing=south,in_wall=true,open=false,powered=false": { "model": "block/vertical_slab_nether_bricks", "y":0},
-    "facing=west,in_wall=true,open=false,powered=false": { "model": "block/vertical_slab_nether_bricks", "y":90},
-    "facing=north,in_wall=true,open=false,powered=false": { "model": "block/vertical_slab_nether_bricks", "y":180},
+	  "facing=east,in_wall=true,open=false,powered=false": [
+	    { "model": "block/vertical_slab_nether_bricks", "y": 270 },
+	    { "model": "block/vertical_slab_nether_bricks_2", "y": 270 },
+	    { "model": "block/vertical_slab_nether_bricks_3", "y": 270 },
+	    { "model": "block/vertical_slab_nether_bricks_4", "y": 270 }
+	  ],
+    "facing=south,in_wall=true,open=false,powered=false": [
+      { "model": "block/vertical_slab_nether_bricks", "y": 0 },
+      { "model": "block/vertical_slab_nether_bricks_2", "y": 0 },
+      { "model": "block/vertical_slab_nether_bricks_3", "y": 0 },
+      { "model": "block/vertical_slab_nether_bricks_4", "y": 0 }
+    ],
+    "facing=west,in_wall=true,open=false,powered=false": [
+      { "model": "block/vertical_slab_nether_bricks", "y": 90 },
+      { "model": "block/vertical_slab_nether_bricks_2", "y": 90 },
+      { "model": "block/vertical_slab_nether_bricks_3", "y": 90 },
+      { "model": "block/vertical_slab_nether_bricks_4", "y": 90 }
+    ],
+    "facing=north,in_wall=true,open=false,powered=false": [
+      { "model": "block/vertical_slab_nether_bricks", "y": 180 },
+      { "model": "block/vertical_slab_nether_bricks_2", "y": 180 },
+      { "model": "block/vertical_slab_nether_bricks_3", "y": 180 },
+      { "model": "block/vertical_slab_nether_bricks_4", "y": 180 }
+    ],
 	  "facing=east,in_wall=true,open=false,powered=true": [{ "model": "block/vertical_slab_darker_pillar", "y":270},{ "model": "block/vertical_slab_darker_pillar_2", "y":270},{ "model": "block/vertical_slab_darker_pillar_3", "y":270}],
     "facing=south,in_wall=true,open=false,powered=true": [{ "model": "block/vertical_slab_darker_pillar", "y":0},{ "model": "block/vertical_slab_darker_pillar_2", "y":0},{ "model": "block/vertical_slab_darker_pillar_3", "y":0}],
     "facing=west,in_wall=true,open=false,powered=true": [{ "model": "block/vertical_slab_darker_pillar", "y":90}, { "model": "block/vertical_slab_darker_pillar_2", "y":90}, { "model": "block/vertical_slab_darker_pillar_3", "y":90}],
@@ -19,7 +39,11 @@
     "facing=south,in_wall=false,open=false,powered=true": [{"model": "block/vertical_slab_mixed_darker_brick" },{"model": "block/vertical_slab_mixed_darker_brick_2" },{"model": "block/vertical_slab_mixed_darker_brick_3" }],
     "facing=west,in_wall=false,open=false,powered=true": [{"model": "block/vertical_slab_mixed_darker_brick", "y": 90 },{"model": "block/vertical_slab_mixed_darker_brick_2", "y": 90 },{"model": "block/vertical_slab_mixed_darker_brick_3", "y": 90 }],
     "facing=north,in_wall=false,open=false,powered=true": [{"model": "block/vertical_slab_mixed_darker_brick", "y": 180 },{"model": "block/vertical_slab_mixed_darker_brick_2", "y": 180 },{"model": "block/vertical_slab_mixed_darker_brick_3", "y": 180 }],
-    "facing=east,in_wall=false,open=false,powered=true": [{"model": "block/vertical_slab_mixed_darker_brick", "y": 270 },{"model": "block/vertical_slab_mixed_darker_brick_2", "y": 270 },{"model": "block/vertical_slab_mixed_darker_brick_3", "y": 270 }]
+    "facing=east,in_wall=false,open=false,powered=true": [{"model": "block/vertical_slab_mixed_darker_brick", "y": 270 },{"model": "block/vertical_slab_mixed_darker_brick_2", "y": 270 },{"model": "block/vertical_slab_mixed_darker_brick_3", "y": 270 }],
+    "facing=south,in_wall=false,open=false,powered=false": [{ "model": "block/vertical_slab_bronze_door_shifted" }, { "model": "block/vertical_slab_bronze_door_shifted_2" }, { "model": "block/vertical_slab_bronze_door_shifted_3" }],
+    "facing=west,in_wall=false,open=false,powered=false": [{ "model": "block/vertical_slab_bronze_door_shifted", "y": 90 }, { "model": "block/vertical_slab_bronze_door_shifted_2", "y": 90 }, { "model": "block/vertical_slab_bronze_door_shifted_3", "y": 90 }],
+    "facing=north,in_wall=false,open=false,powered=false": [{ "model": "block/vertical_slab_bronze_door_shifted", "y": 180 }, { "model": "block/vertical_slab_bronze_door_shifted_2", "y": 180 }, { "model": "block/vertical_slab_bronze_door_shifted_3", "y": 180 }],
+    "facing=east,in_wall=false,open=false,powered=false": [{ "model": "block/vertical_slab_bronze_door_shifted", "y": 270 }, { "model": "block/vertical_slab_bronze_door_shifted_2", "y": 270 }, { "model": "block/vertical_slab_bronze_door_shifted_3", "y": 270 }]
 
   }
 }

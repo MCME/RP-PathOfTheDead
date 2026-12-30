@@ -1,0 +1,7 @@
+{
+	"parent": "block/powered_rail_vertical_long",
+	"textures": {
+		"cross": "block/ghost_chain",
+		"particle": "block/ghost_chain"
+	}
+}

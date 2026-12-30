@@ -13,14 +13,20 @@
 #define STONE_SCREEN_SCALE 2.0      // how many times bigger its blobs are than STONE_SCREEN_SIZE says, everywhere (2.0: about the size they were up close when they grew with distance) - a power of two
 #define STONE_SCREEN_SLOW 0.65      // how fast it moves, as a share of STONE_FIRE_SPEED
 #define STONE_SCREEN_CLEAR 0.45      // how much of its opacity the clearest pixels keep, 0 to 1
-#define STONE_SCREEN_OPACITY 1.2     // how much more opaque the ghost blocks (kind 7) are than their textures, before the blobs clear them: 1 as the textures, more less see-through - the fading ones (kind 6) keep their textures' own
-#define STONE_SCREEN_BLOB_OPACITY 1.8225 // ...and how much more opaque their blobs' clearest pixels are: STONE_SCREEN_CLEAR times this, 1 as the fading ones'
+#define STONE_SCREEN_OPACITY 1.022     // how much more opaque the ghost blocks are than their textures, before the blobs clear them: 1 as the textures, more less see-through
+#define STONE_SCREEN_BLOB_OPACITY 1.283 // ...and how much more opaque their blobs' clearest pixels are: STONE_SCREEN_CLEAR times this
 #define STONE_SCREEN_SIZE 1.75       // as STONE_FIRE_SIZE, before STONE_SCREEN_SCALE - 64 times it over STONE_SCREEN_SCALE a whole number (112/64; 1.5 was 1.17x bigger)
 #define STONE_SCREEN_WARP_SIZE 0.75  // as STONE_FIRE_WARP_SIZE, the same (48/64)
 #define STONE_SCREEN_PIXELS false    // whether its pixels grow with STONE_SCREEN_SCALE, as its blobs do (false: always a 16px texture's)
-#define STONE_SCREEN_GLOW_MOST 0.7   // how much its most opaque parts glow: how far towards STONE_SCREEN_GLOW_BRIGHT, whatever the light, 0 to 1
+#define STONE_SCREEN_GLOW_MOST 0.7   // how much its most opaque parts glow at full light: how far towards STONE_SCREEN_GLOW_BRIGHT, whatever the light, 0 to 1
 #define STONE_SCREEN_GLOW_LEAST 0.45 // ...and its clearest parts
+#define STONE_SCREEN_LIGHT 0.8       // how much of that glow the ghost blocks (kind 7) give, 0 to 1
+#define STONE_SCREEN_FADE_LIGHT 0.2  // ...and the "Transparent" ones (kind 6), which are otherwise the same
 #define STONE_SCREEN_GLOW_BRIGHT 1.1 // how bright the glow is: 1 its texture as in full daylight, more brighter still
+// ...and while the player has night vision (mcme_hook_vertex_end.glsl tells):
+#define STONE_NIGHT_LIGHT 1.0        // as STONE_SCREEN_LIGHT, for both kinds
+#define STONE_NIGHT_SATURATION 1.35  // how much stronger their colours are than their textures' (1.35: the textures before they were made paler)
+#define STONE_NIGHT_BRIGHTNESS 0.961 // ...and how bright (0.961: as those textures were)
 
 // How many texels a block the face shows at uv: its texture's, as the atlas
 // holds it, over the face's size - taken before branching, as it needs
@@ -78,17 +84,29 @@ float stoneScreenShimmer(FluidFrame f, float time) {
     return mix(1.0, STONE_SCREEN_CLEAR, clear);
 }
 
+// A ghost block's colour with night vision, night 0 (none) to 1: stronger.
+vec3 stoneNightColor(vec3 color, float night) {
+    float grey = dot(color, vec3(0.299, 0.587, 0.114));
+    vec3 strong = max(vec3(grey * STONE_NIGHT_BRIGHTNESS) + (color - grey) * STONE_NIGHT_SATURATION, 0.0);
+    return mix(color, strong, night);
+}
+
 // Its colour, lit as any block's (lit), glowing where the fire leaves it
 // opaque (shimmer: stoneScreenShimmer's, 1 opaque) and less where it leaves it
 // clear: its texture, unlit, mixed in - read pixel-sharp, as the terrain
 // shaders' sampleNearest reads it, with uv's derivatives (du, dv) taken before
 // branching. (A plain texture() read of the atlas is filtered: blurry.)
-vec3 stoneScreenGlow(vec3 lit, sampler2D atlas, vec2 uv, vec2 du, vec2 dv, float shimmer) {
+// It gives light (0 to 1) of the full glow; with night vision (night, 0 to 1)
+// STONE_NIGHT_LIGHT of it, in stronger colours.
+vec3 stoneScreenGlow(vec3 lit, sampler2D atlas, vec2 uv, vec2 du, vec2 dv, float shimmer, float light, float night) {
     vec2 pixel = 1.0 / vec2(textureSize(atlas, 0));
     vec2 texels = uv / pixel;
     vec2 centre = round(texels) - 0.5;
     vec2 offset = clamp((texels - centre - 0.5) * pixel / max(sqrt(du * du + dv * dv), vec2(1e-9)) + 0.5, 0.0, 1.0);
     vec3 own = textureGrad(atlas, (centre + offset) * pixel, du, dv).rgb * STONE_SCREEN_GLOW_BRIGHT;
     float opaque = clamp((shimmer - STONE_SCREEN_CLEAR) / (1.0 - STONE_SCREEN_CLEAR), 0.0, 1.0);
-    return mix(lit, max(lit, own), mix(STONE_SCREEN_GLOW_LEAST, STONE_SCREEN_GLOW_MOST, opaque));
+    float glow = mix(STONE_SCREEN_GLOW_LEAST, STONE_SCREEN_GLOW_MOST, opaque) * mix(light, STONE_NIGHT_LIGHT, night);
+    lit = stoneNightColor(lit, night);
+    own = stoneNightColor(own, night);
+    return mix(lit, max(lit, own), glow);
 }

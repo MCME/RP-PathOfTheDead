@@ -73,16 +73,16 @@
       "x": 180
     },
     "facing=south,half=top,open=false,powered=true,waterlogged=true": [
-      {
-        "model": "block/trapdoor_light_bricks_bottom",
-        "x": 180
-      }
+      { "model": "block/trapdoor_light_bricks_bottom", "x": 180 },
+      { "model": "block/trapdoor_light_bricks_bottom_2", "x": 180 },
+      { "model": "block/trapdoor_light_bricks_bottom_3", "x": 180 },
+      { "model": "block/trapdoor_light_bricks_bottom_4", "x": 180 }
     ],
     "facing=south,half=top,open=false,powered=true,waterlogged=false": [
-      {
-        "model": "block/trapdoor_light_bricks_bottom",
-        "x": 180
-      }
+      { "model": "block/trapdoor_light_bricks_bottom", "x": 180 },
+      { "model": "block/trapdoor_light_bricks_bottom_2", "x": 180 },
+      { "model": "block/trapdoor_light_bricks_bottom_3", "x": 180 },
+      { "model": "block/trapdoor_light_bricks_bottom_4", "x": 180 }
     ],
     "facing=south,half=top,open=false,powered=false,waterlogged=true": {
       "model": "minecraft:block/birch_trapdoor_top",
@@ -109,14 +109,16 @@
       "y": 180
     },
     "facing=south,half=bottom,open=false,powered=true,waterlogged=true": [
-      {
-        "model": "block/trapdoor_light_bricks_bottom"
-      }
+      { "model": "block/trapdoor_light_bricks_bottom" },
+      { "model": "block/trapdoor_light_bricks_bottom_2" },
+      { "model": "block/trapdoor_light_bricks_bottom_3" },
+      { "model": "block/trapdoor_light_bricks_bottom_4" }
     ],
     "facing=south,half=bottom,open=false,powered=true,waterlogged=false": [
-      {
-        "model": "block/trapdoor_light_bricks_bottom"
-      }
+      { "model": "block/trapdoor_light_bricks_bottom" },
+      { "model": "block/trapdoor_light_bricks_bottom_2" },
+      { "model": "block/trapdoor_light_bricks_bottom_3" },
+      { "model": "block/trapdoor_light_bricks_bottom_4" }
     ],
     "facing=south,half=bottom,open=false,powered=false,waterlogged=true": {
       "model": "minecraft:block/birch_trapdoor_bottom",

@@ -55,11 +55,7 @@
         "y": 180
       }
     ],
-    "facing=north,in_wall=false,open=true,powered=false": {
-      "model": "block/vertical_slab_double_slab_cobblestone_mossy",
-      "uvlock": false,
-      "y": 180
-    },
+    "facing=north,in_wall=false,open=true,powered=false": {"model": "block/replace"},
     "facing=north,in_wall=false,open=false,powered=true": [
       {
         "model": "block/replace",
@@ -157,10 +153,7 @@
         "uvlock": false
       }
     ],
-    "facing=south,in_wall=false,open=true,powered=false": {
-      "model": "block/vertical_slab_double_slab_cobblestone_mossy",
-      "uvlock": false
-    },
+    "facing=south,in_wall=false,open=true,powered=false": {"model": "block/replace"},
     "facing=south,in_wall=false,open=false,powered=true": [
       {
         "model": "block/replace",
@@ -257,11 +250,7 @@
         "y": 270
       }
     ],
-    "facing=east,in_wall=false,open=true,powered=false": {
-      "model": "block/vertical_slab_double_slab_cobblestone_mossy",
-      "uvlock": false,
-      "y": 270
-    },
+    "facing=east,in_wall=false,open=true,powered=false": {"model": "block/replace"},
     "facing=east,in_wall=false,open=false,powered=true": [
       {
         "model": "block/replace",
@@ -368,11 +357,7 @@
         "y": 90
       }
     ],
-    "facing=west,in_wall=false,open=true,powered=false": {
-      "model": "block/vertical_slab_double_slab_cobblestone_mossy",
-      "uvlock": false,
-      "y": 90
-    },
+    "facing=west,in_wall=false,open=true,powered=false": {"model": "block/replace"},
     "facing=west,in_wall=false,open=false,powered=true": [
       {
         "model": "block/replace",

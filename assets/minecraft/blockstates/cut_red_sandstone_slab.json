@@ -1,15 +1,10 @@
 {
   "variants": {
     "type=bottom": [
-      {
-        "model": "block/orange_framing_slab"
-      },
-      {
-        "model": "block/orange_framing_slab_2"
-      },
-      {
-        "model": "block/orange_framing_slab_3"
-      }
+      { "model": "minecraft:block/red_sandstone_slab" },
+      { "model": "minecraft:block/red_sandstone_slab_2" },
+      { "model": "minecraft:block/red_sandstone_slab_3" },
+      { "model": "minecraft:block/red_sandstone_slab_4" }
     ],
     "type=top": [
       {

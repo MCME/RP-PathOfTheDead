@@ -1,0 +1,140 @@
+{
+  "parent": "minecraft:block/ghost_chain_edge",
+  "elements": [
+    {
+      "from": [
+        -0.0147,
+        -1.48,
+        0
+      ],
+      "to": [
+        -0.0147,
+        1.52,
+        16
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "z",
+        "origin": [
+          0.03014,
+          0.03651,
+          8
+        ]
+      },
+      "faces": {
+        "west": {
+          "uv": [
+            3,
+            0,
+            6,
+            16
+          ],
+          "rotation": 90,
+          "texture": "#1"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        0.0147,
+        -1.48,
+        0
+      ],
+      "to": [
+        0.0147,
+        1.52,
+        16
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          0.03014,
+          0.03651,
+          8
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            3,
+            0,
+            6,
+            16
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        -1.5,
+        0.02,
+        0
+      ],
+      "to": [
+        1.5,
+        0.02,
+        16
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          0.03014,
+          0.03651,
+          8
+        ]
+      },
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            3,
+            16
+          ],
+          "rotation": 180,
+          "texture": "#1"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        -1.5,
+        -0.02,
+        0
+      ],
+      "to": [
+        1.5,
+        -0.02,
+        16
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          0.03014,
+          0.03651,
+          8
+        ]
+      },
+      "faces": {
+        "down": {
+          "uv": [
+            0,
+            0,
+            3,
+            16
+          ],
+          "texture": "#1"
+        }
+      },
+      "light_emission": 15
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "parent": "minecraft:block/ghost_chain_diagonal",
+  "elements": [
+    {
+      "from": [
+        8.75,
+        0.05,
+        2.25
+      ],
+      "to": [
+        11.75,
+        0.05,
+        18.25
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          10.25,
+          0.1,
+          10.25
+        ]
+      },
+      "faces": {
+        "up": {
+          "uv": [
+            3,
+            0,
+            6,
+            16
+          ],
+          "rotation": 180,
+          "texture": "#rail"
+        },
+        "down": {
+          "uv": [
+            3,
+            0,
+            6,
+            16
+          ],
+          "texture": "#rail"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        4.25,
+        0.05,
+        -2.35
+      ],
+      "to": [
+        7.25,
+        0.05,
+        4.15
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          5.75,
+          0.1,
+          5.75
+        ]
+      },
+      "faces": {
+        "up": {
+          "uv": [
+            3,
+            4.8,
+            6,
+            11.3
+          ],
+          "rotation": 180,
+          "texture": "#rail"
+        },
+        "down": {
+          "uv": [
+            3,
+            4.8,
+            6,
+            11.3
+          ],
+          "texture": "#rail"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        -0.92947,
+        -1.39,
+        2.32053
+      ],
+      "to": [
+        5.57053,
+        1.61,
+        2.32053
+      ],
+      "rotation": {
+        "angle": -45,
+        "axis": "y",
+        "origin": [
+          2.32053,
+          0.11,
+          2.32053
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            5,
+            3,
+            11.5
+          ],
+          "rotation": 270,
+          "texture": "#rail"
+        },
+        "south": {
+          "uv": [
+            0,
+            5,
+            3,
+            11.5
+          ],
+          "rotation": 90,
+          "texture": "#rail"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        10.25,
+        -1.4,
+        2.25
+      ],
+      "to": [
+        10.25,
+        1.6,
+        18.25
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          10.25,
+          0.1,
+          10.25
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            0,
+            0,
+            3,
+            16
+          ],
+          "rotation": 270,
+          "texture": "#rail"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            3,
+            16
+          ],
+          "rotation": 90,
+          "texture": "#rail"
+        }
+      },
+      "light_emission": 15
+    }
+  ]
+}

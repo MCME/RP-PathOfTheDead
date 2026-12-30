@@ -1,9 +1,11 @@
 {
   "variants": {
-    "": {
-      "model": "block/ghost_cobblestone_threequarter",
-      "x": 270,
-      "uvlock": true
-    }
+    "": [
+      { "model": "block/ghost_cobblestone_threequarter", "x": 270, "uvlock": true },
+      { "model": "block/ghost_cobblestone_threequarter_2", "x": 270, "uvlock": true },
+      { "model": "block/ghost_cobblestone_threequarter_3", "x": 270, "uvlock": true },
+      { "model": "block/ghost_cobblestone_threequarter_4", "x": 270, "uvlock": true },
+      { "model": "block/ghost_cobblestone_threequarter_5", "x": 270, "uvlock": true }
+    ]
   }
 }

@@ -1,13 +1,37 @@
 {
   "variants": {
-	  "east=none,north=none,south=tall,up=true,west=tall": { "model": "block/ghost_cobblestone_side_stairs", "y": 180, "uvlock": true},
-	  "east=none,north=tall,south=none,up=true,west=tall": { "model": "block/ghost_cobblestone_side_stairs", "y": 270, "uvlock": true},
-	  "east=tall,north=tall,south=none,up=true,west=none": { "model": "block/ghost_cobblestone_side_stairs"},
-	  "east=tall,north=none,south=tall,up=true,west=none": { "model": "block/ghost_cobblestone_side_stairs", "y": 90, "uvlock": true},
-	   "up=false,north=none,east=none,south=tall,west=tall": { "model": "block/cobblestone_side_stairs" },
-	   "up=false,north=tall,east=none,south=none,west=tall": { "model": "block/cobblestone_side_stairs", "y":90 },
-	   "up=false,north=tall,east=tall,south=none,west=none": { "model": "block/cobblestone_side_stairs", "y":180  },
-	   "up=false,north=none,east=tall,south=tall,west=none": { "model": "block/cobblestone_side_stairs", "y":270 },
+	  "east=none,north=none,south=tall,up=true,west=tall": [
+	    { "model": "block/ghost_cobblestone_side_stairs", "y": 180, "uvlock": true },
+	    { "model": "block/ghost_cobblestone_side_stairs_2", "y": 180, "uvlock": true },
+	    { "model": "block/ghost_cobblestone_side_stairs_3", "y": 180, "uvlock": true },
+	    { "model": "block/ghost_cobblestone_side_stairs_4", "y": 180, "uvlock": true },
+	    { "model": "block/ghost_cobblestone_side_stairs_5", "y": 180, "uvlock": true }
+	  ],
+	  "east=none,north=tall,south=none,up=true,west=tall": [
+	    { "model": "block/ghost_cobblestone_side_stairs", "y": 270, "uvlock": true },
+	    { "model": "block/ghost_cobblestone_side_stairs_2", "y": 270, "uvlock": true },
+	    { "model": "block/ghost_cobblestone_side_stairs_3", "y": 270, "uvlock": true },
+	    { "model": "block/ghost_cobblestone_side_stairs_4", "y": 270, "uvlock": true },
+	    { "model": "block/ghost_cobblestone_side_stairs_5", "y": 270, "uvlock": true }
+	  ],
+	  "east=tall,north=tall,south=none,up=true,west=none": [
+	    { "model": "block/ghost_cobblestone_side_stairs" },
+	    { "model": "block/ghost_cobblestone_side_stairs_2" },
+	    { "model": "block/ghost_cobblestone_side_stairs_3" },
+	    { "model": "block/ghost_cobblestone_side_stairs_4" },
+	    { "model": "block/ghost_cobblestone_side_stairs_5" }
+	  ],
+	  "east=tall,north=none,south=tall,up=true,west=none": [
+	    { "model": "block/ghost_cobblestone_side_stairs", "y": 90, "uvlock": true },
+	    { "model": "block/ghost_cobblestone_side_stairs_2", "y": 90, "uvlock": true },
+	    { "model": "block/ghost_cobblestone_side_stairs_3", "y": 90, "uvlock": true },
+	    { "model": "block/ghost_cobblestone_side_stairs_4", "y": 90, "uvlock": true },
+	    { "model": "block/ghost_cobblestone_side_stairs_5", "y": 90, "uvlock": true }
+	  ],
+	   "up=false,north=none,east=none,south=tall,west=tall": {"model": "block/replace"},
+	   "up=false,north=tall,east=none,south=none,west=tall": {"model": "block/replace"},
+	   "up=false,north=tall,east=tall,south=none,west=none": {"model": "block/replace"},
+	   "up=false,north=none,east=tall,south=tall,west=none": {"model": "block/replace"},
 	   "up=true,north=none,east=none,south=none,west=none": { "model": "block/pillar_med" },
 	   "up=true,north=tall,east=tall,south=tall,west=tall": { "model": "block/pillar_thic" }
 	}

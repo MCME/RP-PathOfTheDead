@@ -1,8 +1,10 @@
 {
   "variants": {
-    "waterlogged=false,east=none,north=none,south=none,west=none,up=true": {
-      "model": "block/mud_brick_wall"
-    },
+    "waterlogged=false,east=none,north=none,south=none,west=none,up=true": [
+      { "model": "block/mud_brick_wall" },
+      { "model": "block/mud_brick_wall_2" },
+      { "model": "block/mud_brick_wall_3" }
+    ],
     "waterlogged=false,east=none,north=none,south=none,west=none,up=false": {
       "model": "block/unused_cross_0"
     },
@@ -40,10 +42,11 @@
     "waterlogged=false,east=none,north=none,south=low,west=none,up=false": {
       "model": "block/unused_cross_0"
     },
-    "waterlogged=false,east=none,north=none,south=low,west=low,up=true": {
-      "model": "block/mud_brick_wall_ne",
-      "y": 180
-    },
+    "waterlogged=false,east=none,north=none,south=low,west=low,up=true": [
+      { "model": "block/mud_brick_wall_ne", "y": 180 },
+      { "model": "block/mud_brick_wall_ne_2", "y": 180 },
+      { "model": "block/mud_brick_wall_ne_3", "y": 180 }
+    ],
     "waterlogged=false,east=none,north=none,south=low,west=low,up=false": {
       "model": "block/unused_cross_0"
     },
@@ -61,16 +64,19 @@
     "waterlogged=false,east=none,north=low,south=none,west=none,up=false": {
       "model": "block/unused_cross_0"
     },
-    "waterlogged=false,east=none,north=low,south=none,west=low,up=true": {
-      "model": "block/mud_brick_wall_ne",
-      "y": 270
-    },
+    "waterlogged=false,east=none,north=low,south=none,west=low,up=true": [
+      { "model": "block/mud_brick_wall_ne", "y": 270 },
+      { "model": "block/mud_brick_wall_ne_2", "y": 270 },
+      { "model": "block/mud_brick_wall_ne_3", "y": 270 }
+    ],
     "waterlogged=false,east=none,north=low,south=none,west=low,up=false": {
       "model": "block/unused_cross_0"
     },
-    "waterlogged=false,east=none,north=low,south=low,west=none,up=true": {
-      "model": "block/mud_brick_wall_ns"
-    },
+    "waterlogged=false,east=none,north=low,south=low,west=none,up=true": [
+      { "model": "block/mud_brick_wall_ns" },
+      { "model": "block/mud_brick_wall_ns_2" },
+      { "model": "block/mud_brick_wall_ns_3" }
+    ],
     "waterlogged=false,east=none,north=low,south=low,west=none,up=false": {
       "model": "block/replace"
     },
@@ -97,17 +103,19 @@
     "waterlogged=false,east=low,north=none,south=none,west=none,up=false": {
       "model": "block/unused_cross_0"
     },
-    "waterlogged=false,east=low,north=none,south=none,west=low,up=true": {
-      "model": "block/mud_brick_wall_ns",
-      "y": 90
-    },
+    "waterlogged=false,east=low,north=none,south=none,west=low,up=true": [
+      { "model": "block/mud_brick_wall_ns", "y": 90 },
+      { "model": "block/mud_brick_wall_ns_2", "y": 90 },
+      { "model": "block/mud_brick_wall_ns_3", "y": 90 }
+    ],
     "waterlogged=false,east=low,north=none,south=none,west=low,up=false": {
       "model": "block/unused_cross_0"
     },
-    "waterlogged=false,east=low,north=none,south=low,west=none,up=true": {
-      "model": "block/mud_brick_wall_ne",
-      "y": 90
-    },
+    "waterlogged=false,east=low,north=none,south=low,west=none,up=true": [
+      { "model": "block/mud_brick_wall_ne", "y": 90 },
+      { "model": "block/mud_brick_wall_ne_2", "y": 90 },
+      { "model": "block/mud_brick_wall_ne_3", "y": 90 }
+    ],
     "waterlogged=false,east=low,north=none,south=low,west=none,up=false": {
       "model": "block/unused_cross_0"
     },
@@ -117,9 +125,11 @@
     "waterlogged=false,east=low,north=none,south=low,west=low,up=false": {
       "model": "block/unused_cross_0"
     },
-    "waterlogged=false,east=low,north=low,south=none,west=none,up=true": {
-      "model": "block/mud_brick_wall_ne"
-    },
+    "waterlogged=false,east=low,north=low,south=none,west=none,up=true": [
+      { "model": "block/mud_brick_wall_ne" },
+      { "model": "block/mud_brick_wall_ne_2" },
+      { "model": "block/mud_brick_wall_ne_3" }
+    ],
     "waterlogged=false,east=low,north=low,south=none,west=none,up=false": {
       "model": "block/unused_cross_0"
     },
@@ -135,15 +145,19 @@
     "waterlogged=false,east=low,north=low,south=low,west=none,up=false": {
       "model": "block/unused_cross_0"
     },
-    "waterlogged=false,east=low,north=low,south=low,west=low,up=true": {
-      "model": "block/mud_brick_wall_nsew"
-    },
+    "waterlogged=false,east=low,north=low,south=low,west=low,up=true": [
+      { "model": "block/mud_brick_wall_nsew" },
+      { "model": "block/mud_brick_wall_nsew_2" },
+      { "model": "block/mud_brick_wall_nsew_3" }
+    ],
     "waterlogged=false,east=low,north=low,south=low,west=low,up=false": {
       "model": "block/unused_cross_0"
     },
-    "waterlogged=true,east=none,north=none,south=none,west=none,up=true": {
-      "model": "block/mud_brick_wall"
-    },
+    "waterlogged=true,east=none,north=none,south=none,west=none,up=true": [
+      { "model": "block/mud_brick_wall" },
+      { "model": "block/mud_brick_wall_2" },
+      { "model": "block/mud_brick_wall_3" }
+    ],
     "waterlogged=true,east=none,north=none,south=none,west=none,up=false": {
       "model": "block/unused_cross_0"
     },
@@ -181,10 +195,11 @@
     "waterlogged=true,east=none,north=none,south=low,west=none,up=false": {
       "model": "block/unused_cross_0"
     },
-    "waterlogged=true,east=none,north=none,south=low,west=low,up=true": {
-      "model": "block/mud_brick_wall_ne",
-      "y": 180
-    },
+    "waterlogged=true,east=none,north=none,south=low,west=low,up=true": [
+      { "model": "block/mud_brick_wall_ne", "y": 180 },
+      { "model": "block/mud_brick_wall_ne_2", "y": 180 },
+      { "model": "block/mud_brick_wall_ne_3", "y": 180 }
+    ],
     "waterlogged=true,east=none,north=none,south=low,west=low,up=false": {
       "model": "block/unused_cross_0"
     },
@@ -202,16 +217,19 @@
     "waterlogged=true,east=none,north=low,south=none,west=none,up=false": {
       "model": "block/unused_cross_0"
     },
-    "waterlogged=true,east=none,north=low,south=none,west=low,up=true": {
-      "model": "block/mud_brick_wall_ne",
-      "y": 270
-    },
+    "waterlogged=true,east=none,north=low,south=none,west=low,up=true": [
+      { "model": "block/mud_brick_wall_ne", "y": 270 },
+      { "model": "block/mud_brick_wall_ne_2", "y": 270 },
+      { "model": "block/mud_brick_wall_ne_3", "y": 270 }
+    ],
     "waterlogged=true,east=none,north=low,south=none,west=low,up=false": {
       "model": "block/unused_cross_0"
     },
-    "waterlogged=true,east=none,north=low,south=low,west=none,up=true": {
-      "model": "block/mud_brick_wall_ns"
-    },
+    "waterlogged=true,east=none,north=low,south=low,west=none,up=true": [
+      { "model": "block/mud_brick_wall_ns" },
+      { "model": "block/mud_brick_wall_ns_2" },
+      { "model": "block/mud_brick_wall_ns_3" }
+    ],
     "waterlogged=true,east=none,north=low,south=low,west=none,up=false": {
       "model": "block/unused_cross_0"
     },
@@ -238,17 +256,19 @@
     "waterlogged=true,east=low,north=none,south=none,west=none,up=false": {
       "model": "block/unused_cross_0"
     },
-    "waterlogged=true,east=low,north=none,south=none,west=low,up=true": {
-      "model": "block/mud_brick_wall_ns",
-      "y": 90
-    },
+    "waterlogged=true,east=low,north=none,south=none,west=low,up=true": [
+      { "model": "block/mud_brick_wall_ns", "y": 90 },
+      { "model": "block/mud_brick_wall_ns_2", "y": 90 },
+      { "model": "block/mud_brick_wall_ns_3", "y": 90 }
+    ],
     "waterlogged=true,east=low,north=none,south=none,west=low,up=false": {
       "model": "block/unused_cross_0"
     },
-    "waterlogged=true,east=low,north=none,south=low,west=none,up=true": {
-      "model": "block/mud_brick_wall_ne",
-      "y": 90
-    },
+    "waterlogged=true,east=low,north=none,south=low,west=none,up=true": [
+      { "model": "block/mud_brick_wall_ne", "y": 90 },
+      { "model": "block/mud_brick_wall_ne_2", "y": 90 },
+      { "model": "block/mud_brick_wall_ne_3", "y": 90 }
+    ],
     "waterlogged=true,east=low,north=none,south=low,west=none,up=false": {
       "model": "block/unused_cross_0"
     },
@@ -258,9 +278,11 @@
     "waterlogged=true,east=low,north=none,south=low,west=low,up=false": {
       "model": "block/unused_cross_0"
     },
-    "waterlogged=true,east=low,north=low,south=none,west=none,up=true": {
-      "model": "block/mud_brick_wall_ne"
-    },
+    "waterlogged=true,east=low,north=low,south=none,west=none,up=true": [
+      { "model": "block/mud_brick_wall_ne" },
+      { "model": "block/mud_brick_wall_ne_2" },
+      { "model": "block/mud_brick_wall_ne_3" }
+    ],
     "waterlogged=true,east=low,north=low,south=none,west=none,up=false": {
       "model": "block/unused_cross_0"
     },
@@ -276,9 +298,11 @@
     "waterlogged=true,east=low,north=low,south=low,west=none,up=false": {
       "model": "block/unused_cross_0"
     },
-    "waterlogged=true,east=low,north=low,south=low,west=low,up=true": {
-      "model": "block/mud_brick_wall_nsew"
-    },
+    "waterlogged=true,east=low,north=low,south=low,west=low,up=true": [
+      { "model": "block/mud_brick_wall_nsew" },
+      { "model": "block/mud_brick_wall_nsew_2" },
+      { "model": "block/mud_brick_wall_nsew_3" }
+    ],
     "waterlogged=true,east=low,north=low,south=low,west=low,up=false": {
       "model": "block/unused_cross_0"
     },
